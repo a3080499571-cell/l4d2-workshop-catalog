@@ -153,6 +153,7 @@ def main():
     ]
     order, basics = [], {}
     failures = 0
+    source_total = 0
     for sort, extra in queries:
         for page_no in range(1, QUERY_PAGES + 1):
             params = {"page": str(page_no), "num": str(PER_QUERY), "sort": sort}
@@ -164,6 +165,12 @@ def main():
                 failures += 1
                 print("WARN query", sort, "page", page_no, e)
                 break
+            try:
+                tval = int(data.get("total") or 0)
+                if tval > source_total:
+                    source_total = tval
+            except Exception:
+                pass
             items = data.get("items") or []
             if not items:
                 break
@@ -237,11 +244,16 @@ def main():
             except Exception as ex:
                 print("WARN translate description", e.get("id"), ex)
     print("translation calls", tr_calls)
+    if source_total <= 0:
+        try: source_total = int(old.get("source_total") or 0)
+        except Exception: source_total = 0
     out = {
         "schema": 1,
         "version": int(old.get("version") or 0) + 1,
         "generated_at": datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat(),
         "source": API_BASE,
+        "source_total": source_total,
+        "indexed_count": len(entries),
         "entries": entries,
     }
     tmp = path + ".tmp"
