@@ -23,6 +23,13 @@ jobs:
           if [ -f scripts/update_catalog.py ]; then
             python3 scripts/update_catalog.py index.json
           fi
+      - name: Install Pillow
+        run: python3 -m pip install --quiet pillow
+      - name: Generate small thumbnails
+        run: |
+          if [ -f scripts/make_thumbs.py ]; then
+            python3 scripts/make_thumbs.py index.json
+          fi
       - name: Sign manifest if needed
         env:
           CATALOG_SIGNING_KEY: ${{ secrets.CATALOG_SIGNING_KEY }}
@@ -47,7 +54,7 @@ jobs:
           date -u +%Y-%m-%d > heartbeat.txt
           git config user.name "catalog-bot"
           git config user.email "catalog-bot@users.noreply.github.com"
-          git add index.json index.json.sig heartbeat.txt
+          git add index.json index.json.sig heartbeat.txt thumbs 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "No publishable changes"
           else

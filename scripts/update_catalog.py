@@ -12,9 +12,10 @@ never publishes an empty/broken catalog.
 import datetime, html, json, os, re, sys, time, urllib.parse, urllib.request
 
 API_BASE = os.environ.get("CATALOG_API_BASE", "https://zhrradiant.com/wp-json/l4d2-workshop/v1").rstrip("/")
-PER_QUERY = int(os.environ.get("CATALOG_PER_QUERY", "24"))
-MAX_NEW = int(os.environ.get("CATALOG_MAX_NEW_ITEMS", "24"))
-MAX_ENTRIES = int(os.environ.get("CATALOG_MAX_ENTRIES", "300"))
+PER_QUERY = int(os.environ.get("CATALOG_PER_QUERY", "48"))
+MAX_NEW = int(os.environ.get("CATALOG_MAX_NEW_ITEMS", "64"))
+QUERY_PAGES = int(os.environ.get("CATALOG_QUERY_PAGES", "2"))
+MAX_ENTRIES = int(os.environ.get("CATALOG_MAX_ENTRIES", "500"))
 INDEX = sys.argv[1] if len(sys.argv) > 1 else "index.json"
 UA = "Mozilla/5.0 (compatible; L4D2CatalogBot/1.0; +https://github.com/a3080499571-cell/l4d2-workshop-catalog)"
 
@@ -153,23 +154,29 @@ def main():
     order, basics = [], {}
     failures = 0
     for sort, extra in queries:
-        params = {"page": "1", "num": str(PER_QUERY), "sort": sort}
-        params.update(extra)
-        url = API_BASE + "/query?" + urllib.parse.urlencode(params)
-        try:
-            data = fetch_json(url)
-        except Exception as e:
-            failures += 1
-            print("WARN query", sort, e)
-            continue
-        for q in (data.get("items") or []):
-            qid = str(q.get("id") or "")
-            if not qid or qid in basics:
-                continue
-            b = base_entry(q)
-            if b:
-                basics[qid] = b
-                order.append(qid)
+        for page_no in range(1, QUERY_PAGES + 1):
+            params = {"page": str(page_no), "num": str(PER_QUERY), "sort": sort}
+            params.update(extra)
+            url = API_BASE + "/query?" + urllib.parse.urlencode(params)
+            try:
+                data = fetch_json(url)
+            except Exception as e:
+                failures += 1
+                print("WARN query", sort, "page", page_no, e)
+                break
+            items = data.get("items") or []
+            if not items:
+                break
+            for q in items:
+                qid = str(q.get("id") or "")
+                if not qid or qid in basics:
+                    continue
+                b = base_entry(q)
+                if b:
+                    basics[qid] = b
+                    order.append(qid)
+            if len(items) < PER_QUERY:
+                break
     if not basics and failures:
         print("WARN all queries failed; keeping existing index.json")
         return
@@ -205,6 +212,8 @@ def main():
         if qid not in seen:
             entries.append(e); seen.add(qid)
     entries = entries[:MAX_ENTRIES]
+    for e in entries:
+        e["thumb_url"] = ("thumbs/" + str(e.get("id")) + ".jpg") if e.get("preview_url") else ""
     # Cache Chinese translations in the manifest; transliteration failures are non-fatal.
     max_tr = int(os.environ.get("CATALOG_MAX_TRANSLATIONS", "80"))
     tr_calls = 0
