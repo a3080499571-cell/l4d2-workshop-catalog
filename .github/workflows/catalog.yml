@@ -61,3 +61,10 @@ jobs:
             git commit -m "catalog: auto update $(date -u +%Y-%m-%dT%H:%M:%SZ)"
             git push
           fi
+
+      - name: Purge jsDelivr cache
+        if: always()
+        run: |
+          for p in index.json index.json.sig; do
+            curl -sS --max-time 20 "https://purge.jsdelivr.net/gh/a3080499571-cell/l4d2-workshop-catalog@main/$p" >/dev/null || true
+          done
