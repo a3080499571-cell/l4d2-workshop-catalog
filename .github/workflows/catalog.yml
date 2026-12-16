@@ -1,0 +1,56 @@
+name: catalog-publish
+on:
+  push:
+    paths:
+      - 'index.json'
+      - 'catalog/**'
+      - 'scripts/**'
+      - '.github/workflows/catalog.yml'
+  schedule:
+    - cron: '0 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Optional metadata sync
+        env:
+          CATALOG_SOURCE_URL: ${{ vars.CATALOG_SOURCE_URL }}
+        run: |
+          if [ -f scripts/update_catalog.py ]; then
+            python3 scripts/update_catalog.py index.json
+          fi
+      - name: Sign manifest if needed
+        env:
+          CATALOG_SIGNING_KEY: ${{ secrets.CATALOG_SIGNING_KEY }}
+        run: |
+          need=1
+          if [ -f index.json.sig ] && python3 scripts/verify_catalog_signature.py index.json index.json.sig public.pem; then
+            need=0
+            echo "signature already valid; skip re-sign"
+          fi
+          if [ "$need" = "1" ]; then
+            if [ -z "$CATALOG_SIGNING_KEY" ]; then
+              echo "Missing Actions secret CATALOG_SIGNING_KEY (PEM private key)"; exit 1
+            fi
+            printf '%s\n' "$CATALOG_SIGNING_KEY" > /tmp/catalog-key.pem
+            chmod 600 /tmp/catalog-key.pem
+            python3 scripts/sign_catalog.py index.json /tmp/catalog-key.pem
+            python3 scripts/verify_catalog_signature.py index.json index.json.sig public.pem
+            rm -f /tmp/catalog-key.pem
+          fi
+      - name: Commit signed manifest and daily heartbeat
+        run: |
+          date -u +%Y-%m-%d > heartbeat.txt
+          git config user.name "catalog-bot"
+          git config user.email "catalog-bot@users.noreply.github.com"
+          git add index.json index.json.sig heartbeat.txt
+          if git diff --cached --quiet; then
+            echo "No publishable changes"
+          else
+            git commit -m "catalog: auto update $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            git push
+          fi
