@@ -53,6 +53,25 @@ def clean_preview(url):
         pass
     return url if url.startswith(("https://", "http://")) else ""
 
+def translate_text(text, max_len=800):
+    text = (text or "").strip()
+    if not text:
+        return ""
+    if len(text) > max_len:
+        text = text[:max_len]
+    if not re.search(r"[A-Za-z]", text):
+        return text
+    params = urllib.parse.urlencode({"client": "gtx", "sl": "auto", "tl": "zh-CN", "dt": "t", "q": text})
+    url = "https://translate.googleapis.com/translate_a/single?" + params
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        data = json.loads(resp.read().decode("utf-8", "replace"))
+    parts = []
+    for seg in data[0]:
+        if isinstance(seg, list) and seg and isinstance(seg[0], str):
+            parts.append(seg[0])
+    return "".join(parts).strip()
+
 def tag_names(raw):
     out = []
     if isinstance(raw, list):
@@ -186,6 +205,29 @@ def main():
         if qid not in seen:
             entries.append(e); seen.add(qid)
     entries = entries[:MAX_ENTRIES]
+    # Cache Chinese translations in the manifest; transliteration failures are non-fatal.
+    max_tr = int(os.environ.get("CATALOG_MAX_TRANSLATIONS", "80"))
+    tr_calls = 0
+    for e in entries:
+        if tr_calls >= max_tr:
+            break
+        if e.get("title") and not e.get("title_zh"):
+            try:
+                e["title_zh"] = translate_text(e["title"], 180)
+                tr_calls += 1
+                time.sleep(0.08)
+            except Exception as ex:
+                print("WARN translate title", e.get("id"), ex)
+        if tr_calls >= max_tr:
+            break
+        if e.get("description") and not e.get("description_zh"):
+            try:
+                e["description_zh"] = translate_text(e["description"], 900)
+                tr_calls += 1
+                time.sleep(0.08)
+            except Exception as ex:
+                print("WARN translate description", e.get("id"), ex)
+    print("translation calls", tr_calls)
     out = {
         "schema": 1,
         "version": int(old.get("version") or 0) + 1,
