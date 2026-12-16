@@ -15,7 +15,7 @@ API_BASE = os.environ.get("CATALOG_API_BASE", "https://zhrradiant.com/wp-json/l4
 PER_QUERY = int(os.environ.get("CATALOG_PER_QUERY", "48"))
 MAX_NEW = int(os.environ.get("CATALOG_MAX_NEW_ITEMS", "64"))
 QUERY_PAGES = int(os.environ.get("CATALOG_QUERY_PAGES", "2"))
-MAX_ENTRIES = int(os.environ.get("CATALOG_MAX_ENTRIES", "500"))
+MAX_ENTRIES = int(os.environ.get("CATALOG_MAX_ENTRIES", "2000"))
 INDEX = sys.argv[1] if len(sys.argv) > 1 else "index.json"
 UA = "Mozilla/5.0 (compatible; L4D2CatalogBot/1.0; +https://github.com/a3080499571-cell/l4d2-workshop-catalog)"
 
