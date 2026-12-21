@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "version": 125,
-  "generated_at": "2026-12-20T23:28:27+00:00",
+  "version": 126,
+  "generated_at": "2026-12-21T00:37:36+00:00",
   "source": "https://zhrradiant.com/wp-json/l4d2-workshop/v1",
-  "source_total": 229568,
-  "indexed_count": 1203,
+  "source_total": 229570,
+  "indexed_count": 1204,
   "entries": [
     {
       "id": "3856915292",
@@ -15,8 +15,8 @@
       "creator": "76561198288726901",
       "preview_url": "https://images.steamusercontent.com/ugc/14560908812310350818/826B14ECBFE17A15112345AF6B1A0202E852497A/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856915292",
-      "subscriptions": 3061,
-      "favorited": 819,
+      "subscriptions": 3075,
+      "favorited": 822,
       "tags": [
         "Scripts"
       ],
@@ -45,8 +45,8 @@
       "creator": "76561198192993330",
       "preview_url": "https://images.steamusercontent.com/ugc/13058358793405802381/366B3FC7D0F2FE766C419D8B598A685773DFE06D/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859398754",
-      "subscriptions": 291,
-      "favorited": 191,
+      "subscriptions": 351,
+      "favorited": 224,
       "tags": [
         "Survivors",
         "Pistol",
@@ -81,8 +81,8 @@
       "creator": "76561199006531259",
       "preview_url": "https://images.steamusercontent.com/ugc/15300071128656354075/6885652BE0488797FC769249AD46FD4FDBB6BFEF/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857188276",
-      "subscriptions": 1114,
-      "favorited": 454,
+      "subscriptions": 1154,
+      "favorited": 464,
       "tags": [
         "Scripts",
         "Survivors"
@@ -112,7 +112,7 @@
       "creator": "76561198041100592",
       "preview_url": "https://images.steamusercontent.com/ugc/11465170596930317055/1E99EB761C0279261B8EC08122A80184C2BF429F/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855926465",
-      "subscriptions": 1083,
+      "subscriptions": 1089,
       "favorited": 671,
       "tags": [
         "Survivors",
@@ -144,8 +144,8 @@
       "creator": "76561198051936087",
       "preview_url": "https://images.steamusercontent.com/ugc/16164464728056568764/D483A10413A9A72759E03C347393396AA9B38D08/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855938044",
-      "subscriptions": 1082,
-      "favorited": 649,
+      "subscriptions": 1083,
+      "favorited": 652,
       "tags": [
         "Textures"
       ],
@@ -174,8 +174,8 @@
       "creator": "76561198288726901",
       "preview_url": "https://images.steamusercontent.com/ugc/13142544641193236951/1707B48C6FB4A7FF348AF769FA811E4AE26187E5/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857282310",
-      "subscriptions": 1868,
-      "favorited": 761,
+      "subscriptions": 1880,
+      "favorited": 767,
       "tags": [
         "Models",
         "Shotgun"
@@ -205,7 +205,7 @@
       "creator": "76561198387375827",
       "preview_url": "https://images.steamusercontent.com/ugc/9252551955001460008/0E08719B3414B910A5EAC17C4B1270CE598613D3/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857483779",
-      "subscriptions": 516,
+      "subscriptions": 518,
       "favorited": 344,
       "tags": [
         "Realism",
@@ -240,8 +240,8 @@
       "creator": "76561199577210392",
       "preview_url": "https://images.steamusercontent.com/ugc/16946031776799873650/48B943F912993D01546F73F2DBA6C472BE256F9C/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857080862",
-      "subscriptions": 497,
-      "favorited": 415,
+      "subscriptions": 507,
+      "favorited": 419,
       "tags": [
         "Scripts",
         "Survivors",
@@ -281,8 +281,8 @@
       "creator": "76561198131241578",
       "preview_url": "https://images.steamusercontent.com/ugc/13684601999005347576/CDEF874630B245EE6B8D15C958D4C9079F89C225/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856106992",
-      "subscriptions": 1421,
-      "favorited": 413,
+      "subscriptions": 1431,
+      "favorited": 419,
       "tags": [
         "Charger",
         "Hunter",
@@ -317,8 +317,8 @@
       "creator": "76561198904705980",
       "preview_url": "https://images.steamusercontent.com/ugc/17260715185951115804/2CBB79C5AA962C0B67392E04C824459C95C60DFE/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855933522",
-      "subscriptions": 556,
-      "favorited": 439,
+      "subscriptions": 555,
+      "favorited": 441,
       "tags": [
         "Common Infected",
         "Models",
@@ -349,8 +349,8 @@
       "creator": "76561198011766888",
       "preview_url": "https://images.steamusercontent.com/ugc/9550827263939738039/62770AA4AC527CE412814777A0CF2D6DCB37C277/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855989059",
-      "subscriptions": 1524,
-      "favorited": 723,
+      "subscriptions": 1528,
+      "favorited": 725,
       "tags": [
         "Models",
         "Textures",
@@ -381,8 +381,8 @@
       "creator": "76561198288726901",
       "preview_url": "https://images.steamusercontent.com/ugc/12551261452531236472/F5EC11B03551C0D5627D9286E95ADC50DA32CB86/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858854948",
-      "subscriptions": 202,
-      "favorited": 263,
+      "subscriptions": 207,
+      "favorited": 270,
       "tags": [
         "Models",
         "Sniper"
@@ -404,40 +404,6 @@
       "description_zh": "在做了 M60 纹理之后，我想尝试做另一种 L4D1 风格的纹理，因为它肯定比 L4D2 风格的东西涉及更多。您可以自行决定对此的感受。\n\n将军用狙击步枪替换为《CS:GO alpha》中的 SG550，具有 L4D1 风格的纹理。\n动画 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3308525412] mottledog \n\n包括 HUD 图标和 reskin 目录。"
     },
     {
-      "id": "3856610349",
-      "title": "SIDERA-02 Centaurus A (Katana)",
-      "name": "SIDERA-02 Centaurus A (Katana)",
-      "version": "",
-      "author": "𝕬𝖓𝖔𝖐𝖎𝖆𝖓𝖝",
-      "creator": "76561199156211925",
-      "preview_url": "https://images.steamusercontent.com/ugc/13477941877918422007/5C6FAD0272661CA74D20E847DD688B4C6857F3F8/",
-      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856610349",
-      "subscriptions": 3777,
-      "favorited": 783,
-      "tags": [
-        "UI",
-        "Scripts",
-        "Sounds",
-        "Weapons",
-        "Melee"
-      ],
-      "time_updated": 1797404100,
-      "updated_at": "2026-12-16T06:55:00+00:00",
-      "description": "SIDERA-02 Centaurus A (Katana)\n\nReplaces the Katana with a custom celestially themed blade inspired by Centaurus A (NGC 5128), featuring original view/world models, animations, audio, HUD icon, and Hevko VScript effects.\n\nFeatures\n\nModel & Materials: Obsidian and meteorite blade with gold trim, animated miniature black hole and accretion disk at the guard, rotating armillary rings, three orbiting moons, animated world model, and custom HUD icon.\n\nAnimations: Custom idle/run, wormhole-portal deploy, bidirectional slashes with 3D blade trails and physical particles, forward-piercing thrust shove with expanding shockwave ring, and a 15.6-second inspect animation featuring Centaurus A and a supermassive black hole with polar jets and orbiting stars.\n\nInspect Trigger: Works with standard inspect plugins (lookatweapon / helping_hand_extend / item_extend), pressing R, or typing !inspect / /inspect in chat (singleplayer / local host).\n\nAudio: Custom wormhole deploy, slash/flesh/world impact sounds, gravitational shove cue, multi-part inspect soundtrack, and killstreak chimes.\n\nHevko VScript Effects\n\nKill feedback via Hevko KillEvents: 5-step ascending singularity chimes on kills (common infected and specials) and a dedicated boss kill cue for Witch and Tank.\n\nSynchronized multi-part inspect soundtrack, chat/key inspect triggers, and gravitational shove audio cue.\n\nCompatible with other Hevko weapon mods.\n\nNotes\n\nVScript features (inspect soundtrack, shove cue, killstreak chimes, chat/key inspect triggers) only run in Singleplayer or Local Server. Models, textures, animations, HUD icon, and base melee sounds still work on official servers.\n\nRestart the game once after subscribing if custom inspect, shove, or kill audio does not play immediately.\n\nAuthor/Model: Anokianx\nGithub: https://github.com/Anokianx/L4D2-Hevko-Dynamic-LightingFramework.git",
-      "file_url": "https://cdn.steamusercontent.com/ugc/17198391271428587472/BA915E053EC84F5B98356D7D50E03FF40A39A66D/",
-      "url": "https://cdn.steamusercontent.com/ugc/17198391271428587472/BA915E053EC84F5B98356D7D50E03FF40A39A66D/",
-      "size": -1,
-      "size_human": "347.21 MB",
-      "sha256": "",
-      "score": 0.609023,
-      "votes_up": 31,
-      "votes_down": 2,
-      "time_created": 1797333198,
-      "thumb_url": "thumbs/3856610349.jpg",
-      "title_zh": "SIDERA-02 半人马 A（武士刀）",
-      "description_zh": "SIDERA-02 半人马座 A（武士刀）\n\n将 Katana 替换为受 Centaurus A (NGC 5128) 启发的定制天体主题刀片，具有原始视图/世界模型、动画、音频、HUD 图标和 Hevko VScript 效果。\n\n特点\n\n模型和材料：带有金色镶边的黑曜石和陨石刀片、守卫处的动画微型黑洞和吸积盘、旋转浑天仪环、三个绕轨道运行的卫星、动画世界模型和自定义 HUD 图标。\n\n动画：自定义闲置/运行、虫洞门户部署、带有 3D 刀刃轨迹和物理粒子的双向切割、带有扩展冲击波环的向前穿透推力，以及以半人马座 A 和带有极地喷流和绕轨道恒星的超大质量黑洞为特色的 15.6 秒检查动画。\n\n检查触发器：与标准检查插件（lookatweapon / Helping_hand_extend / item_extend）配合使用，按 R，或输入 !inspect / /insp"
-    },
-    {
       "id": "3856386674",
       "title": "COMM: Crazy Dave's Taco",
       "name": "COMM: Crazy Dave's Taco",
@@ -446,8 +412,8 @@
       "creator": "76561198041100592",
       "preview_url": "https://images.steamusercontent.com/ugc/12058447339547598212/0B6232BECD673621A15C9D8CE8B5B974E8FB69EA/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856386674",
-      "subscriptions": 682,
-      "favorited": 187,
+      "subscriptions": 704,
+      "favorited": 190,
       "tags": [
         "Sounds",
         "Items",
@@ -480,7 +446,7 @@
       "preview_url": "https://images.steamusercontent.com/ugc/13963653597052836171/BBC520E2188F837275054F818FE5BF152B2DD040/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857077773",
       "subscriptions": 76,
-      "favorited": 303,
+      "favorited": 304,
       "tags": [
         "Charger",
         "Hunter",
@@ -510,69 +476,38 @@
       "description_zh": "经米妮老鼠许可，我将在创意工坊上发布他的 GMod / HL2 特殊感染模型模板（由我编辑）！\n\n包含内容：\n• 所有Special Infected 动画都安装在GMod / HL2 模型上，使改装者可以轻松创建自己的自定义模型和动画。\n• 可选动画组织在子文件夹中，包含包含可在.qc 文件中复制和替换的行的.txt 文件。\n\n如何访问文件：\n包含模板的 .7z 存档打包在 .vpk 文件内。要获取它，您可以：\n1. 订阅插件并从您的 addons/workshop 文件夹中提取 .vpk。\n2. 使用Steam Workshop在线下载器直接下载.vpk。\n3. 使用 Crowbar 提取文件。\n\n这就是一切——祝您改装愉快！\n___________________________________________________\n\n特点：\n\n- Boomer/Boomette 模型和动画源文件\n- 充电器型号及安"
     },
     {
-      "id": "3855926304",
-      "title": "COMM: Adrian Shephard (RTR/EP4 Style)",
-      "name": "COMM: Adrian Shephard (RTR/EP4 Style)",
+      "id": "3856610349",
+      "title": "SIDERA-02 Centaurus A (Katana)",
+      "name": "SIDERA-02 Centaurus A (Katana)",
       "version": "",
-      "author": "EnergyFlamer",
-      "creator": "76561198041100592",
-      "preview_url": "https://images.steamusercontent.com/ugc/11705277432760584421/629E32FFCC6FF9DD527E9CCCFDA5BE8142BAB35C/",
-      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855926304",
-      "subscriptions": 461,
-      "favorited": 256,
-      "tags": [
-        "Survivors",
-        "Ellis",
-        "Models"
-      ],
-      "time_updated": 1797208991,
-      "updated_at": "2026-12-14T00:43:11+00:00",
-      "description": "Commissioned by spaceman\n___________________________________________________\n\nFeatures:\n\n- Ellis Survivor Model\n- Ellis Viewmodel\n- Ellis VGUI Materials\n\n___________________________________________________\nModel and all rights belongs to: PSYCH0S0C14L and Valve\nRigging and Editing by: PSYCH0S0C14L and ErichGrooms1",
-      "file_url": "https://cdn.steamusercontent.com/ugc/10708385856432449290/B413ABC6D5FA8386983A14DFC6C620850E2B0291/",
-      "url": "https://cdn.steamusercontent.com/ugc/10708385856432449290/B413ABC6D5FA8386983A14DFC6C620850E2B0291/",
-      "size": -1,
-      "size_human": "2.99 MB",
-      "sha256": "",
-      "score": 0.658065,
-      "votes_up": 52,
-      "votes_down": 3,
-      "time_created": 1797208991,
-      "title_zh": "通讯：Adrian Shephard（RTR/EP4 风格）",
-      "description_zh": "受太空人委托\n___________________________________________________\n\n特点：\n\n- 埃利斯幸存者模型\n- 埃利斯视图模型\n- 埃利斯 VGUI 材料\n\n___________________________________________________\n型号及版权归属：PSYCH0S0C14L及阀门\n装配和编辑：PSYCH0S0C14L 和 ErichGrooms1",
-      "thumb_url": "thumbs/3855926304.jpg"
-    },
-    {
-      "id": "3856448861",
-      "title": "EZ2: Incendiary Grenade",
-      "name": "EZ2: Incendiary Grenade",
-      "version": "",
-      "author": "Jo",
-      "creator": "76561198126258450",
-      "preview_url": "https://images.steamusercontent.com/ugc/17705794533843723915/4F4A1F4046C85329AF49F8246C12689C18D62F96/",
-      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856448861",
-      "subscriptions": 275,
-      "favorited": 138,
+      "author": "𝕬𝖓𝖔𝖐𝖎𝖆𝖓𝖝",
+      "creator": "76561199156211925",
+      "preview_url": "https://images.steamusercontent.com/ugc/13477941877918422007/5C6FAD0272661CA74D20E847DD688B4C6857F3F8/",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856610349",
+      "subscriptions": 3794,
+      "favorited": 783,
       "tags": [
         "UI",
+        "Scripts",
         "Sounds",
         "Weapons",
-        "Throwable"
+        "Melee"
       ],
-      "time_updated": 1797295681,
-      "updated_at": "2026-12-15T00:48:01+00:00",
-      "description": "Replaces Molotov\nNot really a thing in the actual game, just a little reskin i made for a molotov replacement, most obviously based on CSGO\n\nAcknowledgements:\nTeam Breadmen - For making absolute kino\n\ntags: ez2, entropy zero, bad cop, half life, hl2",
-      "file_url": "https://cdn.steamusercontent.com/ugc/12428882840476207918/D6741F31D96B0FDE3C90B06BECC88E2EAC07F169/",
-      "url": "https://cdn.steamusercontent.com/ugc/12428882840476207918/D6741F31D96B0FDE3C90B06BECC88E2EAC07F169/",
+      "time_updated": 1797404100,
+      "updated_at": "2026-12-16T06:55:00+00:00",
+      "description": "SIDERA-02 Centaurus A (Katana)\n\nReplaces the Katana with a custom celestially themed blade inspired by Centaurus A (NGC 5128), featuring original view/world models, animations, audio, HUD icon, and Hevko VScript effects.\n\nFeatures\n\nModel & Materials: Obsidian and meteorite blade with gold trim, animated miniature black hole and accretion disk at the guard, rotating armillary rings, three orbiting moons, animated world model, and custom HUD icon.\n\nAnimations: Custom idle/run, wormhole-portal deploy, bidirectional slashes with 3D blade trails and physical particles, forward-piercing thrust shove with expanding shockwave ring, and a 15.6-second inspect animation featuring Centaurus A and a supermassive black hole with polar jets and orbiting stars.\n\nInspect Trigger: Works with standard inspect plugins (lookatweapon / helping_hand_extend / item_extend), pressing R, or typing !inspect / /inspect in chat (singleplayer / local host).\n\nAudio: Custom wormhole deploy, slash/flesh/world impact sounds, gravitational shove cue, multi-part inspect soundtrack, and killstreak chimes.\n\nHevko VScript Effects\n\nKill feedback via Hevko KillEvents: 5-step ascending singularity chimes on kills (common infected and specials) and a dedicated boss kill cue for Witch and Tank.\n\nSynchronized multi-part inspect soundtrack, chat/key inspect triggers, and gravitational shove audio cue.\n\nCompatible with other Hevko weapon mods.\n\nNotes\n\nVScript features (inspect soundtrack, shove cue, killstreak chimes, chat/key inspect triggers) only run in Singleplayer or Local Server. Models, textures, animations, HUD icon, and base melee sounds still work on official servers.\n\nRestart the game once after subscribing if custom inspect, shove, or kill audio does not play immediately.\n\nAuthor/Model: Anokianx\nGithub: https://github.com/Anokianx/L4D2-Hevko-Dynamic-LightingFramework.git",
+      "file_url": "https://cdn.steamusercontent.com/ugc/17198391271428587472/BA915E053EC84F5B98356D7D50E03FF40A39A66D/",
+      "url": "https://cdn.steamusercontent.com/ugc/17198391271428587472/BA915E053EC84F5B98356D7D50E03FF40A39A66D/",
       "size": -1,
-      "size_human": "2.19 MB",
+      "size_human": "347.21 MB",
       "sha256": "",
-      "score": 0.601504,
-      "votes_up": 30,
-      "votes_down": 3,
-      "time_created": 1797295681,
-      "thumb_url": "thumbs/3856448861.jpg",
-      "title_zh": "EZ2：燃烧手榴弹",
-      "description_zh": "取代莫洛托夫\n在实际游戏中并不是什么真正的东西，只是我为莫洛托夫替代品做了一点重新设计，最明显的是基于CSGO\n\n致谢：\nTeam Breadmen - 制作绝对的 kino\n\n标签： ez2、熵零、坏警察、半条命、hl2"
+      "score": 0.609023,
+      "votes_up": 31,
+      "votes_down": 2,
+      "time_created": 1797333198,
+      "thumb_url": "thumbs/3856610349.jpg",
+      "title_zh": "SIDERA-02 半人马 A（武士刀）",
+      "description_zh": "SIDERA-02 半人马座 A（武士刀）\n\n将 Katana 替换为受 Centaurus A (NGC 5128) 启发的定制天体主题刀片，具有原始视图/世界模型、动画、音频、HUD 图标和 Hevko VScript 效果。\n\n特点\n\n模型和材料：带有金色镶边的黑曜石和陨石刀片、守卫处的动画微型黑洞和吸积盘、旋转浑天仪环、三个绕轨道运行的卫星、动画世界模型和自定义 HUD 图标。\n\n动画：自定义闲置/运行、虫洞门户部署、带有 3D 刀刃轨迹和物理粒子的双向切割、带有扩展冲击波环的向前穿透推力，以及以半人马座 A 和带有极地喷流和绕轨道恒星的超大质量黑洞为特色的 15.6 秒检查动画。\n\n检查触发器：与标准检查插件（lookatweapon / Helping_hand_extend / item_extend）配合使用，按 R，或输入 !inspect / /insp"
     },
     {
       "id": "3859081356",
@@ -583,8 +518,8 @@
       "creator": "76561198315376463",
       "preview_url": "https://images.steamusercontent.com/ugc/11751130435952436265/64BD3297EF0E894FBBB811D3068CA54D3E2EA948/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859081356",
-      "subscriptions": 101,
-      "favorited": 134,
+      "subscriptions": 112,
+      "favorited": 154,
       "tags": [
         "Miscellaneous",
         "Models",
@@ -615,8 +550,8 @@
       "creator": "76561198126258450",
       "preview_url": "https://images.steamusercontent.com/ugc/14824026238196888803/405315A2B3BEF9D765900BFFF2AB606E01F04D6A/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856449029",
-      "subscriptions": 290,
-      "favorited": 153,
+      "subscriptions": 293,
+      "favorited": 154,
       "tags": [
         "UI",
         "Sounds",
@@ -640,6 +575,39 @@
       "description_zh": "取代胆汁炸弹/呕吐罐\n再说一遍..并不是游戏中真正的东西，只是诱饵炸弹变体的另一个有趣的重新设计\n\n致谢：\nTeam Breadmen - 制作绝对的 kino\n\n标签： ez2、熵零、坏警察、半条命、hl2、令人难以置信的气体"
     },
     {
+      "id": "3856448861",
+      "title": "EZ2: Incendiary Grenade",
+      "name": "EZ2: Incendiary Grenade",
+      "version": "",
+      "author": "Jo",
+      "creator": "76561198126258450",
+      "preview_url": "https://images.steamusercontent.com/ugc/17705794533843723915/4F4A1F4046C85329AF49F8246C12689C18D62F96/",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856448861",
+      "subscriptions": 278,
+      "favorited": 139,
+      "tags": [
+        "UI",
+        "Sounds",
+        "Weapons",
+        "Throwable"
+      ],
+      "time_updated": 1797295681,
+      "updated_at": "2026-12-15T00:48:01+00:00",
+      "description": "Replaces Molotov\nNot really a thing in the actual game, just a little reskin i made for a molotov replacement, most obviously based on CSGO\n\nAcknowledgements:\nTeam Breadmen - For making absolute kino\n\ntags: ez2, entropy zero, bad cop, half life, hl2",
+      "file_url": "https://cdn.steamusercontent.com/ugc/12428882840476207918/D6741F31D96B0FDE3C90B06BECC88E2EAC07F169/",
+      "url": "https://cdn.steamusercontent.com/ugc/12428882840476207918/D6741F31D96B0FDE3C90B06BECC88E2EAC07F169/",
+      "size": -1,
+      "size_human": "2.19 MB",
+      "sha256": "",
+      "score": 0.601504,
+      "votes_up": 30,
+      "votes_down": 3,
+      "time_created": 1797295681,
+      "thumb_url": "thumbs/3856448861.jpg",
+      "title_zh": "EZ2：燃烧手榴弹",
+      "description_zh": "取代莫洛托夫\n在实际游戏中并不是什么真正的东西，只是我为莫洛托夫替代品做了一点重新设计，最明显的是基于CSGO\n\n致谢：\nTeam Breadmen - 制作绝对的 kino\n\n标签： ez2、熵零、坏警察、半条命、hl2"
+    },
+    {
       "id": "3856918614",
       "title": "TRS Coach - Resistance",
       "name": "TRS Coach - Resistance",
@@ -648,8 +616,8 @@
       "creator": "76561199454412221",
       "preview_url": "https://images.steamusercontent.com/ugc/13452090388815350600/6F3FADDA598978243BC7EF6EFD4E97ACFFC1EA94/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856918614",
-      "subscriptions": 138,
-      "favorited": 261,
+      "subscriptions": 144,
+      "favorited": 266,
       "tags": [
         "Survivors",
         "Coach",
@@ -681,7 +649,7 @@
       "creator": "76561198279098225",
       "preview_url": "https://images.steamusercontent.com/ugc/9395425411416541000/D3811124DB2775179CC6522775C0B8D626084A21/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856846228",
-      "subscriptions": 4444,
+      "subscriptions": 4479,
       "favorited": 396,
       "tags": [
         "Survivors",
@@ -712,8 +680,8 @@
       "creator": "76561198136030285",
       "preview_url": "https://images.steamusercontent.com/ugc/13858357357113603137/5163551121542045F314B28BBF175F6EF42407DB/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857401040",
-      "subscriptions": 761,
-      "favorited": 286,
+      "subscriptions": 765,
+      "favorited": 287,
       "tags": [
         "Scripts",
         "Items",
@@ -744,8 +712,8 @@
       "creator": "76561199329997989",
       "preview_url": "https://images.steamusercontent.com/ugc/11079181566394856960/35B3945FB405CBB142F1DDBCF09D38ECE7A7FEC3/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856033982",
-      "subscriptions": 1443,
-      "favorited": 325,
+      "subscriptions": 1467,
+      "favorited": 330,
       "tags": [
         "Survivors",
         "Sounds",
@@ -776,8 +744,8 @@
       "creator": "76561198979253602",
       "preview_url": "https://images.steamusercontent.com/ugc/11859418753722648241/572B4311BB886859C7DFFC7E5A096640DD8BFFB8/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856394082",
-      "subscriptions": 260,
-      "favorited": 172,
+      "subscriptions": 264,
+      "favorited": 174,
       "tags": [
         "Scripts",
         "Survivors"
@@ -807,8 +775,8 @@
       "creator": "76561199395513809",
       "preview_url": "https://images.steamusercontent.com/ugc/13220392127770797802/C818817AAFD97E78A588FBBD960652CDFE719437/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857137162",
-      "subscriptions": 6756,
-      "favorited": 1249,
+      "subscriptions": 6805,
+      "favorited": 1253,
       "tags": [
         "Other",
         "Sounds",
@@ -839,8 +807,8 @@
       "creator": "76561199522435077",
       "preview_url": "https://images.steamusercontent.com/ugc/11571205311391011380/509D91967BA42ED150BC11CA859F2A6F89F1C410/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859059350",
-      "subscriptions": 138,
-      "favorited": 84,
+      "subscriptions": 141,
+      "favorited": 85,
       "tags": [
         "Witch",
         "Versus",
@@ -873,7 +841,7 @@
       "creator": "76561198422460647",
       "preview_url": "https://images.steamusercontent.com/ugc/12310602240607536096/1D189609AA696709010F736FABFE7A0E41847074/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856542296",
-      "subscriptions": 1002,
+      "subscriptions": 1016,
       "favorited": 317,
       "tags": [
         "UI",
@@ -909,7 +877,7 @@
       "preview_url": "https://images.steamusercontent.com/ugc/10494359544205077427/2235955DF709D57F5A9B03C56FF62FF9BB7C96F2/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857403208",
       "subscriptions": 450,
-      "favorited": 165,
+      "favorited": 167,
       "tags": [
         "Miscellaneous",
         "Survivors",
@@ -933,39 +901,6 @@
       "description_zh": "并没有完全达到我想要的效果（不希望戒指移动，但由于它绑在绷带上，所以它做到了，2懒惰修复......）\n\n仍然认为还可以（可能会制作不同颜色的版本）\n\n此模组的修改版本：https://steamcommunity.com/sharedfiles/filedetails/?id=1734549048"
     },
     {
-      "id": "3858142197",
-      "title": "Weapon Loot System (Sourcemod)",
-      "name": "Weapon Loot System (Sourcemod)",
-      "version": "",
-      "author": "Hưng Syaoron",
-      "creator": "76561198151253644",
-      "preview_url": "https://images.steamusercontent.com/ugc/15726372225915668190/675C74091DE586761D8B3B4AE591D2292BC6A739/",
-      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858142197",
-      "subscriptions": 708,
-      "favorited": 213,
-      "tags": [
-        "Scripts",
-        "Items",
-        "Single Player",
-        "Weapons"
-      ],
-      "time_updated": 1797589136,
-      "updated_at": "2026-12-18T10:18:56+00:00",
-      "description": "A remake of Weapon Gacha, reworked and improved with many new features\n\n Basic information\n ● Based on Borderlands , Weapon gacha add rarity system turns every gun you pick up into a small surprise.The original idea, rarity tiers,amount and beam colors are inspired by Borderlands 2\n\nRarity\nDrop Rate\nBeam Color\n\nN~16-62%Gray\nR15-30%Green\nSR10-25%Blue\nSSR5-15%Purple\nUR4-6%Orange\nLR3-5%Cyan\nLL1-3%Magenta\n\nRates are re-rolled every round (Lucky Map). N takes the remainder\n\n ● For gun: roll damage, clipsize, move speed, crit, firerate, reload speed, manufacturer, attribute, special\n● For melee: roll damage, attack speed, move speed, crit, attribute, special, perk (stun,life steal,cleave,knockback)\n● Special (elememt) are fire, electrice, freeze, flame jet, knockback,....\n\n Weapon Stat Card\n\nAim at any weapon on the ground and a floating 3D stat card appears next to it\n\n[url=https://postimg.cc/mhRXDchT]https://i.postimg.cc/Y2LJdYHL/Screenshot-(939).png\n\n Damage Popup \n\n● Floating damage numbers appear on whatever you shoot\nCritical hits show a four-point star icon next to the number\nElement damage shows with its own icon\n\n[url=https://postimages.org/]https://i.postimg.cc/cC8yY8ss/2026-12-1816-36-43online-video-cutter-com-ezgif-com-optimize.gif\n\n COMMAND MENU \n- Type !wgpanel to open a menu listing all Weapon Gacha commands\n\n  Add banner and Event  \n\nTrigger when player leaves saferoom\n\n◻️ Banners (always active)\n\n◽Group banners (Weapon have rainbow beam color that buff for team - no stack, trigger when anyone take a this weapon)\n◽ Muse : 9% freeshot\n◽ Aqours: 9% move speed\n◽ Niji:12% healing more health\n◽Liella: 11% damage reduce\n◽ Damage/Fire Rate/Move Speed/Reload/Clip Size Up or Down ,  one stat gets buffed or nerfed\n\n◻️ Events (50% chance):\n\n◽ Underdog Boost - low rarities get stat buffs\n◽Fire Element Up - fire effect proc rate up\n◽ No Special! - no special effects \n◽ Guaranteed Special! - every weapon gets a special effect\n◽ SI Drop! / Tank Drop! ( Si drop all rariti",
-      "file_url": "https://cdn.steamusercontent.com/ugc/14941817704476252977/D4349FD82FA30C6282D1DF3D025DD1B4B262CFFA/",
-      "url": "https://cdn.steamusercontent.com/ugc/14941817704476252977/D4349FD82FA30C6282D1DF3D025DD1B4B262CFFA/",
-      "size": -1,
-      "size_human": "9.91 MB",
-      "sha256": "",
-      "score": 0.504951,
-      "votes_up": 1,
-      "votes_down": 0,
-      "time_created": 1797589136,
-      "thumb_url": "thumbs/3858142197.jpg",
-      "title_zh": "武器战利品系统（Souremod）",
-      "description_zh": "武器扭蛋的重制版，经过重新设计和改进，增加了许多新功能\n\n 基本信息\n ● 基于《无主之地》，武器扭蛋添加了稀有度系统，让你拿起的每一把枪都变成一个小惊喜。最初的想法、稀有度等级、数量和光束颜色均受到《无主之地 2》的启发\n\n稀有度\n掉落率\n光束颜色\n\nN~16-62%灰色\nR15-30%绿\nSR10-25%蓝色\nSSR5-15%紫色\nUR4-6%橙色\nLR3-5%青色\nLL1-3%洋红色\n\n每轮赔率都会重新滚动（幸运地图）。 N取余数\n\n ● 对于枪：滚动伤害、剪辑大小、移动速度、暴击、射速、装填速度、制造商、属性、特殊\n● 近战：掷骰伤害、攻击速度、移动速度、暴击、属性、特殊、加成（眩晕、生命偷取、顺劈斩、击退）\n●特殊（元素）有火，电，冰冻，火焰喷射，击退，....\n\n 武器统计卡\n\n瞄准地面上的任何武器，旁边会出现一个浮动的 3D 统计卡\n\n[url=https://postimg.cc"
-    },
-    {
       "id": "3856448505",
       "title": "EZ2: Frag Grenade",
       "name": "EZ2: Frag Grenade",
@@ -974,8 +909,8 @@
       "creator": "76561198126258450",
       "preview_url": "https://images.steamusercontent.com/ugc/13834279265273630020/0733FDB4E2295587E6C040C09574DB65E8EE18E4/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856448505",
-      "subscriptions": 225,
-      "favorited": 122,
+      "subscriptions": 227,
+      "favorited": 124,
       "tags": [
         "UI",
         "Sounds",
@@ -999,6 +934,39 @@
       "description_zh": "取代管道炸弹\n使用真实的动画和声音\n\n查看我制作的其他变体：\nhttps://steamcommunity.com/workshop/filedetails/?id=3856471824\n\n致谢：\nTeam Breadmen - 制作绝对的 kino\n\n标签： ez2、熵零、坏警察、半条命、hl2"
     },
     {
+      "id": "3858142197",
+      "title": "Weapon Loot System (Sourcemod)",
+      "name": "Weapon Loot System (Sourcemod)",
+      "version": "",
+      "author": "Hưng Syaoron",
+      "creator": "76561198151253644",
+      "preview_url": "https://images.steamusercontent.com/ugc/15726372225915668190/675C74091DE586761D8B3B4AE591D2292BC6A739/",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858142197",
+      "subscriptions": 719,
+      "favorited": 219,
+      "tags": [
+        "Scripts",
+        "Items",
+        "Single Player",
+        "Weapons"
+      ],
+      "time_updated": 1797589136,
+      "updated_at": "2026-12-18T10:18:56+00:00",
+      "description": "A remake of Weapon Gacha, reworked and improved with many new features\n\n Basic information\n ● Based on Borderlands , Weapon gacha add rarity system turns every gun you pick up into a small surprise.The original idea, rarity tiers,amount and beam colors are inspired by Borderlands 2\n\nRarity\nDrop Rate\nBeam Color\n\nN~16-62%Gray\nR15-30%Green\nSR10-25%Blue\nSSR5-15%Purple\nUR4-6%Orange\nLR3-5%Cyan\nLL1-3%Magenta\n\nRates are re-rolled every round (Lucky Map). N takes the remainder\n\n ● For gun: roll damage, clipsize, move speed, crit, firerate, reload speed, manufacturer, attribute, special\n● For melee: roll damage, attack speed, move speed, crit, attribute, special, perk (stun,life steal,cleave,knockback)\n● Special (elememt) are fire, electrice, freeze, flame jet, knockback,....\n\n Weapon Stat Card\n\nAim at any weapon on the ground and a floating 3D stat card appears next to it\n\n[url=https://postimg.cc/mhRXDchT]https://i.postimg.cc/Y2LJdYHL/Screenshot-(939).png\n\n Damage Popup \n\n● Floating damage numbers appear on whatever you shoot\nCritical hits show a four-point star icon next to the number\nElement damage shows with its own icon\n\n[url=https://postimages.org/]https://i.postimg.cc/cC8yY8ss/2026-12-1816-36-43online-video-cutter-com-ezgif-com-optimize.gif\n\n COMMAND MENU \n- Type !wgpanel to open a menu listing all Weapon Gacha commands\n\n  Add banner and Event  \n\nTrigger when player leaves saferoom\n\n◻️ Banners (always active)\n\n◽Group banners (Weapon have rainbow beam color that buff for team - no stack, trigger when anyone take a this weapon)\n◽ Muse : 9% freeshot\n◽ Aqours: 9% move speed\n◽ Niji:12% healing more health\n◽Liella: 11% damage reduce\n◽ Damage/Fire Rate/Move Speed/Reload/Clip Size Up or Down ,  one stat gets buffed or nerfed\n\n◻️ Events (50% chance):\n\n◽ Underdog Boost - low rarities get stat buffs\n◽Fire Element Up - fire effect proc rate up\n◽ No Special! - no special effects \n◽ Guaranteed Special! - every weapon gets a special effect\n◽ SI Drop! / Tank Drop! ( Si drop all rariti",
+      "file_url": "https://cdn.steamusercontent.com/ugc/14941817704476252977/D4349FD82FA30C6282D1DF3D025DD1B4B262CFFA/",
+      "url": "https://cdn.steamusercontent.com/ugc/14941817704476252977/D4349FD82FA30C6282D1DF3D025DD1B4B262CFFA/",
+      "size": -1,
+      "size_human": "9.91 MB",
+      "sha256": "",
+      "score": 0.504951,
+      "votes_up": 1,
+      "votes_down": 0,
+      "time_created": 1797589136,
+      "thumb_url": "thumbs/3858142197.jpg",
+      "title_zh": "武器战利品系统（Souremod）",
+      "description_zh": "武器扭蛋的重制版，经过重新设计和改进，增加了许多新功能\n\n 基本信息\n ● 基于《无主之地》，武器扭蛋添加了稀有度系统，让你拿起的每一把枪都变成一个小惊喜。最初的想法、稀有度等级、数量和光束颜色均受到《无主之地 2》的启发\n\n稀有度\n掉落率\n光束颜色\n\nN~16-62%灰色\nR15-30%绿\nSR10-25%蓝色\nSSR5-15%紫色\nUR4-6%橙色\nLR3-5%青色\nLL1-3%洋红色\n\n每轮赔率都会重新滚动（幸运地图）。 N取余数\n\n ● 对于枪：滚动伤害、剪辑大小、移动速度、暴击、射速、装填速度、制造商、属性、特殊\n● 近战：掷骰伤害、攻击速度、移动速度、暴击、属性、特殊、加成（眩晕、生命偷取、顺劈斩、击退）\n●特殊（元素）有火，电，冰冻，火焰喷射，击退，....\n\n 武器统计卡\n\n瞄准地面上的任何武器，旁边会出现一个浮动的 3D 统计卡\n\n[url=https://postimg.cc"
+    },
+    {
       "id": "3859829774",
       "title": "Dark Harvest",
       "name": "Dark Harvest",
@@ -1007,8 +975,8 @@
       "creator": "76561199528630660",
       "preview_url": "https://images.steamusercontent.com/ugc/18290663178074192180/65D6F950A781416A32DB2C373DD75960AC6D3F82/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859829774",
-      "subscriptions": 151,
-      "favorited": 63,
+      "subscriptions": 197,
+      "favorited": 74,
       "tags": [
         "Single Player",
         "Co-op",
@@ -1039,8 +1007,8 @@
       "creator": "76561199258990944",
       "preview_url": "https://images.steamusercontent.com/ugc/14932945902949871444/F850B366A5A80D005D487B27C228181EA7D6EF1A/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856673435",
-      "subscriptions": 180,
-      "favorited": 183,
+      "subscriptions": 184,
+      "favorited": 184,
       "tags": [
         "UI",
         "Survivors",
@@ -1073,7 +1041,7 @@
       "creator": "76561198904705980",
       "preview_url": "https://images.steamusercontent.com/ugc/10726178085408322009/CB6BC946C264D70D7E145D2A5EACB7CF45AB3E06/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855752028",
-      "subscriptions": 314,
+      "subscriptions": 315,
       "favorited": 201,
       "tags": [
         "Miscellaneous",
@@ -1106,8 +1074,8 @@
       "creator": "76561199874243942",
       "preview_url": "https://images.steamusercontent.com/ugc/11071803860861557071/93CF8884B35255764107FA919C4CFADF1437FE1E/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858566418",
-      "subscriptions": 252,
-      "favorited": 52,
+      "subscriptions": 256,
+      "favorited": 53,
       "tags": [
         "UI",
         "Sounds",
@@ -1139,7 +1107,7 @@
       "creator": "76561198198205999",
       "preview_url": "https://images.steamusercontent.com/ugc/9388393528615409086/D4D0B0AD7A1D1C4C2FEAE6D69B03568456C2B826/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857151430",
-      "subscriptions": 396,
+      "subscriptions": 397,
       "favorited": 122,
       "tags": [
         "Miscellaneous",
@@ -1171,7 +1139,7 @@
       "creator": "76561199029190699",
       "preview_url": "https://images.steamusercontent.com/ugc/14177900640388948438/F0ACA7E119E3D5B8EBBD7E073BC1E659331F592E/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856817128",
-      "subscriptions": 179,
+      "subscriptions": 182,
       "favorited": 85,
       "tags": [
         "Survivors",
@@ -1204,8 +1172,8 @@
       "creator": "76561199221071114",
       "preview_url": "https://images.steamusercontent.com/ugc/12090148901171910641/B8661198D70EF132D3C2D472E3CA20369328BFB0/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857063053",
-      "subscriptions": 144,
-      "favorited": 91,
+      "subscriptions": 145,
+      "favorited": 92,
       "tags": [
         "Miscellaneous",
         "Textures"
@@ -1235,8 +1203,8 @@
       "creator": "76561199473847465",
       "preview_url": "https://images.steamusercontent.com/ugc/11008919585864883590/157ADDD29392278A602224EB2AC55F6992480B88/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856057821",
-      "subscriptions": 483,
-      "favorited": 249,
+      "subscriptions": 487,
+      "favorited": 250,
       "tags": [
         "UI",
         "Survivors",
@@ -1269,7 +1237,7 @@
       "creator": "76561198063556027",
       "preview_url": "https://images.steamusercontent.com/ugc/13014040285155380858/FB57897F307C0434DC4011920E8DDD0D8ED536C6/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857018614",
-      "subscriptions": 75,
+      "subscriptions": 74,
       "favorited": 82,
       "tags": [
         "Miscellaneous"
@@ -1299,7 +1267,7 @@
       "creator": "76561199773490471",
       "preview_url": "https://images.steamusercontent.com/ugc/16188235776743272659/E6371B31AB6C38AD7D688253AA42C4452C4AF444/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856745088",
-      "subscriptions": 290,
+      "subscriptions": 303,
       "favorited": 76,
       "tags": [
         "Survivors",
@@ -1323,6 +1291,38 @@
       "description_zh": "用 Deltarune 黑暗版本中的风格化 Ralsei 取代 Ellis。\n\n包括匹配的第一人称手臂、面部弯曲、自定义大厅、HUD 和失能肖像。\n\n制作人员\n基础模型：CryptiaCurves\nLeft 4 Dead 2 端口和图标：mjvne"
     },
     {
+      "id": "3859897778",
+      "title": "TUMTaRA - Foliage & Plants",
+      "name": "TUMTaRA - Foliage & Plants",
+      "version": "",
+      "author": "мяFunreal",
+      "creator": "76561198032510500",
+      "preview_url": "https://images.steamusercontent.com/ugc/13337995981119848182/58FB98025AD6A4C1E94DFE826E6BB234113DE357/",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859897778",
+      "subscriptions": 40,
+      "favorited": 9,
+      "tags": [
+        "Campaigns",
+        "Miscellaneous",
+        "Co-op"
+      ],
+      "time_updated": 1797791814,
+      "updated_at": "2026-12-20T18:36:54+00:00",
+      "description": "This pack of four maps is made to test foliage and grass sprites.\nThe Foliage map separates small/medium, swamp, and large plants.\n\nThe Grass maps contains every grass sprite for each spritecard.\nShooting the floor swaps the texture, to test visibility against.\nRemember, editing the vbsp has no impoct on finished maps. \nThe map is only to test replacements of the grass spritecard texture!\n\nMapnames:\nTUMTaRA_Foliage_Plants\nTUMTaRA_Grass_Css\nTUMTaRA_Grass_Overgrown\nTUMTaRA_Grass_Rural\nDo not ask me any questions before you read the FAQ!\n>>>[url=http://steamcommunity.com/workshop/filedetails/discussion/469986973/1700541698694786076/]FAQ<<<\n[url=https://ko-fi.com/mrfunreal]https://raw.githubusercontent.com/Mrfunreal/Various/refs/heads/main/images/Ko-Fi_smaller.png\nI also have [url=http://paypal.me/MrFunrealModding]Paypal and a [url=http://discord.gg/5eDA7CE]Discord server\nModifications or Redistribution of this addon without explicit permission is prohibited.\nThis item is not authorized to be posted on steam, except by [url=https://steamcommunity.com/id/funreal]мяFunreal (Id: funreal)",
+      "file_url": "https://cdn.steamusercontent.com/ugc/11408462811376373213/C01251C34B75478EE255B6D6866093C28AE6A58F/",
+      "url": "https://cdn.steamusercontent.com/ugc/11408462811376373213/C01251C34B75478EE255B6D6866093C28AE6A58F/",
+      "size": -1,
+      "size_human": "18.94 MB",
+      "sha256": "",
+      "score": 0.514563,
+      "votes_up": 3,
+      "votes_down": 0,
+      "time_created": 1797791814,
+      "thumb_url": "thumbs/3859897778.jpg",
+      "title_zh": "TUMTaRA - 树叶和植物",
+      "description_zh": "这包四张地图是为了测试树叶和草精灵而制作的。\n树叶地图区分了小型/中型、沼泽和大型植物。\n\n草地图包含每个精灵卡的每个草精灵。\n拍摄地板会交换纹理，以测试可见度。\n请记住，编辑 vbsp 对完成的地图没有影响。 \n该地图仅用于测试草精灵卡纹理的替换！\n\n地图名称：\nTUMTaRA_观叶植物\nTUMTaRA_Grass_Css\nTUMTaRA_Grass_Overgrown\nTUMTaRA_Grass_Rural\n在阅读常见问题解答之前，不要问我任何问题！\n>>>[url=http://steamcommunity.com/workshop/filedetails/discussion/469986973/1700541698694786076/]常见问题解答<<<\n[url=https://ko-fi.com/mrfunreal]https://raw.githubusercontent.com/Mrfunreal/Various/refs/heads/main/images/Ko-Fi_smaller.png\n我还有 [url=http://paypal.me/MrFunrealModding]Paypal 和 [url=http://discord.gg/5eDA7CE]Discord 服务器\n修改或重新"
+    },
+    {
       "id": "3859715113",
       "title": "IW Auger (M60)",
       "name": "IW Auger (M60)",
@@ -1331,8 +1331,8 @@
       "creator": "76561198892040769",
       "preview_url": "https://images.steamusercontent.com/ugc/14476079806693671310/20D71EE5D1AF3EB3AD0189BB88B4BA2D6A96FC2F/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859715113",
-      "subscriptions": 67,
-      "favorited": 30,
+      "subscriptions": 73,
+      "favorited": 31,
       "tags": [
         "Sounds",
         "Models",
@@ -1366,8 +1366,8 @@
       "creator": "76561198312240212",
       "preview_url": "https://images.steamusercontent.com/ugc/13053145501189446965/584D4662F42B24487D87DC464EF6B5E10760A586/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856418610",
-      "subscriptions": 668,
-      "favorited": 339,
+      "subscriptions": 673,
+      "favorited": 340,
       "tags": [
         "Common Infected",
         "Models",
@@ -1398,8 +1398,8 @@
       "creator": "76561198011766888",
       "preview_url": "https://images.steamusercontent.com/ugc/17635458018341440992/107516E3ADA8B68E05D7B9734D7895A6A65589FB/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856872565",
-      "subscriptions": 225,
-      "favorited": 185,
+      "subscriptions": 228,
+      "favorited": 186,
       "tags": [
         "Survivors",
         "Nick",
@@ -1431,7 +1431,7 @@
       "creator": "76561199845706982",
       "preview_url": "https://images.steamusercontent.com/ugc/14841212494475291754/DF96FB1A2DFCD54E19FD617A0700046D3D06B0F4/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856503328",
-      "subscriptions": 719,
+      "subscriptions": 727,
       "favorited": 220,
       "tags": [
         "Survivors",
@@ -1462,7 +1462,7 @@
       "creator": "76561198109916965",
       "preview_url": "https://images.steamusercontent.com/ugc/15710753380405905468/0ADD6D392901015BDDD8C969484665FDF68C50DB/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858087076",
-      "subscriptions": 70,
+      "subscriptions": 75,
       "favorited": 38,
       "tags": [
         "Witch",
@@ -1493,7 +1493,7 @@
       "creator": "76561198908436129",
       "preview_url": "https://images.steamusercontent.com/ugc/13815636759364025937/92E00C90FCF20F6DEF866A3EF794AEDCF18CE540/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857047540",
-      "subscriptions": 427,
+      "subscriptions": 426,
       "favorited": 201,
       "tags": [
         "UI",
@@ -1521,38 +1521,6 @@
       "description_zh": "模组目前仍然为测试版\n目前仅有一辆载具 Porsche 911 Carrera S (992.1)。其拥有一些交互，如果你喜欢这个企划，还请多多提出关于此模组的意见和建议！\n\n模组演示视频https://www.bilibili.com/video/BV11NUuz6EkR/\n\n车辆放置\n\nShift + R 打开车库，选择「模组载具」里的 911。选装后点「保存配置」，回到主菜单再点「放置」。\n看向开阔地面。轮廓变绿时按游戏的「使用」(默认为E) 键确认，按 R 取消。\n靠近左门上主驾，靠近右门上副驾。按「使用」键上下车。\n\n如果想改键位，可在选车界面上面的设置——按键设置中切换。模组不会自动改键。\n\n驾驶与选装\n\nW 前进，S 制动，停稳后继续按 S 倒车。A / D 转向，空格拉手刹，R 切换人称。\n第一人称对准开关后按鼠标左键，可以点火、换挡、操作车窗和雨刷。第一人称中控屏幕可交互，仪表有真实G值表，转速表等。车外对准前备箱或后机盖可开合。后发动机散热风扇会在特定温度下旋转\n按 G 切换街机与手动模式。若 G 没反应，可在游戏控制台输入 bind \"g\" \"+grenade2\" 这会替换 G 原来的绑定。驾驶设置可锁定手动模式、调整视角灵敏度和高速最大转向角，默认上限为 6.5°。\n7 种车漆、3 款轮毂、5 款轮胎、2 套制动系统。仪表显示车速、转速、挡位和四轮温度，每款轮胎和刹车有对应函数，有最佳工作温度区间。如果选装碳陶刹车，刹车时刹车片会变红。\n\n兼容性\n单局最多 10 辆，换图后重新放置。仅房主可以放车。其他公共服务器无法靠本地订阅启用此功能。若车库无法打开，请检查是否与其他覆盖 director_base_addon.nut 的模组冲突。\n联机时，所有玩家均需订阅并启用本模组，由房主选择本地服务器创建游戏。\n\n本作品为Beta 版，希望大家能在评论区积极发表意见！《上海天马赛车场》 大概会在本作品发布一周后上传创意工坊，目前还在积极测试中"
     },
     {
-      "id": "3859897778",
-      "title": "TUMTaRA - Foliage & Plants",
-      "name": "TUMTaRA - Foliage & Plants",
-      "version": "",
-      "author": "мяFunreal",
-      "creator": "76561198032510500",
-      "preview_url": "https://images.steamusercontent.com/ugc/13337995981119848182/58FB98025AD6A4C1E94DFE826E6BB234113DE357/",
-      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859897778",
-      "subscriptions": 38,
-      "favorited": 9,
-      "tags": [
-        "Campaigns",
-        "Miscellaneous",
-        "Co-op"
-      ],
-      "time_updated": 1797791814,
-      "updated_at": "2026-12-20T18:36:54+00:00",
-      "description": "This pack of four maps is made to test foliage and grass sprites.\nThe Foliage map separates small/medium, swamp, and large plants.\n\nThe Grass maps contains every grass sprite for each spritecard.\nShooting the floor swaps the texture, to test visibility against.\nRemember, editing the vbsp has no impoct on finished maps. \nThe map is only to test replacements of the grass spritecard texture!\n\nMapnames:\nTUMTaRA_Foliage_Plants\nTUMTaRA_Grass_Css\nTUMTaRA_Grass_Overgrown\nTUMTaRA_Grass_Rural\nDo not ask me any questions before you read the FAQ!\n>>>[url=http://steamcommunity.com/workshop/filedetails/discussion/469986973/1700541698694786076/]FAQ<<<\n[url=https://ko-fi.com/mrfunreal]https://raw.githubusercontent.com/Mrfunreal/Various/refs/heads/main/images/Ko-Fi_smaller.png\nI also have [url=http://paypal.me/MrFunrealModding]Paypal and a [url=http://discord.gg/5eDA7CE]Discord server\nModifications or Redistribution of this addon without explicit permission is prohibited.\nThis item is not authorized to be posted on steam, except by [url=https://steamcommunity.com/id/funreal]мяFunreal (Id: funreal)",
-      "file_url": "https://cdn.steamusercontent.com/ugc/11408462811376373213/C01251C34B75478EE255B6D6866093C28AE6A58F/",
-      "url": "https://cdn.steamusercontent.com/ugc/11408462811376373213/C01251C34B75478EE255B6D6866093C28AE6A58F/",
-      "size": -1,
-      "size_human": "18.94 MB",
-      "sha256": "",
-      "score": 0.514563,
-      "votes_up": 3,
-      "votes_down": 0,
-      "time_created": 1797791814,
-      "thumb_url": "thumbs/3859897778.jpg",
-      "title_zh": "TUMTaRA - 树叶和植物",
-      "description_zh": "这包四张地图是为了测试树叶和草精灵而制作的。\n树叶地图区分了小型/中型、沼泽和大型植物。\n\n草地图包含每个精灵卡的每个草精灵。\n拍摄地板会交换纹理，以测试可见度。\n请记住，编辑 vbsp 对完成的地图没有影响。 \n该地图仅用于测试草精灵卡纹理的替换！\n\n地图名称：\nTUMTaRA_观叶植物\nTUMTaRA_Grass_Css\nTUMTaRA_Grass_Overgrown\nTUMTaRA_Grass_Rural\n在阅读常见问题解答之前，不要问我任何问题！\n>>>[url=http://steamcommunity.com/workshop/filedetails/discussion/469986973/1700541698694786076/]常见问题解答<<<\n[url=https://ko-fi.com/mrfunreal]https://raw.githubusercontent.com/Mrfunreal/Various/refs/heads/main/images/Ko-Fi_smaller.png\n我还有 [url=http://paypal.me/MrFunrealModding]Paypal 和 [url=http://discord.gg/5eDA7CE]Discord 服务器\n修改或重新"
-    },
-    {
       "id": "3859896779",
       "title": "TUMTaRA - Dead Bodies",
       "name": "TUMTaRA - Dead Bodies",
@@ -1561,7 +1529,7 @@
       "creator": "76561198032510500",
       "preview_url": "https://images.steamusercontent.com/ugc/10908829812379739916/6EC7725330FA048654E9E482E275FB7557FD688B/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859896779",
-      "subscriptions": 37,
+      "subscriptions": 41,
       "favorited": 9,
       "tags": [
         "Miscellaneous",
@@ -1592,8 +1560,8 @@
       "creator": "76561198051936087",
       "preview_url": "https://images.steamusercontent.com/ugc/17431976943374036518/665FA3D9EA988F72E557D033A234E75D2CA9BC24/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857067499",
-      "subscriptions": 364,
-      "favorited": 163,
+      "subscriptions": 370,
+      "favorited": 165,
       "tags": [
         "Miscellaneous",
         "Items",
@@ -1625,7 +1593,7 @@
       "creator": "76561198279098225",
       "preview_url": "https://images.steamusercontent.com/ugc/9669413779344324720/F465AAC6A304DE2189D61F52D49A332992450E65/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856846769",
-      "subscriptions": 515,
+      "subscriptions": 521,
       "favorited": 138,
       "tags": [
         "Survivors",
@@ -1649,6 +1617,37 @@
       "description_zh": "关于\n由 MICA Team 开发的《少女前线》（GFL）中的“Lisbeth”。  该项目是非商业性的。所有原创角色、模型和材料均属于其各自创作者的财产。\n\n她是少女前线的回归角色。\n\n特点\n- 定制比例\n- 定制第一人称武器\n- 自定义面部动画和眼球追踪\n- 自定义幸存者VGUI\n- 自定义阴影\n- 程序和抖动骨骼（服装、头发等......）\n- 婴儿潮一代胆汁/呕吐物兼容\n\n优化\n- 贴花未渲染\n- 细节级别 (LOD)\n\n已知问题\n- 它会在 TUMTaRA 的地图上崩溃，不要责怪地图制作者。  我尽了最大努力来优化，但常规的战役地图仍然可以正常工作。\n\n制作人员\n\n云嘉团队\n原始模型资产\n托皮\n资产撕裂、装配、材料和移植"
     },
     {
+      "id": "3858095433",
+      "title": "COD:MW2026 Oden (AK)",
+      "name": "COD:MW2026 Oden (AK)",
+      "version": "",
+      "author": "Animal33",
+      "creator": "76561198166586745",
+      "preview_url": "https://images.steamusercontent.com/ugc/11269826183998305727/9790E5042BA6C7D9CAC225DAE295DADE06A49DF8/",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858095433",
+      "subscriptions": 379,
+      "favorited": 88,
+      "tags": [
+        "Weapons",
+        "Rifle"
+      ],
+      "time_updated": 1797578996,
+      "updated_at": "2026-12-18T07:29:56+00:00",
+      "description": "Oden. \n[img=https://raw.githubusercontent.com/BOoOB33/JWK/refs/heads/main/MW4%20LOGO.png]\n\n替换 AK 。\n\n感谢老板 [url=https://steamcommunity.com/profiles/76561199079582996/]Dandelion   的无私贡献！\n如需贴皮需联系  [url=https://steamcommunity.com/profiles/76561199079582996/]Dandelion   老师。\n\n模型和材质：Infinity Ward\n动画：Infinity Ward\n移植：[url=https://steamcommunity.com/profiles/76561198166586745/]Animal33  \n\n标签：Infinity Ward；Call of Duty: MW4 \n\n[img=https://raw.githubusercontent.com/BOoOB33/JWK/main/Animal33.png]",
+      "file_url": "https://cdn.steamusercontent.com/ugc/12474514964379720456/7AC2F3EF93E94CF8DCB5EAA5A840CF9474FD5873/",
+      "url": "https://cdn.steamusercontent.com/ugc/12474514964379720456/7AC2F3EF93E94CF8DCB5EAA5A840CF9474FD5873/",
+      "size": -1,
+      "size_human": "208.05 MB",
+      "sha256": "",
+      "score": 0,
+      "votes_up": 0,
+      "votes_down": 0,
+      "time_created": 1797578996,
+      "thumb_url": "thumbs/3858095433.jpg",
+      "title_zh": "COD：MW2026 奥登 (AK)",
+      "description_zh": "Oden. \n[img=https://raw.githubusercontent.com/BOoOB33/JWK/refs/heads/main/MW4%20LOGO.png]\n\n替换 AK 。\n\n感谢老板 [url=https://steamcommunity.com/profiles/76561199079582996/]Dandelion   的无私贡献！\n如需贴皮需联系  [url=https://steamcommunity.com/profiles/76561199079582996/]Dandelion   老师。\n\n模型和材质：Infinity Ward\n动画：Infinity Ward\n移植：[url=https://steamcommunity.com/profiles/76561198166586745/]Animal33  \n\n标签：Infinity Ward；Call of Duty: MW4 \n\n[img=https://raw.githubusercontent.com/BOoOB33/JWK/main/Animal33.png]"
+    },
+    {
       "id": "3857799208",
       "title": "Rats",
       "name": "Rats",
@@ -1657,8 +1656,8 @@
       "creator": "76561198730592447",
       "preview_url": "https://images.steamusercontent.com/ugc/13052131296641502001/445FB6972C098BD198552F57D4FAEDA4DB6FE8E6/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857799208",
-      "subscriptions": 72,
-      "favorited": 104,
+      "subscriptions": 71,
+      "favorited": 105,
       "tags": [
         "Other",
         "Models",
@@ -1694,8 +1693,8 @@
       "creator": "76561198109916965",
       "preview_url": "https://images.steamusercontent.com/ugc/15662309024199248928/E4B05D81686010835B39271FB28833BB8FAD46BC/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857789798",
-      "subscriptions": 74,
-      "favorited": 67,
+      "subscriptions": 76,
+      "favorited": 69,
       "tags": [
         "Scripts",
         "Survivors"
@@ -1725,8 +1724,8 @@
       "creator": "76561198279098225",
       "preview_url": "https://images.steamusercontent.com/ugc/11256997393582771451/384AFE7BB5E9436ADDC82820797C86A72419A059/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856847071",
-      "subscriptions": 1159,
-      "favorited": 177,
+      "subscriptions": 1163,
+      "favorited": 178,
       "tags": [
         "Survivors",
         "Bill",
@@ -1757,7 +1756,7 @@
       "creator": "76561198279098225",
       "preview_url": "https://images.steamusercontent.com/ugc/11158935934079058526/D4AE31DAC6DA3AD4203EA6339B878E453F141D8A/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856257816",
-      "subscriptions": 1574,
+      "subscriptions": 1578,
       "favorited": 134,
       "tags": [
         "Survivors",
@@ -1788,8 +1787,8 @@
       "creator": "76561199845706982",
       "preview_url": "https://images.steamusercontent.com/ugc/15930528347727145445/838CACA381A0B08F21251FFD2256BE45EB5CF0AE/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859591412",
-      "subscriptions": 45,
-      "favorited": 25,
+      "subscriptions": 48,
+      "favorited": 26,
       "tags": [
         "Other",
         "Models",
@@ -1858,7 +1857,7 @@
       "preview_url": "https://images.steamusercontent.com/ugc/9940590492375937105/C7201FE31E5532AC11F36AF05709DDA2A995C14C/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857471519",
       "subscriptions": 160,
-      "favorited": 96,
+      "favorited": 97,
       "tags": [
         "Shotgun",
         "Textures",
@@ -1883,37 +1882,6 @@
       "description_zh": "“ish”是因为这只是纹理移植。\n我的意思是，我把 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3348802226]Kreze 的纹理放在 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3827231461]Madd Slayer 的 Mod 上\n\n学分：\n纹理：Kreze\n原型号：Sirgibsalot\n动画：NMRiH Team、Lever Games、tomaz\n编译/装配/HUD 图标：Madd Slayer\n不喜欢l4d1风格的动画：我"
     },
     {
-      "id": "3858095433",
-      "title": "COD:MW2026 Oden (AK)",
-      "name": "COD:MW2026 Oden (AK)",
-      "version": "",
-      "author": "Animal33",
-      "creator": "76561198166586745",
-      "preview_url": "https://images.steamusercontent.com/ugc/11269826183998305727/9790E5042BA6C7D9CAC225DAE295DADE06A49DF8/",
-      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858095433",
-      "subscriptions": 378,
-      "favorited": 87,
-      "tags": [
-        "Weapons",
-        "Rifle"
-      ],
-      "time_updated": 1797578996,
-      "updated_at": "2026-12-18T07:29:56+00:00",
-      "description": "Oden. \n[img=https://raw.githubusercontent.com/BOoOB33/JWK/refs/heads/main/MW4%20LOGO.png]\n\n替换 AK 。\n\n感谢老板 [url=https://steamcommunity.com/profiles/76561199079582996/]Dandelion   的无私贡献！\n如需贴皮需联系  [url=https://steamcommunity.com/profiles/76561199079582996/]Dandelion   老师。\n\n模型和材质：Infinity Ward\n动画：Infinity Ward\n移植：[url=https://steamcommunity.com/profiles/76561198166586745/]Animal33  \n\n标签：Infinity Ward；Call of Duty: MW4 \n\n[img=https://raw.githubusercontent.com/BOoOB33/JWK/main/Animal33.png]",
-      "file_url": "https://cdn.steamusercontent.com/ugc/12474514964379720456/7AC2F3EF93E94CF8DCB5EAA5A840CF9474FD5873/",
-      "url": "https://cdn.steamusercontent.com/ugc/12474514964379720456/7AC2F3EF93E94CF8DCB5EAA5A840CF9474FD5873/",
-      "size": -1,
-      "size_human": "208.05 MB",
-      "sha256": "",
-      "score": 0,
-      "votes_up": 0,
-      "votes_down": 0,
-      "time_created": 1797578996,
-      "thumb_url": "thumbs/3858095433.jpg",
-      "title_zh": "COD：MW2026 奥登 (AK)",
-      "description_zh": "Oden. \n[img=https://raw.githubusercontent.com/BOoOB33/JWK/refs/heads/main/MW4%20LOGO.png]\n\n替换 AK 。\n\n感谢老板 [url=https://steamcommunity.com/profiles/76561199079582996/]Dandelion   的无私贡献！\n如需贴皮需联系  [url=https://steamcommunity.com/profiles/76561199079582996/]Dandelion   老师。\n\n模型和材质：Infinity Ward\n动画：Infinity Ward\n移植：[url=https://steamcommunity.com/profiles/76561198166586745/]Animal33  \n\n标签：Infinity Ward；Call of Duty: MW4 \n\n[img=https://raw.githubusercontent.com/BOoOB33/JWK/main/Animal33.png]"
-    },
-    {
       "id": "3857573302",
       "title": "Fitted Thicc Mythra - Bill",
       "name": "Fitted Thicc Mythra - Bill",
@@ -1922,8 +1890,8 @@
       "creator": "76561199845706982",
       "preview_url": "https://images.steamusercontent.com/ugc/14097350699712505655/2B7E58748023FD1A6723C54F3168DD74D070E6FA/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857573302",
-      "subscriptions": 481,
-      "favorited": 103,
+      "subscriptions": 489,
+      "favorited": 105,
       "tags": [
         "Survivors",
         "Bill"
@@ -1953,8 +1921,8 @@
       "creator": "76561198994978356",
       "preview_url": "https://images.steamusercontent.com/ugc/15529133523073606066/9F34C78733B0FAB393ED31D430AFA5F6F6303A5E/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859818117",
-      "subscriptions": 17,
-      "favorited": 25,
+      "subscriptions": 24,
+      "favorited": 29,
       "tags": [
         "Weapons"
       ],
@@ -1975,40 +1943,6 @@
       "description_zh": "== CN ==\n\n此插件更改 Viewmodel Sway mod (https://steamcommunity.com/sharedfiles/filedetails/?id=3126785129) 的手/视图模型位置以匹配 Minmode Viewmodels (https://steamcommunity.com/sharedfiles/filedetails/?id=2291231800)。\n它是使用 $origin 命令 (https://developer.valvesoftware.com/wiki/$origin) 制作的。\n如果有人感兴趣，可以在所有 .qc 文件中将其设置为 $origin 0 0 4.5。\n上帝保佑 XENORT 发布他们很棒的 mod 的源文件！\n如果没有原始源文件，由于编译错误，该插件将不可能实现。\n学分：\ns1wx3 - 向所有文件添加一行代码哈哈）\nXENORT - gigachad 原始 Viewmodel Sway 插件的创建者\nMFS - Minmode Viewmodels 的创建者\n\n== 茹 ==\n\nViewmodel Sway(https://steamcommunity.com/sharedfiles/filedetails/?id=3126785129) 与 Minmode Viewmod 相同"
     },
     {
-      "id": "3859651581",
-      "title": "Blue Archive - Kuromi Serika (Swimsuit Ver.) - Nick",
-      "name": "Blue Archive - Kuromi Serika (Swimsuit Ver.) - Nick",
-      "version": "",
-      "author": "AndreaGTACJ",
-      "creator": "76561198801472594",
-      "preview_url": "https://images.steamusercontent.com/ugc/16442898796697142384/294C912B13C0514BBF246CFD52684D490F913FD4/",
-      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859651581",
-      "subscriptions": 44,
-      "favorited": 28,
-      "tags": [
-        "UI",
-        "Survivors",
-        "Nick",
-        "Models",
-        "Textures"
-      ],
-      "time_updated": 1797770154,
-      "updated_at": "2026-12-20T12:35:54+00:00",
-      "description": "\"I'm Kuromi Serika, and there will be no slacking on my watch. Understood?\" - Kuromi Serika\"\n\nKuromi Serika (Swimsuit Ver.) from the video game named Blue Archive replaces as Nick. \n\nPort's features:\nJiggle Bones,\nVRD,\nOutlines,\nEyes and\nV_Arms.\n\nCredits:\nAndreaGTACJ (Myself): Ported the model into the game\nMihoyo (devs): Created the model and the textures for the most part\n\nI'm available for commissions. if you want to leave your free request,\nfeel free to do so by leaving it in the comments section.\nBe aware that not all requests are fully guaranteed to be finished, even if read and accepted.\n\n(Keep your expectations low, and you won't be disappointed)\n\nAlso!\nDon't hesitate to give me feedback! It's the only way for me to improve!",
-      "file_url": "https://cdn.steamusercontent.com/ugc/14282405152635382990/C24126E430B38FCBF77BA43FB7D0F686B01AB800/",
-      "url": "https://cdn.steamusercontent.com/ugc/14282405152635382990/C24126E430B38FCBF77BA43FB7D0F686B01AB800/",
-      "size": -1,
-      "size_human": "5.31 MB",
-      "sha256": "",
-      "score": 0.514563,
-      "votes_up": 3,
-      "votes_down": 0,
-      "time_created": 1797770154,
-      "thumb_url": "thumbs/3859651581.jpg",
-      "title_zh": "蓝色档案馆 - Kuromi Serika (泳装版) - Nick",
-      "description_zh": "「我是黑美瑟里卡，我的值班不会偷懒。明白吗？」 ——瑟里卡黑美”\n\n电子游戏《蓝色档案》中的黑美瑟里卡（泳装版）取代尼克。 \n\n港口特点：\n摇动骨头，\nVRD，\n轮廓，\n眼睛和\nV_武器。\n\n学分：\nAndreaGTACJ（我自己）：将模型移植到游戏中\nMihoyo（开发者）：创建了大部分模型和纹理\n\n我可以接受佣金。如果您想留下您的免费请求，\n请随意将其留在评论部分。\n请注意，即使已阅读并接受，也不能完全保证所有请求都能完成。\n\n（降低期望，你就不会失望）\n\n还有！\n请随时给我反馈！这是我进步的唯一途径！"
-    },
-    {
       "id": "3858601792",
       "title": "仿《暗区突围》HK416 灼目之星「可露凯」替换军用狙击步枪 | Military Sniper",
       "name": "仿《暗区突围》HK416 灼目之星「可露凯」替换军用狙击步枪 | Military Sniper",
@@ -2017,7 +1951,7 @@
       "creator": "76561198079035608",
       "preview_url": "https://images.steamusercontent.com/ugc/12768460544342503913/A87F1D3C488F16249E6FAB943C8F59DF0BE05AD4/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858601792",
-      "subscriptions": 2040,
+      "subscriptions": 2048,
       "favorited": 351,
       "tags": [
         "UI",
@@ -2079,8 +2013,8 @@
       "creator": "76561199845706982",
       "preview_url": "https://images.steamusercontent.com/ugc/14248080418437816447/63935EAAB468DF39B84920C9B0FFBBFDDE5C9624/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857574497",
-      "subscriptions": 405,
-      "favorited": 132,
+      "subscriptions": 410,
+      "favorited": 131,
       "tags": [
         "Survivors",
         "Zoey"
@@ -2110,8 +2044,8 @@
       "creator": "76561199228018911",
       "preview_url": "https://images.steamusercontent.com/ugc/17799807358603982395/F88AE131538E3EEBB45328CE89E021836DEDFA7B/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856553969",
-      "subscriptions": 2373,
-      "favorited": 283,
+      "subscriptions": 2383,
+      "favorited": 286,
       "tags": [
         "Models",
         "Weapons",
@@ -2142,7 +2076,7 @@
       "creator": "76561198978939177",
       "preview_url": "https://images.steamusercontent.com/ugc/10232028173532421954/B0EDA5F93C55F7FC7156B25DC9CE734FEB1D3C2E/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859659478",
-      "subscriptions": 56,
+      "subscriptions": 62,
       "favorited": 26,
       "tags": [
         "Weapons",
@@ -2174,7 +2108,7 @@
       "creator": "76561198288726901",
       "preview_url": "https://images.steamusercontent.com/ugc/10079774370166126341/0200EB2A9F3CC618753166ADAE02EED340CB525A/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856256666",
-      "subscriptions": 64,
+      "subscriptions": 66,
       "favorited": 82,
       "tags": [
         "Ellis",
@@ -2205,7 +2139,7 @@
       "creator": "76561199845706982",
       "preview_url": "https://images.steamusercontent.com/ugc/12910351503471045591/3462276889DBA1E423F2E2C8F75B58A7F47DA337/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856038331",
-      "subscriptions": 1160,
+      "subscriptions": 1168,
       "favorited": 212,
       "tags": [
         "Survivors",
@@ -2236,7 +2170,7 @@
       "creator": "76561199845706982",
       "preview_url": "https://images.steamusercontent.com/ugc/11266039787566116749/5613964904E00C326802945E93B7E1FFAD123C2A/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857574008",
-      "subscriptions": 320,
+      "subscriptions": 326,
       "favorited": 116,
       "tags": [
         "Survivors",
@@ -2259,36 +2193,6 @@
       "description_zh": "由 D.M. 委托\nHazeker 的人体模型\n《大规模近战战斗》中的皮拉，但扮演罗谢尔时她太胖了\n\n 特点： \n- 面部弯曲\n- 眼球追踪\n- 平视显示器图标\n- 定制胆\n- 查看模型手臂\n- 支持换肤\n- 摇动骨头\n\n 学分： \nHazeker - 人体模型\n7EMP3ST - 装备、材质/着色器、编辑"
     },
     {
-      "id": "3855682810",
-      "title": "L4D2 Chaos Mod Mk.II",
-      "name": "L4D2 Chaos Mod Mk.II",
-      "version": "",
-      "author": "ChimiChamo",
-      "creator": "76561198288726901",
-      "preview_url": "https://images.steamusercontent.com/ugc/10453567584495294454/7D4B1B903694A95F51AF8973E131836BB462D30A/",
-      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855682810",
-      "subscriptions": 6915,
-      "favorited": 1872,
-      "tags": [
-        "Mutations"
-      ],
-      "time_updated": 1797793659,
-      "updated_at": "2026-12-20T19:07:39+00:00",
-      "description": "A mutation that makes one of 120+ random effects happen every 20 seconds. Sometimes they're good, sometimes they're bad.\n\nThe improvements over the original include it generally being less buggy, and more game-changing effects.\n\nConsole names are \"chaosmod2\" and \"chaosmod2survival\"\n\nNotes:\n-Custom common infected models with new gore can cause crashes with one of the effects",
-      "file_url": "https://cdn.steamusercontent.com/ugc/11491081153740693664/DF9BDAC51875D317FB1306D2510B0B22E2D7C7EA/",
-      "url": "https://cdn.steamusercontent.com/ugc/11491081153740693664/DF9BDAC51875D317FB1306D2510B0B22E2D7C7EA/",
-      "size": -1,
-      "size_human": "6.18 MB",
-      "sha256": "",
-      "score": 0.876126,
-      "votes_up": 339,
-      "votes_down": 5,
-      "time_created": 1797179935,
-      "title_zh": "L4D2 混沌模组 Mk.II",
-      "description_zh": "一种突变，每 20 秒就会产生 120 多种随机效应之一。有时他们很好，有时他们很坏。\n\n相对于原版的改进包括它通常更少的错误，以及更多改变游戏规则的效果。\n\n控制台名称为“chaosmod2”和“chaosmod2survival”\n\n注意事项：\n- 带有新血腥内容的自定义常见受感染模型可能会导致崩溃并产生其中一种效果",
-      "thumb_url": "thumbs/3855682810.jpg"
-    },
-    {
       "id": "3858496560",
       "title": "Call of duty:MW2026 Rezi12 APEX Rechamber /雷兹12 APEX改件 执刑者",
       "name": "Call of duty:MW2026 Rezi12 APEX Rechamber /雷兹12 APEX改件 执刑者",
@@ -2297,7 +2201,7 @@
       "creator": "76561198839797606",
       "preview_url": "https://images.steamusercontent.com/ugc/16394315395690825780/CC71476A375BCDDE1773A7DBC45739D4E15DC7B2/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858496560",
-      "subscriptions": 357,
+      "subscriptions": 363,
       "favorited": 96,
       "tags": [
         "Sounds",
@@ -2332,8 +2236,8 @@
       "creator": "76561198144229031",
       "preview_url": "https://images.steamusercontent.com/ugc/15690126338462227577/C48330DECE5CBE58B82A022BF2B4C782C7C2264F/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857529048",
-      "subscriptions": 381,
-      "favorited": 92,
+      "subscriptions": 387,
+      "favorited": 93,
       "tags": [
         "UI",
         "Sounds",
@@ -2367,8 +2271,8 @@
       "creator": "76561199258990944",
       "preview_url": "https://images.steamusercontent.com/ugc/9943591566430611229/A016C794C624A9A47B6196C15D3285081D0DA4B4/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856670649",
-      "subscriptions": 76,
-      "favorited": 117,
+      "subscriptions": 77,
+      "favorited": 118,
       "tags": [
         "UI",
         "Survivors",
@@ -2401,7 +2305,7 @@
       "creator": "76561198136030285",
       "preview_url": "https://images.steamusercontent.com/ugc/12200014646341083479/0169D2B1DEF53380166FCB4793B68B9560454843/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858013046",
-      "subscriptions": 133,
+      "subscriptions": 135,
       "favorited": 58,
       "tags": [
         "Tank",
@@ -2433,8 +2337,8 @@
       "creator": "76561198041100592",
       "preview_url": "https://images.steamusercontent.com/ugc/13899671984862981714/DD3E0913172A469906A504E3419D928F313549B5/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856494738",
-      "subscriptions": 76,
-      "favorited": 43,
+      "subscriptions": 77,
+      "favorited": 44,
       "tags": [
         "Campaigns",
         "Sounds"
@@ -2464,7 +2368,7 @@
       "creator": "76561198804649132",
       "preview_url": "https://images.steamusercontent.com/ugc/18291408854001278857/E588ED1F04EFA61BDE3F98D7241D2A0594A4CA6C/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855923524",
-      "subscriptions": 87,
+      "subscriptions": 89,
       "favorited": 66,
       "tags": [],
       "time_updated": 1797208420,
@@ -2492,7 +2396,7 @@
       "creator": "76561198201745425",
       "preview_url": "https://images.steamusercontent.com/ugc/13570115806392361767/4C6E21DBD1B84FF73C89636D4EBE26D63EB86597/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858683277",
-      "subscriptions": 623,
+      "subscriptions": 628,
       "favorited": 111,
       "tags": [
         "Sounds",
@@ -2524,7 +2428,7 @@
       "creator": "76561199874243942",
       "preview_url": "https://images.steamusercontent.com/ugc/18373871947918190088/5C7B858B921FE556DFE7B0764D9D3F8A1B78FC8F/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858568397",
-      "subscriptions": 93,
+      "subscriptions": 94,
       "favorited": 33,
       "tags": [
         "UI",
@@ -2556,7 +2460,7 @@
       "creator": "76561198368470801",
       "preview_url": "https://images.steamusercontent.com/ugc/14050650384382514770/5458A090520451D486249FCF1FB8C737532C5018/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856550984",
-      "subscriptions": 1330,
+      "subscriptions": 1335,
       "favorited": 159,
       "tags": [
         "Sounds",
@@ -2591,7 +2495,7 @@
       "creator": "76561198072480094",
       "preview_url": "https://images.steamusercontent.com/ugc/12338523083511126898/20B1FC4216FA01ACC927D3E9AB6451F005CF50B0/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859911276",
-      "subscriptions": 9,
+      "subscriptions": 13,
       "favorited": 21,
       "tags": [
         "UI",
@@ -2625,7 +2529,7 @@
       "creator": "76561198313392527",
       "preview_url": "https://images.steamusercontent.com/ugc/10321719451390052615/A82EFB96E2976E83D410A639CF6FBB440587EC26/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856336551",
-      "subscriptions": 124,
+      "subscriptions": 126,
       "favorited": 28,
       "tags": [
         "Survivors",
@@ -2656,8 +2560,8 @@
       "creator": "76561198400756947",
       "preview_url": "https://images.steamusercontent.com/ugc/17390749590871952331/324F937BDD179B8C3478A6628E7053DF80886222/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856901109",
-      "subscriptions": 667,
-      "favorited": 268,
+      "subscriptions": 670,
+      "favorited": 269,
       "tags": [
         "Survivors",
         "Bill",
@@ -2695,8 +2599,8 @@
       "creator": "76561198126258450",
       "preview_url": "https://images.steamusercontent.com/ugc/17901399757011699139/D59702A14E3B237AC36256F479453B21228D3E18/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857155598",
-      "subscriptions": 801,
-      "favorited": 327,
+      "subscriptions": 808,
+      "favorited": 328,
       "tags": [
         "UI",
         "Survivors",
@@ -2729,7 +2633,7 @@
       "creator": "76561198360862572",
       "preview_url": "https://images.steamusercontent.com/ugc/18291927217087060718/4ACC31B85FCCBB0646BE490F547B70E52AE11EA6/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856819856",
-      "subscriptions": 444,
+      "subscriptions": 446,
       "favorited": 112,
       "tags": [
         "UI",
@@ -2761,7 +2665,7 @@
       "creator": "76561199845706982",
       "preview_url": "https://images.steamusercontent.com/ugc/11843087499206223115/ECA07C9A194A809303075E8F1EFCE27EB0B594CA/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857574168",
-      "subscriptions": 288,
+      "subscriptions": 292,
       "favorited": 102,
       "tags": [
         "Survivors",
@@ -2792,7 +2696,7 @@
       "creator": "76561198279098225",
       "preview_url": "https://images.steamusercontent.com/ugc/11196281365555876920/B5DFF138989D2E0AEC3BE4AA32057C5A3E482EFC/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856846301",
-      "subscriptions": 460,
+      "subscriptions": 466,
       "favorited": 103,
       "tags": [
         "Survivors",
@@ -2824,7 +2728,7 @@
       "creator": "76561198201745425",
       "preview_url": "https://images.steamusercontent.com/ugc/13903569534706292477/C2AA2502D332A433B622AB240E031C5FF91A1C5C/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857037187",
-      "subscriptions": 1174,
+      "subscriptions": 1186,
       "favorited": 177,
       "tags": [
         "Sounds",
@@ -2856,8 +2760,8 @@
       "creator": "76561198126258450",
       "preview_url": "https://images.steamusercontent.com/ugc/15315398116474363649/A4968A71BE14B6BFB158CC6949228B67ED39330A/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857155314",
-      "subscriptions": 869,
-      "favorited": 165,
+      "subscriptions": 872,
+      "favorited": 166,
       "tags": [
         "Survivors",
         "Sounds",
@@ -2888,8 +2792,8 @@
       "creator": "76561199214822071",
       "preview_url": "https://images.steamusercontent.com/ugc/18300604560325568200/E83338F9CFC237A48EBACFBEACEA9DFC5FB296CE/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855841686",
-      "subscriptions": 783,
-      "favorited": 130,
+      "subscriptions": 788,
+      "favorited": 132,
       "tags": [
         "Sounds",
         "Models",
@@ -2923,7 +2827,7 @@
       "preview_url": "https://images.steamusercontent.com/ugc/9662618531218783832/C74EF70AE935B4818A87E539C161AA07EAD36025/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857600534",
       "subscriptions": 110,
-      "favorited": 130,
+      "favorited": 131,
       "tags": [
         "Campaigns",
         "Textures"
@@ -2953,7 +2857,7 @@
       "creator": "76561198413701391",
       "preview_url": "https://images.steamusercontent.com/ugc/9571366148200116149/3A6C442420E752818F20DE8C40027236F6D0BB46/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855922358",
-      "subscriptions": 1311,
+      "subscriptions": 1314,
       "favorited": 275,
       "tags": [
         "Weapons",
@@ -2984,8 +2888,8 @@
       "creator": "76561198810535275",
       "preview_url": "https://images.steamusercontent.com/ugc/12331523940072660142/AD907976BBAF9EC38B62CDEB84D8E8928FDFC088/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857628469",
-      "subscriptions": 1230,
-      "favorited": 336,
+      "subscriptions": 1235,
+      "favorited": 337,
       "tags": [
         "Campaigns",
         "Single Player"
@@ -3015,7 +2919,7 @@
       "creator": "76561198360862572",
       "preview_url": "https://images.steamusercontent.com/ugc/13770078761449495295/A2FE3E0CFA048DBA40F58A55601DDFCC8EFD9C60/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856819561",
-      "subscriptions": 730,
+      "subscriptions": 739,
       "favorited": 161,
       "tags": [
         "UI",
@@ -3048,8 +2952,8 @@
       "creator": "76561198978457790",
       "preview_url": "https://images.steamusercontent.com/ugc/15600417057528128606/33337350B7EBDEAE3F67E639D494116F936A09A3/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858226920",
-      "subscriptions": 462,
-      "favorited": 137,
+      "subscriptions": 463,
+      "favorited": 139,
       "tags": [
         "Survivors",
         "Sounds",
@@ -3113,7 +3017,7 @@
       "creator": "76561198961013131",
       "preview_url": "https://images.steamusercontent.com/ugc/12625529119021523201/1BBA2DFB4332ED19DDAE549E691732E3D3F9548A/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857678154",
-      "subscriptions": 63,
+      "subscriptions": 64,
       "favorited": 34,
       "tags": [
         "UI",
@@ -3141,6 +3045,141 @@
       "description_zh": "该武器基于MW3中的M82型号；我添加和删除了某些细节以复制 Blue Archive 中的 Fox-82。\n该武器包括全套 Delta 动画以及“look_pose”。\n\n原型号：Moka\n动画：ThunderKiss65\n编辑：卡斯托夫腊斯克"
     },
     {
+      "id": "3859070129",
+      "title": "Insurgency SKS SD On MzK Animation",
+      "name": "Insurgency SKS SD On MzK Animation",
+      "version": "",
+      "author": "Darkel",
+      "creator": "76561198969801890",
+      "preview_url": "https://images.steamusercontent.com/ugc/12903545251325769100/DAAB1BF32AD20319158009AD3C889458D8FA5D36/",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859070129",
+      "subscriptions": 77,
+      "favorited": 45,
+      "tags": [
+        "Sounds",
+        "Models",
+        "Weapons",
+        "Textures",
+        "Sniper"
+      ],
+      "time_updated": 1797708209,
+      "updated_at": "2026-12-19T19:23:29+00:00",
+      "description": "SKS SD with MzK animation from Insurgency and replaces Hunting Rifle.\n\nFOR MODDERS\nYou can use animation without my permission, but please credit me and MzK\n\nFeatures:\n\nWorld model.\nHas Flashlight.\nHas Suppressor.\nHas Optic.\nOriginal sounds.\nMzK Animation.\n\nCredit;\n\n[url=https://store.steampowered.com/app/222880/Insurgency/] Insurgency:  Model, Textures and Sounds\n\n[url=https://steamcommunity.com/sharedfiles/filedetails/?id=597263891] MzK:  Animation\n\n[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3506411044] Tomaz:  Melee animation\n\n[url=https://store.steampowered.com/app/218620/PAYDAY_2/] PAYDAY 2:  Suppressor\n\nMe: Re-target, Animation edit and compile for L4D2",
+      "file_url": "https://cdn.steamusercontent.com/ugc/12463468902626126257/D97800A5E9704D377BB75D9E51009C0097AD0601/",
+      "url": "https://cdn.steamusercontent.com/ugc/12463468902626126257/D97800A5E9704D377BB75D9E51009C0097AD0601/",
+      "size": -1,
+      "size_human": "28.84 MB",
+      "sha256": "",
+      "score": 0.509804,
+      "votes_up": 2,
+      "votes_down": 0,
+      "time_created": 1797702219,
+      "thumb_url": "thumbs/3859070129.jpg",
+      "title_zh": "叛乱 SKS SD On MzK 动画",
+      "description_zh": "SKS SD 带有 Insurgency 的 MzK 动画并取代了狩猎步枪。\n\n对于改装者\n您可以在未经我许可的情况下使用动画，但请相信我和 MzK\n\n特点：\n\n世界模型。\n有手电筒。\n有抑制器。\n有光学。\n原始声音。\nMzK 动画。\n\n信用;\n\n[url=https://store.steampowered.com/app/222880/Insurgency/] Insurgency：模型、纹理和声音\n\n[url=https://steamcommunity.com/sharedfiles/filedetails/?id=597263891] MzK：动画\n\n[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3506411044] Tomaz：近战动画\n\n[url=https://store.steampowered.com/app/218620/PAYDAY_2/] PAYDAY 2：抑制器\n\n我：L4D2 的重新定位、动画编辑和编译"
+    },
+    {
+      "id": "3858021245",
+      "title": "【蓝色星原：旅谣/Azur Promilia】源 千代 替换 比尔/Minamoto Chiyo replaces Bill",
+      "name": "【蓝色星原：旅谣/Azur Promilia】源 千代 替换 比尔/Minamoto Chiyo replaces Bill",
+      "version": "",
+      "author": "月光橘0v0",
+      "creator": "76561198834030162",
+      "preview_url": "https://images.steamusercontent.com/ugc/13407188423553568506/0958BD6C25B8C3F5E55B021B996FD5DE22CD70B7/",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858021245",
+      "subscriptions": 783,
+      "favorited": 118,
+      "tags": [
+        "UI",
+        "Survivors",
+        "Bill",
+        "Models",
+        "Textures"
+      ],
+      "time_updated": 1797563126,
+      "updated_at": "2026-12-18T03:05:26+00:00",
+      "description": "“这场相遇虽不在计划之中，但也是必然的…你我目标一致的前提下，此身此刃，会与你相伴同行。”\n\n在订阅角色时，根据你的电脑配置在两种贴图中选择一份下载。\nWhen subscribing to the character, choose one of the two texture versions based on your PC's hardware specifications\n\n在画质选项中将 Shader 调整为高，以正确显示金属反射效果。\nSet the Shader to High in game to properly display metallic reflection effects.\n\n夜光版本/Glow\nhttps://steamcommunity.com/sharedfiles/filedetails/?id=3858021602\n\nModels/模型出处: 蓝色星原：旅谣 / Manjuu Game\nCompile/移植: [url=https://steamcommunity.com/id/2902368687/]闲置橘\n\n包含内容/Includs\nW/V models | 第三/第一人称模型\njiggle bones | 飘动骨骼\nVRD | VRD骨骼\nHUD | HUD\nflex animation | 表情\nZoey animation | 佐伊动画\nBill deathpose | 比尔尸体\nTextureScroll | 流光效果\n\n禁止在不经过我允许的情况下擅自在其他平台发布。\nIt is prohibited to publish on other platforms without my permission.\n\n觉得不错就给我点一个赞把.\nIf you think it's good, give me a thumbs up.",
+      "file_url": "https://cdn.steamusercontent.com/ugc/16730757950452095135/D98C07177CA6744DB39B1ACFE5FEACC82D82F3FE/",
+      "url": "https://cdn.steamusercontent.com/ugc/16730757950452095135/D98C07177CA6744DB39B1ACFE5FEACC82D82F3FE/",
+      "size": -1,
+      "size_human": "7.52 MB",
+      "sha256": "",
+      "score": 0.519231,
+      "votes_up": 4,
+      "votes_down": 0,
+      "time_created": 1797562360,
+      "thumb_url": "thumbs/3858021245.jpg",
+      "title_zh": "【蓝色星原：旅谣/Azur Promilia】源 千代 替换 比尔/Minamoto Chiyo replaces Bill",
+      "description_zh": "“这场相遇虽不在计划之中，但也是必然的…你我目标一致的前提下，此身此刃，会与你相伴同行。”\n\n在订阅角色时，根据你的电脑配置在两种贴图中选择一份下载。\nWhen subscribing to the character, choose one of the two texture versions based on your PC's hardware specifications\n\n在画质选项中将 Shader 调整为高，以正确显示金属反射效果。\nSet the Shader to High in game to properly display metallic reflection effects.\n\n夜光版本/Glow\nhttps://steamcommunity.com/sharedfiles/filedetails/?id=3858021602\n\nModels/模型出处: 蓝色星原：旅谣 / Manjuu Game\nCompile/移植: [url=https://steamcommunity.com/id/2902368687/]闲置橘\n\n包含内容/Includs\nW/V models | 第三/第一人称模型\njiggle bones | 飘动骨骼\nVRD | VRD骨骼\nHUD | HUD\nflex animation | 表情\nZoey animation | 佐伊动画\nBill deathpose | 比尔尸体\nTextureScroll | 流光效果\n\n禁止在不经过我允许的情况下擅自在其他平台发布。\nIt is prohibited to publish on other platforms without my permission.\n\n觉得不错就给我点一个赞把.\nIf you think it's good, give me a thumbs up."
+    },
+    {
+      "id": "3859337110",
+      "title": "Simple HUD - White and Vertical",
+      "name": "Simple HUD - White and Vertical",
+      "version": "",
+      "author": "R.A",
+      "creator": "76561198054520830",
+      "preview_url": "https://images.steamusercontent.com/ugc/13565313681157765998/38268E43A6B5E3DFFC68C4CDB2059857D15E46CF/",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859337110",
+      "subscriptions": 48,
+      "favorited": 15,
+      "tags": [
+        "Versus",
+        "Campaigns",
+        "UI",
+        "Scripts",
+        "Items",
+        "Single Player",
+        "Co-op",
+        "Medkit"
+      ],
+      "time_updated": 1797791017,
+      "updated_at": "2026-12-20T18:23:37+00:00",
+      "description": "Have been using it for myself, now it's on workshop\n\nWorks best on fullscreen mode",
+      "file_url": "https://cdn.steamusercontent.com/ugc/17542514944182617192/94476DB1AC5CC580F1807E86391BE3D0AC10784B/",
+      "url": "https://cdn.steamusercontent.com/ugc/17542514944182617192/94476DB1AC5CC580F1807E86391BE3D0AC10784B/",
+      "size": -1,
+      "size_human": "3.92 MB",
+      "sha256": "",
+      "score": 0.504951,
+      "votes_up": 1,
+      "votes_down": 0,
+      "time_created": 1797727787,
+      "thumb_url": "thumbs/3859337110.jpg",
+      "title_zh": "简单的 HUD - 白色和垂直",
+      "description_zh": "自己用过，现在在workshop上\n\n在全屏模式下效果最佳"
+    },
+    {
+      "id": "3860082823",
+      "title": "Ryan's custom text",
+      "name": "Ryan's custom text",
+      "version": "",
+      "author": "TrippieDaFatMF",
+      "creator": "76561199379426421",
+      "preview_url": "https://images.steamusercontent.com/ugc/16190908936159432079/D40CFC5D0E00CF5324825CC7AF21E7EE5E8E6EBF/",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3860082823",
+      "subscriptions": 1,
+      "favorited": 1,
+      "tags": [
+        "UI"
+      ],
+      "time_updated": 1797810613,
+      "updated_at": "2026-12-20T23:50:13+00:00",
+      "description": "Changes the in game text and etc to my liking, and Ill change it more overtime whenever Id like to.",
+      "file_url": "https://cdn.steamusercontent.com/ugc/12920662664184462950/ADB27651C78E5EB7A463919BB2946BD558E2402C/",
+      "url": "https://cdn.steamusercontent.com/ugc/12920662664184462950/ADB27651C78E5EB7A463919BB2946BD558E2402C/",
+      "size": -1,
+      "size_human": "224.86 KB",
+      "sha256": "",
+      "score": 0.495146,
+      "votes_up": 1,
+      "votes_down": 2,
+      "time_created": 1797810613,
+      "thumb_url": "thumbs/3860082823.jpg",
+      "title_zh": "Ryan 的自定义文本",
+      "description_zh": "根据我的喜好更改游戏中的文本等，只要我愿意，我就会加班加点地更改它。"
+    },
+    {
       "id": "3860054959",
       "title": "Tundra horror - Golormi edition",
       "name": "Tundra horror - Golormi edition",
@@ -3149,7 +3188,7 @@
       "creator": "76561199844612539",
       "preview_url": "https://images.steamusercontent.com/ugc/10143330219963431332/B044F2D460F4020D3CB4A21044B4EBFEC504B266/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3860054959",
-      "subscriptions": 1,
+      "subscriptions": 2,
       "favorited": 0,
       "tags": [
         "Charger",
@@ -3185,7 +3224,9 @@
       "votes_up": 0,
       "votes_down": 0,
       "time_created": 1797807180,
-      "thumb_url": "thumbs/3860054959.jpg"
+      "thumb_url": "thumbs/3860054959.jpg",
+      "title_zh": "苔原恐怖 - Golormi 版",
+      "description_zh": "原始描述：感谢 ChimiChamo 对 N-pack 必需品的贡献。\n动态光发光半径调整和优化。\n管道炸弹爆炸造成的伤害，作者：Nescius。\n\n我的描述：\n这个模组是模组的简单组合：“Tundra Terror - Essentials”、“准确的噩梦武器脚本”和“KS-23KR 脚本”，我在其中修改了一些东西。\n\n该模组的制作和发布未经 Yoru 或我未经许可使用其脚本的任何相应作者的许可。如果发生这种情况，我真诚地道歉并将删除该模组\n\n在我写这篇文章并发布这个模组时，我还没有测试过它。如果发现错误并且我有勇气修复它们（除了我发布的这个和另一个脚本模组之外，我没有任何脚本模组经验）。\n\n使用的模组链接：\n\nhttps://steamcommunity.com/sharedfiles/filedetails/?id=3810945191\nhttps://steamcommunity.com/sharedfiles/"
     },
     {
       "id": "3860048709",
@@ -3196,7 +3237,7 @@
       "creator": "76561198009593918",
       "preview_url": "https://images.steamusercontent.com/ugc/14515094353578932832/4B6BE4F7D2AFC04C95347E7A643AD3C1D6B45A86/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3860048709",
-      "subscriptions": 7,
+      "subscriptions": 8,
       "favorited": 2,
       "tags": [
         "Co-op"
@@ -3213,7 +3254,9 @@
       "votes_up": 0,
       "votes_down": 0,
       "time_created": 1797806510,
-      "thumb_url": "thumbs/3860048709.jpg"
+      "thumb_url": "thumbs/3860048709.jpg",
+      "title_zh": "8 名玩家合作，增加生成数量以平衡挑战",
+      "description_zh": "8 人合作，让您可以拥有更多朋友。我使用人工智能来制作这个模组，以便您了解情况。\n\n有什么变化\n最多可容纳 8 名玩家，而不是 4 名，幸存者船员和机器人都会填补空缺位置。较大的团队面临着更大的部落、更多的特殊物品以及可能的坦克或女巫对。当幸存者倒下时，生成会变得容易。没有额外的治疗物品。\n\n加入游戏\n订阅，让加载项加载，然后选择“玩活动”>“加入八人组”。使用 Ctrl+V 粘贴来自受信任主机的完整邀请，查看并按 Enter。如果您以旁观者身份加入，请在聊天中输入 !join。\n\n如果该按钮丢失，请重新启动游戏或检查是否有其他可更改战役菜单的附加组件。您还可以将邀请直接粘贴到开发者控制台中。\n\n举办比赛\n只有主机需要 GitHub 上的 [url=https://github.com/VeevSlop/Left4DeadEight/releases/latest]Windows 主机安装程序。解压 Left4DeadEight-Host.zip 并运行安装"
     },
     {
       "id": "3860045595",
@@ -3224,8 +3267,8 @@
       "creator": "76561198321196042",
       "preview_url": "https://images.steamusercontent.com/ugc/16874413154629902173/0D47C691851416C1A4152D788111F593F077C7ED/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3860045595",
-      "subscriptions": 2,
-      "favorited": 0,
+      "subscriptions": 3,
+      "favorited": 1,
       "tags": [
         "Mutations"
       ],
@@ -3241,7 +3284,9 @@
       "votes_up": 0,
       "votes_down": 0,
       "time_created": 1797806194,
-      "thumb_url": "thumbs/3860045595.jpg"
+      "thumb_url": "thumbs/3860045595.jpg",
+      "title_zh": "说真的，FUBAR",
+      "description_zh": "现实主义变得FUBAR：在这个突变中，一切都被提高到十一个，特殊感染者和普通感染者的数量翻了一番。如果这还不够，还可以启用现实主义，禁用弹药堆，并将坦克分配量增加四倍。你能承受这种突变带来的残酷殴打吗？"
     },
     {
       "id": "3860041758",
@@ -3253,7 +3298,7 @@
       "preview_url": "https://images.steamusercontent.com/ugc/14409087869866401994/F9ACF2F9B380BB29F324BBAE62F8432223456294/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3860041758",
       "subscriptions": 0,
-      "favorited": 0,
+      "favorited": 1,
       "tags": [
         "Louis",
         "Models",
@@ -3284,7 +3329,7 @@
       "creator": "76561198206047256",
       "preview_url": "https://images.steamusercontent.com/ugc/9763083622554163382/5BEFE67D5282BEC87D69D2FA040A0A03374D2D91/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3860014350",
-      "subscriptions": 4,
+      "subscriptions": 5,
       "favorited": 3,
       "tags": [
         "Campaigns",
@@ -3318,7 +3363,7 @@
       "creator": "76561198667564436",
       "preview_url": "https://images.steamusercontent.com/ugc/16027526302615604408/96293CA32BE9D6AFA7CF6041F2C71D1642B833F4/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3860012523",
-      "subscriptions": 15,
+      "subscriptions": 18,
       "favorited": 5,
       "tags": [
         "Campaigns",
@@ -3367,7 +3412,7 @@
       "creator": "76561198206047256",
       "preview_url": "https://images.steamusercontent.com/ugc/11275083311164567429/77D1210D1A9E5F08DCFEEEBFA68912EC84384F9E/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3860012069",
-      "subscriptions": 3,
+      "subscriptions": 4,
       "favorited": 3,
       "tags": [
         "Campaigns",
@@ -3401,7 +3446,7 @@
       "creator": "76561198206047256",
       "preview_url": "https://images.steamusercontent.com/ugc/15631346894053131195/D863BFD15F6BAE88C1E37694ED062EC88799B148/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3860010236",
-      "subscriptions": 1,
+      "subscriptions": 2,
       "favorited": 1,
       "tags": [
         "Campaigns",
@@ -3435,7 +3480,7 @@
       "preview_url": "https://images.steamusercontent.com/ugc/15413368301946305584/EF1E8B7F23DE67022B7B0F46B1E03F98281941B7/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3860008667",
       "subscriptions": 1,
-      "favorited": 1,
+      "favorited": 2,
       "tags": [
         "Campaigns",
         "Survivors",
@@ -3468,7 +3513,7 @@
       "creator": "76561198407554343",
       "preview_url": "https://images.steamusercontent.com/ugc/9439990538450560648/9AC0D1D361639754AF4C154E8F0A30DB2AB4304C/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3860005459",
-      "subscriptions": 1,
+      "subscriptions": 3,
       "favorited": 6,
       "tags": [
         "UI",
@@ -3535,7 +3580,7 @@
       "creator": "76561199887063260",
       "preview_url": "https://images.steamusercontent.com/ugc/9662113139617300519/F05314CE6B2384CB7AFCA7C7BC4DC815496DF3FB/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859999653",
-      "subscriptions": 1,
+      "subscriptions": 2,
       "favorited": 0,
       "tags": [
         "Charger",
@@ -3568,8 +3613,8 @@
       "creator": "76561198203473616",
       "preview_url": "https://images.steamusercontent.com/ugc/9635807488838478221/D0B3FE5ECA0FC9B3D38610E7C27BBB2AEF5E0035/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859995304",
-      "subscriptions": 24,
-      "favorited": 28,
+      "subscriptions": 30,
+      "favorited": 35,
       "tags": [
         "Survivors",
         "Zoey",
@@ -3631,8 +3676,8 @@
       "creator": "76561198407554343",
       "preview_url": "https://images.steamusercontent.com/ugc/17164635743012965086/087073121AB9E6CC6CB6FDEF7113CD2066C5E76C/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859984350",
-      "subscriptions": 4,
-      "favorited": 9,
+      "subscriptions": 11,
+      "favorited": 12,
       "tags": [
         "UI",
         "Models",
@@ -3664,8 +3709,8 @@
       "creator": "76561198708035035",
       "preview_url": "https://images.steamusercontent.com/ugc/11884508267189158220/85A9B7C6CFD23A906CF73E75E59EF559A8FC2962/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859983056",
-      "subscriptions": 11,
-      "favorited": 2,
+      "subscriptions": 17,
+      "favorited": 3,
       "tags": [
         "Boomer",
         "Special Infected"
@@ -3695,7 +3740,7 @@
       "creator": "76561198407554343",
       "preview_url": "https://images.steamusercontent.com/ugc/15360269701559917218/53DF33BD31EA47F575925F1C0B5FF40BE4CD87B7/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859982274",
-      "subscriptions": 2,
+      "subscriptions": 3,
       "favorited": 8,
       "tags": [
         "Models",
@@ -3728,7 +3773,7 @@
       "preview_url": "https://images.steamusercontent.com/ugc/16094763653934480996/D035B05EA503310142D817116F472670C499248A/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859975055",
       "subscriptions": 4,
-      "favorited": 1,
+      "favorited": 3,
       "tags": [
         "Zoey"
       ],
@@ -3960,7 +4005,7 @@
       "creator": "76561199839521058",
       "preview_url": "https://images.steamusercontent.com/ugc/13363145903160452205/D040C9D346A6E7DE73A992ABA3AF38B5A7E1C34A/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859945911",
-      "subscriptions": 8,
+      "subscriptions": 10,
       "favorited": 2,
       "tags": [
         "Campaigns",
@@ -3995,7 +4040,7 @@
       "creator": "76561198164971538",
       "preview_url": "https://images.steamusercontent.com/ugc/17029870344061350476/D1D5E0674C44D749C3850F8CCDFFF0C1C932C3EC/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859936653",
-      "subscriptions": 4,
+      "subscriptions": 7,
       "favorited": 4,
       "tags": [
         "Campaigns",
@@ -4127,8 +4172,8 @@
       "creator": "76561198072665602",
       "preview_url": "https://images.steamusercontent.com/ugc/9948872712985992296/3EA7C2D830D18CD0E12F70E4BA74D085F941C779/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859927699",
-      "subscriptions": 4,
-      "favorited": 3,
+      "subscriptions": 5,
+      "favorited": 4,
       "tags": [
         "Scripts"
       ],
@@ -4157,7 +4202,7 @@
       "creator": "76561199441473951",
       "preview_url": "https://images.steamusercontent.com/ugc/9958855772436299107/DAA7272FD5A20E91B677207C3E0C2F2636A147FB/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859912012",
-      "subscriptions": 9,
+      "subscriptions": 12,
       "favorited": 3,
       "tags": [
         "Campaigns",
@@ -4188,8 +4233,8 @@
       "creator": "76561199106934814",
       "preview_url": "https://images.steamusercontent.com/ugc/13448471944779390365/1008A1DD17C7571D486F0C9DAB6AE7EB0AEE21C4/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859903405",
-      "subscriptions": 19,
-      "favorited": 4,
+      "subscriptions": 21,
+      "favorited": 5,
       "tags": [
         "UI",
         "Survivors",
@@ -4290,7 +4335,7 @@
       "creator": "76561199567412604",
       "preview_url": "https://images.steamusercontent.com/ugc/11066331297350963038/6F48855CC5C5EE9906359C8BC20FC78DD88D36B4/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859889495",
-      "subscriptions": 4,
+      "subscriptions": 7,
       "favorited": 2,
       "tags": [
         "Weapons",
@@ -4353,7 +4398,7 @@
       "creator": "76561198393142170",
       "preview_url": "https://images.steamusercontent.com/ugc/14900305212283721059/8A4338673BC0B10D2247B82DAB0F558ECB2BBDE0/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859879077",
-      "subscriptions": 5,
+      "subscriptions": 7,
       "favorited": 10,
       "tags": [
         "Jockey",
@@ -4489,7 +4534,7 @@
       "creator": "76561198368096177",
       "preview_url": "https://images.steamusercontent.com/ugc/13117783246867812597/B9B8CCCD48203170C84DDF5DE8C4946CA85A6F52/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859850248",
-      "subscriptions": 3,
+      "subscriptions": 4,
       "favorited": 1,
       "tags": [
         "Nick",
@@ -4520,7 +4565,7 @@
       "creator": "76561199175887330",
       "preview_url": "https://images.steamusercontent.com/ugc/12146827528114814114/3C5B2779B9ADF2979DCCB55713DB7D2B9A03ABF3/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859849507",
-      "subscriptions": 7,
+      "subscriptions": 8,
       "favorited": 5,
       "tags": [
         "UI",
@@ -4554,7 +4599,7 @@
       "creator": "76561199175887330",
       "preview_url": "https://images.steamusercontent.com/ugc/10745307632932018960/24A524ED118869D26038147C63E018C462095851/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859847341",
-      "subscriptions": 7,
+      "subscriptions": 11,
       "favorited": 4,
       "tags": [
         "UI",
@@ -4588,7 +4633,7 @@
       "creator": "76561198383615586",
       "preview_url": "https://images.steamusercontent.com/ugc/10205596769064653398/AE8A91DCD5CE94367079D6FD1E33E2D52634028C/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859840911",
-      "subscriptions": 8,
+      "subscriptions": 11,
       "favorited": 5,
       "tags": [
         "Weapons",
@@ -4619,8 +4664,8 @@
       "creator": "76561198340744418",
       "preview_url": "https://images.steamusercontent.com/ugc/12982445619183033156/98880E2AC0D739DB903BD75D1ACA5AE3F814C510/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859823969",
-      "subscriptions": 3,
-      "favorited": 4,
+      "subscriptions": 4,
+      "favorited": 6,
       "tags": [
         "Scripts",
         "Sounds",
@@ -4713,8 +4758,8 @@
       "creator": "76561198174846931",
       "preview_url": "https://images.steamusercontent.com/ugc/9303996611745582274/D5CD9E79B2CBAB98D0FCE4EDA9C9FF52A810F481/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859805941",
-      "subscriptions": 21,
-      "favorited": 18,
+      "subscriptions": 23,
+      "favorited": 19,
       "tags": [
         "UI",
         "Survivors",
@@ -4786,7 +4831,7 @@
       "preview_url": "https://images.steamusercontent.com/ugc/12714260966885940906/CA4F43285355E525DA819B433538698DE1873608/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859804623",
       "subscriptions": 18,
-      "favorited": 13,
+      "favorited": 14,
       "tags": [
         "UI",
         "Survivors",
@@ -5021,7 +5066,7 @@
       "creator": "76561198848880096",
       "preview_url": "https://images.steamusercontent.com/ugc/10715502624879866242/9159831A847608EF6E4D3A1101B8E53C18AA5D4C/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859754755",
-      "subscriptions": 2,
+      "subscriptions": 3,
       "favorited": 4,
       "tags": [
         "Versus",
@@ -5127,7 +5172,7 @@
       "preview_url": "https://images.steamusercontent.com/ugc/13219099871022095992/FFA945A20EA97BCFA960C4ADE2CCBA70D9E3FABE/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859734880",
       "subscriptions": 10,
-      "favorited": 10,
+      "favorited": 11,
       "tags": [
         "Survivors",
         "Nick",
@@ -5158,7 +5203,7 @@
       "creator": "76561199545571950",
       "preview_url": "https://images.steamusercontent.com/ugc/11897238030093219359/95E6E35BCA64D21A1943EBDC2E4A7386AC6E0142/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859731410",
-      "subscriptions": 0,
+      "subscriptions": 1,
       "favorited": 3,
       "tags": [
         "Survivors",
@@ -5403,8 +5448,8 @@
       "creator": "76561199239140759",
       "preview_url": "https://images.steamusercontent.com/ugc/15382054863008381212/ED9BDAB5572A1AA08144905CA9EFE11AA6A48327/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859692702",
-      "subscriptions": 46,
-      "favorited": 8,
+      "subscriptions": 45,
+      "favorited": 9,
       "tags": [
         "Survivors",
         "Rochelle",
@@ -5435,7 +5480,7 @@
       "creator": "76561199239140759",
       "preview_url": "https://images.steamusercontent.com/ugc/15382054863008381212/ED9BDAB5572A1AA08144905CA9EFE11AA6A48327/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859692457",
-      "subscriptions": 40,
+      "subscriptions": 39,
       "favorited": 2,
       "tags": [
         "Survivors",
@@ -5467,7 +5512,7 @@
       "creator": "76561199239140759",
       "preview_url": "https://images.steamusercontent.com/ugc/15382054863008381212/ED9BDAB5572A1AA08144905CA9EFE11AA6A48327/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859692183",
-      "subscriptions": 41,
+      "subscriptions": 40,
       "favorited": 5,
       "tags": [
         "Survivors",
@@ -5531,8 +5576,8 @@
       "creator": "76561199239140759",
       "preview_url": "https://images.steamusercontent.com/ugc/15382054863008381212/ED9BDAB5572A1AA08144905CA9EFE11AA6A48327/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859690733",
-      "subscriptions": 40,
-      "favorited": 3,
+      "subscriptions": 39,
+      "favorited": 4,
       "tags": [
         "Survivors",
         "Louis",
@@ -5595,7 +5640,7 @@
       "creator": "76561199239140759",
       "preview_url": "https://images.steamusercontent.com/ugc/15382054863008381212/ED9BDAB5572A1AA08144905CA9EFE11AA6A48327/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859690275",
-      "subscriptions": 38,
+      "subscriptions": 37,
       "favorited": 5,
       "tags": [
         "Survivors",
@@ -5658,7 +5703,7 @@
       "creator": "76561199243741191",
       "preview_url": "https://images.steamusercontent.com/ugc/14693501565076380058/6880DF8425EB1E2C7B48F9E77486DB452E1FCB8D/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859684045",
-      "subscriptions": 5,
+      "subscriptions": 6,
       "favorited": 7,
       "tags": [
         "Models",
@@ -5769,7 +5814,7 @@
       "creator": "76561199351216678",
       "preview_url": "https://images.steamusercontent.com/ugc/13740574203553933265/C1BAD5EBC4295848E0BA30D09CB172D9D84A95B8/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859671761",
-      "subscriptions": 61,
+      "subscriptions": 67,
       "favorited": 16,
       "tags": [
         "Weapons",
@@ -5800,7 +5845,7 @@
       "creator": "76561198191504522",
       "preview_url": "https://images.steamusercontent.com/ugc/11912790035124787779/5E27F796FEBD7018EF219C9E8274D57DCA34BFD3/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859669276",
-      "subscriptions": 9,
+      "subscriptions": 12,
       "favorited": 2,
       "tags": [
         "Weapons",
@@ -5832,7 +5877,7 @@
       "preview_url": "https://images.steamusercontent.com/ugc/13631680422971266029/0D8EB4362DE1235E1321490B1E93A1288238F880/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859667997",
       "subscriptions": 0,
-      "favorited": 1,
+      "favorited": 2,
       "tags": [
         "Campaigns",
         "Weapons",
@@ -5863,7 +5908,7 @@
       "creator": "76561198191504522",
       "preview_url": "https://images.steamusercontent.com/ugc/12360838037059874607/ED1F3CDCCD07EF4E5929528A433B00762AB8AF59/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859667518",
-      "subscriptions": 22,
+      "subscriptions": 26,
       "favorited": 2,
       "tags": [
         "Weapons",
@@ -5983,6 +6028,40 @@
       "description_zh": "坦克背景音乐"
     },
     {
+      "id": "3859651581",
+      "title": "Blue Archive - Kuromi Serika (Swimsuit Ver.) - Nick",
+      "name": "Blue Archive - Kuromi Serika (Swimsuit Ver.) - Nick",
+      "version": "",
+      "author": "AndreaGTACJ",
+      "creator": "76561198801472594",
+      "preview_url": "https://images.steamusercontent.com/ugc/16442898796697142384/294C912B13C0514BBF246CFD52684D490F913FD4/",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859651581",
+      "subscriptions": 45,
+      "favorited": 28,
+      "tags": [
+        "UI",
+        "Survivors",
+        "Nick",
+        "Models",
+        "Textures"
+      ],
+      "time_updated": 1797770154,
+      "updated_at": "2026-12-20T12:35:54+00:00",
+      "description": "\"I'm Kuromi Serika, and there will be no slacking on my watch. Understood?\" - Kuromi Serika\"\n\nKuromi Serika (Swimsuit Ver.) from the video game named Blue Archive replaces as Nick. \n\nPort's features:\nJiggle Bones,\nVRD,\nOutlines,\nEyes and\nV_Arms.\n\nCredits:\nAndreaGTACJ (Myself): Ported the model into the game\nMihoyo (devs): Created the model and the textures for the most part\n\nI'm available for commissions. if you want to leave your free request,\nfeel free to do so by leaving it in the comments section.\nBe aware that not all requests are fully guaranteed to be finished, even if read and accepted.\n\n(Keep your expectations low, and you won't be disappointed)\n\nAlso!\nDon't hesitate to give me feedback! It's the only way for me to improve!",
+      "file_url": "https://cdn.steamusercontent.com/ugc/14282405152635382990/C24126E430B38FCBF77BA43FB7D0F686B01AB800/",
+      "url": "https://cdn.steamusercontent.com/ugc/14282405152635382990/C24126E430B38FCBF77BA43FB7D0F686B01AB800/",
+      "size": -1,
+      "size_human": "5.31 MB",
+      "sha256": "",
+      "score": 0.514563,
+      "votes_up": 3,
+      "votes_down": 0,
+      "time_created": 1797770154,
+      "thumb_url": "thumbs/3859651581.jpg",
+      "title_zh": "蓝色档案馆 - Kuromi Serika (泳装版) - Nick",
+      "description_zh": "「我是黑美瑟里卡，我的值班不会偷懒。明白吗？」 ——瑟里卡黑美”\n\n电子游戏《蓝色档案》中的黑美瑟里卡（泳装版）取代尼克。 \n\n港口特点：\n摇动骨头，\nVRD，\n轮廓，\n眼睛和\nV_武器。\n\n学分：\nAndreaGTACJ（我自己）：将模型移植到游戏中\nMihoyo（开发者）：创建了大部分模型和纹理\n\n我可以接受佣金。如果您想留下您的免费请求，\n请随意将其留在评论部分。\n请注意，即使已阅读并接受，也不能完全保证所有请求都能完成。\n\n（降低期望，你就不会失望）\n\n还有！\n请随时给我反馈！这是我进步的唯一途径！"
+    },
+    {
       "id": "3859648881",
       "title": "HD Vanilla Style Pinoy Snack Machine",
       "name": "HD Vanilla Style Pinoy Snack Machine",
@@ -5992,7 +6071,7 @@
       "preview_url": "https://images.steamusercontent.com/ugc/9364190638713473960/24273CE41046EED7F12DB361B32D13F8972FDA4A/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859648881",
       "subscriptions": 8,
-      "favorited": 12,
+      "favorited": 14,
       "tags": [
         "Miscellaneous",
         "Models",
@@ -6016,38 +6095,6 @@
       "description_zh": "请买个薯片\n\n菲律宾小吃：Piattos、Nova、Chippy、Pillows\n\n原始模组：\nhttps://steamcommunity.com/sharedfiles/filedetails/?id=272552795\nhttps://steamcommunity.com/sharedfiles/filedetails/?id=179471991\n\nhttps://i.imgur.com/Gkw7mwm.gif"
     },
     {
-      "id": "3859642357",
-      "title": "Justice - VCIA Takedown as Tank Music",
-      "name": "Justice - VCIA Takedown as Tank Music",
-      "version": "",
-      "author": "Miguel De Santa",
-      "creator": "76561198211129499",
-      "preview_url": "https://images.steamusercontent.com/ugc/17369258252874174977/32551779235077B4C1964B777FBD02EF5D0E5615/",
-      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859642357",
-      "subscriptions": 4,
-      "favorited": 3,
-      "tags": [
-        "Tank",
-        "UI",
-        "Sounds"
-      ],
-      "time_updated": 1797769179,
-      "updated_at": "2026-12-20T12:19:39+00:00",
-      "description": "Replaces the regular tank music into VCIA Takedown by Justice from GTA VI",
-      "file_url": "https://cdn.steamusercontent.com/ugc/9371960315631261221/8D741C93410CA436CFAE7A0FB4D76A4EE5C7C0F5/",
-      "url": "https://cdn.steamusercontent.com/ugc/9371960315631261221/8D741C93410CA436CFAE7A0FB4D76A4EE5C7C0F5/",
-      "size": -1,
-      "size_human": "17.73 MB",
-      "sha256": "",
-      "score": 0,
-      "votes_up": 0,
-      "votes_down": 0,
-      "time_created": 1797769179,
-      "thumb_url": "thumbs/3859642357.jpg",
-      "title_zh": "正义 - VCIA 击倒 饰演 Tank Music",
-      "description_zh": "将常规坦克音乐替换为 GTA VI 中的 VCIA Takedown by Justice"
-    },
-    {
       "id": "3658630949",
       "title": "Tank Shaped Nemesis",
       "name": "Tank Shaped Nemesis",
@@ -6056,8 +6103,8 @@
       "creator": "76561197994898729",
       "preview_url": "https://images.steamusercontent.com/ugc/17964604377236585084/AF7A5DB03F99EE800E3C088C15E01095C83EADAA/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3658630949",
-      "subscriptions": 162627,
-      "favorited": 17806,
+      "subscriptions": 162643,
+      "favorited": 17807,
       "tags": [
         "Tank",
         "Special Infected"
@@ -6087,7 +6134,7 @@
       "creator": "76561198288726901",
       "preview_url": "https://images.steamusercontent.com/ugc/7416073484391894/0086995FFBD61A2572A134CF56C448802CE63676/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3390255158",
-      "subscriptions": 133443,
+      "subscriptions": 133448,
       "favorited": 15933,
       "tags": [
         "Scripts"
@@ -6117,8 +6164,8 @@
       "creator": "76561198305695766",
       "preview_url": "https://images.steamusercontent.com/ugc/12365605127594212588/E11A97B968EA3F1E28437653B6E237E7B7F8FA71/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3482172051",
-      "subscriptions": 75049,
-      "favorited": 11271,
+      "subscriptions": 75062,
+      "favorited": 11273,
       "tags": [
         "Tank",
         "Campaigns",
@@ -6154,8 +6201,8 @@
       "creator": "76561199231585376",
       "preview_url": "https://images.steamusercontent.com/ugc/15413186037684868824/3A5AE9D694E491D2BF0294A51B20244A498ADE13/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3810491710",
-      "subscriptions": 40350,
-      "favorited": 5203,
+      "subscriptions": 40379,
+      "favorited": 5204,
       "tags": [
         "Miscellaneous",
         "Scripts",
@@ -6186,7 +6233,7 @@
       "creator": "76561198288726901",
       "preview_url": "https://images.steamusercontent.com/ugc/14249887271790416285/A9AF082B3525B435A92D22A6889EFE343617D768/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3554072801",
-      "subscriptions": 10003,
+      "subscriptions": 10005,
       "favorited": 4802,
       "tags": [
         "Scripts",
@@ -6217,8 +6264,8 @@
       "creator": "76561198180954714",
       "preview_url": "https://images.steamusercontent.com/ugc/49078010232777446/A066BDD229BBCF64B395864502489747723C60D8/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3418325672",
-      "subscriptions": 204728,
-      "favorited": 19689,
+      "subscriptions": 204749,
+      "favorited": 19690,
       "tags": [
         "Miscellaneous",
         "Scripts"
@@ -6248,8 +6295,8 @@
       "creator": "76561198095971510",
       "preview_url": "https://images.steamusercontent.com/ugc/1820040267749113019/22B340EC86D91A235980323B218775716EB26CD0/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2865107042",
-      "subscriptions": 1066152,
-      "favorited": 164152,
+      "subscriptions": 1066171,
+      "favorited": 164157,
       "tags": [
         "Scripts",
         "Survivors"
@@ -6279,8 +6326,8 @@
       "creator": "76561198050843921",
       "preview_url": "https://images.steamusercontent.com/ugc/2479885365858716047/F9CC936290D701391518E9C5B1CD16D5420DE6A9/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3343723867",
-      "subscriptions": 230281,
-      "favorited": 20607,
+      "subscriptions": 230320,
+      "favorited": 20608,
       "tags": [
         "Scripts"
       ],
@@ -6309,7 +6356,7 @@
       "creator": "76561198305695766",
       "preview_url": "https://images.steamusercontent.com/ugc/18180136587210053594/243832280454C25943EF9752554E792DE21E40F7/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3684908818",
-      "subscriptions": 53819,
+      "subscriptions": 53833,
       "favorited": 9561,
       "tags": [
         "Witch",
@@ -6343,8 +6390,8 @@
       "creator": "76561198878053169",
       "preview_url": "https://images.steamusercontent.com/ugc/29930101036027993/42B2157C3C74CFA07A3F5F6219184EBC94E854E2/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3360305524",
-      "subscriptions": 150762,
-      "favorited": 21068,
+      "subscriptions": 150769,
+      "favorited": 21069,
       "tags": [
         "Campaigns"
       ],
@@ -6373,8 +6420,8 @@
       "creator": "76561199131680251",
       "preview_url": "https://images.steamusercontent.com/ugc/16806857001946683975/C122C917FA394D215B446E873DDDCD4B98A43023/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3562425746",
-      "subscriptions": 34471,
-      "favorited": 8211,
+      "subscriptions": 34468,
+      "favorited": 8212,
       "tags": [
         "Scripts",
         "Single Player",
@@ -6405,7 +6452,7 @@
       "creator": "76561198288726901",
       "preview_url": "https://images.steamusercontent.com/ugc/15549053152885558674/B6DDB5A67050585A1175C518A869246B0A1106D6/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3622984771",
-      "subscriptions": 30199,
+      "subscriptions": 30205,
       "favorited": 9745,
       "tags": [
         "Coach",
@@ -6436,8 +6483,8 @@
       "creator": "76561198806171279",
       "preview_url": "https://images.steamusercontent.com/ugc/15813285068160464670/9C3BEB8E959C8CAD89C90EB92E23C7AD11778198/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3650852732",
-      "subscriptions": 96094,
-      "favorited": 10899,
+      "subscriptions": 96103,
+      "favorited": 10900,
       "tags": [
         "Charger",
         "Miscellaneous",
@@ -6473,12 +6520,12 @@
       "title": "Plants Vs Zombies (pvz) - the zombies are coming",
       "name": "Plants Vs Zombies (pvz) - the zombies are coming",
       "version": "",
-      "author": "CHEWER",
+      "author": "Gallo encebollado",
       "creator": "76561199799236336",
       "preview_url": "https://images.steamusercontent.com/ugc/11826322493362825233/85F9B6913446B79C33771BE86BE16C1F581A4A84/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3717365674",
-      "subscriptions": 138365,
-      "favorited": 20119,
+      "subscriptions": 138388,
+      "favorited": 20120,
       "tags": [
         "Charger",
         "Hunter",
@@ -6555,8 +6602,8 @@
       "creator": "76561198288726901",
       "preview_url": "https://images.steamusercontent.com/ugc/7423084233560812/347490078317C00FE32C582C20718916D9CFD019/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3442655354",
-      "subscriptions": 147728,
-      "favorited": 12426,
+      "subscriptions": 147755,
+      "favorited": 12427,
       "tags": [
         "Bill",
         "Models"
@@ -6586,8 +6633,8 @@
       "creator": "76561199115235473",
       "preview_url": "https://images.steamusercontent.com/ugc/2432592982117426976/9A65B74773C8CF47C1741AE30CED37827815FE98/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3311141178",
-      "subscriptions": 146512,
-      "favorited": 16507,
+      "subscriptions": 146518,
+      "favorited": 16508,
       "tags": [
         "Miscellaneous",
         "Items",
@@ -6620,8 +6667,8 @@
       "creator": "76561198032510500",
       "preview_url": "https://images.steamusercontent.com/ugc/1636451161362137061/4205A0928202DB45E22D58B46C620FA1BDA8DEF7/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=469986973",
-      "subscriptions": 1181513,
-      "favorited": 234263,
+      "subscriptions": 1181543,
+      "favorited": 234266,
       "tags": [
         "Miscellaneous",
         "Scripts",
@@ -6652,7 +6699,7 @@
       "creator": "76561199001846248",
       "preview_url": "https://images.steamusercontent.com/ugc/14911730309217397496/44E997D18A078EF7FA3A712703D3249F4FA35B82/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3503737958",
-      "subscriptions": 63439,
+      "subscriptions": 63449,
       "favorited": 13021,
       "tags": [
         "Weapons",
@@ -6683,8 +6730,8 @@
       "creator": "76561198878053169",
       "preview_url": "https://images.steamusercontent.com/ugc/2349258596906344546/AAAD97C176E6A1565420022EFA5CEBE521E00DD9/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3151080368",
-      "subscriptions": 318644,
-      "favorited": 25875,
+      "subscriptions": 318670,
+      "favorited": 25874,
       "tags": [
         "Items",
         "Medkit"
@@ -6714,7 +6761,7 @@
       "creator": "76561198010803006",
       "preview_url": "https://images.steamusercontent.com/ugc/11988830138725551254/3C70C31665EB5FC7600B2DA22A391BF5741445DB/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3567785239",
-      "subscriptions": 11862,
+      "subscriptions": 11863,
       "favorited": 4462,
       "tags": [],
       "time_updated": 1757816459,
@@ -6742,8 +6789,8 @@
       "creator": "76561198010226064",
       "preview_url": "https://images.steamusercontent.com/ugc/10775936511276764359/B8B6D1D11177709EF59D9743E02B99277BE9C6DB/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3679141119",
-      "subscriptions": 84503,
-      "favorited": 15054,
+      "subscriptions": 84532,
+      "favorited": 15056,
       "tags": [
         "Common Infected",
         "Models",
@@ -6774,8 +6821,8 @@
       "creator": "76561198050843921",
       "preview_url": "https://images.steamusercontent.com/ugc/47946743625570912/36A275B3541BD47572AEF1E05530835D216AD53C/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3378255680",
-      "subscriptions": 154808,
-      "favorited": 12798,
+      "subscriptions": 154826,
+      "favorited": 12799,
       "tags": [
         "Scripts"
       ],
@@ -6804,7 +6851,7 @@
       "creator": "76561198028537713",
       "preview_url": "https://images.steamusercontent.com/ugc/577854707100786293/51E992387EA1E53AE3D4CD2D7461BF27E0925C42/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=121088866",
-      "subscriptions": 891774,
+      "subscriptions": 891770,
       "favorited": 64929,
       "tags": [
         "Miscellaneous",
@@ -6835,8 +6882,8 @@
       "creator": "76561198363308778",
       "preview_url": "https://images.steamusercontent.com/ugc/16682651504826321655/EE2DCA441231E8E3FB6D8820FB0198C1BFED6B1B/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3649242340",
-      "subscriptions": 125891,
-      "favorited": 11204,
+      "subscriptions": 125921,
+      "favorited": 11206,
       "tags": [
         "Tank",
         "Special Infected"
@@ -6866,7 +6913,7 @@
       "creator": "76561198305695766",
       "preview_url": "https://images.steamusercontent.com/ugc/2381929929605039426/E70382F2224F4C54FC9E671280E2C74C3261E383/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3329429335",
-      "subscriptions": 22244,
+      "subscriptions": 22248,
       "favorited": 11593,
       "tags": [
         "Witch",
@@ -6902,8 +6949,8 @@
       "creator": "76561198060878802",
       "preview_url": "https://images.steamusercontent.com/ugc/10136541456272131317/C0025646B661E74B8E2D7EAF61CC098332B7D333/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3663949926",
-      "subscriptions": 65892,
-      "favorited": 7855,
+      "subscriptions": 65900,
+      "favorited": 7856,
       "tags": [
         "Tank",
         "Scripts",
@@ -6934,8 +6981,8 @@
       "creator": "76561198048089766",
       "preview_url": "https://images.steamusercontent.com/ugc/1916863512346000864/FE1116279AF0A94919F8D4792F6A56096647D2CE/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2844077664",
-      "subscriptions": 1132647,
-      "favorited": 145338,
+      "subscriptions": 1132686,
+      "favorited": 145340,
       "tags": [
         "Survivors",
         "Bill",
@@ -6973,7 +7020,7 @@
       "creator": "76561199133570984",
       "preview_url": "https://images.steamusercontent.com/ugc/11085522131134446117/F2662BEA4007BADF4E68241581D329370F8875E0/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3712868060",
-      "subscriptions": 47707,
+      "subscriptions": 47705,
       "favorited": 9041,
       "tags": [
         "Miscellaneous",
@@ -7007,7 +7054,7 @@
       "creator": "76561198047200102",
       "preview_url": "https://images.steamusercontent.com/ugc/35559600573770686/51D1461B38EC055271992A6191629D3517593841/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3361814560",
-      "subscriptions": 28028,
+      "subscriptions": 28031,
       "favorited": 6103,
       "tags": [
         "Scripts"
@@ -7037,8 +7084,8 @@
       "creator": "76561198027864367",
       "preview_url": "https://images.steamusercontent.com/ugc/2450594154260163823/D300B819BE750CA0BD1F608226930C97F72602EB/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=698857882",
-      "subscriptions": 170659,
-      "favorited": 27319,
+      "subscriptions": 170660,
+      "favorited": 27320,
       "tags": [
         "UI",
         "Scripts"
@@ -7068,7 +7115,7 @@
       "creator": "76561198126258450",
       "preview_url": "https://images.steamusercontent.com/ugc/2462997530366060718/F3968E8BABB1C87EFA296EE8A7A6C95AAAFA5016/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3348408052",
-      "subscriptions": 89050,
+      "subscriptions": 89057,
       "favorited": 10779,
       "tags": [
         "UI",
@@ -7102,8 +7149,8 @@
       "creator": "76561199202624788",
       "preview_url": "https://images.steamusercontent.com/ugc/15303550436216292/F907BC0F73BB42C85E590F34C9EB2CB03B971F53/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3438243355",
-      "subscriptions": 120613,
-      "favorited": 17296,
+      "subscriptions": 120623,
+      "favorited": 17297,
       "tags": [
         "UI",
         "Sounds",
@@ -7136,7 +7183,7 @@
       "creator": "76561198305695766",
       "preview_url": "https://images.steamusercontent.com/ugc/16463261305216895150/08C7D1345D31DFB180772EFDD70518F9C472AC27/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3536876496",
-      "subscriptions": 14928,
+      "subscriptions": 14930,
       "favorited": 7349,
       "tags": [
         "Hunter",
@@ -7172,8 +7219,8 @@
       "creator": "76561198048089766",
       "preview_url": "https://images.steamusercontent.com/ugc/10892356258565477722/45A021DF2D389E2D31B22E2811E46E5A787288F3/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2121557118",
-      "subscriptions": 3405798,
-      "favorited": 296238,
+      "subscriptions": 3405911,
+      "favorited": 296245,
       "tags": [
         "Charger",
         "Hunter",
@@ -7221,7 +7268,7 @@
       "creator": "76561198122784907",
       "preview_url": "https://images.steamusercontent.com/ugc/1865051555556509898/31FD7B2509A99D5F0E2F2B3B709137C9CA86DC50/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2687750861",
-      "subscriptions": 152382,
+      "subscriptions": 152389,
       "favorited": 18407,
       "tags": [
         "Survivors",
@@ -7252,7 +7299,7 @@
       "creator": "76561199447360917",
       "preview_url": "https://images.steamusercontent.com/ugc/16429450330554203/B5DC554D8D304042F3505DE95631700E8342AEC7/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3433399774",
-      "subscriptions": 29385,
+      "subscriptions": 29386,
       "favorited": 11247,
       "tags": [
         "Miscellaneous",
@@ -7292,8 +7339,8 @@
       "creator": "76561198010459857",
       "preview_url": "https://images.steamusercontent.com/ugc/612756507711061734/1DC912205D92C2CE9721B77E7010FD9FD6879B3E/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=122941542",
-      "subscriptions": 1371572,
-      "favorited": 138268,
+      "subscriptions": 1371591,
+      "favorited": 138269,
       "tags": [
         "Common Infected"
       ],
@@ -7322,8 +7369,8 @@
       "creator": "76561199090652540",
       "preview_url": "https://images.steamusercontent.com/ugc/2019346062924990253/34E91A4EEF1104F23FCECDC68BF797D593E83AD9/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2976424431",
-      "subscriptions": 394691,
-      "favorited": 67495,
+      "subscriptions": 394703,
+      "favorited": 67496,
       "tags": [
         "Miscellaneous",
         "Scripts"
@@ -7353,8 +7400,8 @@
       "creator": "76561198053639759",
       "preview_url": "https://images.steamusercontent.com/ugc/2470867960651758746/B3D447A59ED6524DAA4613495ACDA764A90A99CE/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3267699591",
-      "subscriptions": 208102,
-      "favorited": 18301,
+      "subscriptions": 208129,
+      "favorited": 18302,
       "tags": [
         "Sounds",
         "Models",
@@ -7386,7 +7433,7 @@
       "creator": "76561198294420736",
       "preview_url": "https://images.steamusercontent.com/ugc/17711531347500849991/A4CE7FE4AB9640FFE4DE9388482F9F6DE3682071/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3815658696",
-      "subscriptions": 23204,
+      "subscriptions": 23217,
       "favorited": 4154,
       "tags": [
         "Tank",
@@ -7421,8 +7468,8 @@
       "creator": "76561198288726901",
       "preview_url": "https://images.steamusercontent.com/ugc/17623204077441436050/961D6C84E8FE4A07EB8482CA1518E876C63265C2/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3617309354",
-      "subscriptions": 23658,
-      "favorited": 5839,
+      "subscriptions": 23664,
+      "favorited": 5840,
       "tags": [
         "Smoker",
         "Scripts",
@@ -7453,7 +7500,7 @@
       "creator": "76561199131680251",
       "preview_url": "https://images.steamusercontent.com/ugc/14900191999828779979/43E1A73A8BE452D399E11E67B6148318637808F9/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3611238320",
-      "subscriptions": 39522,
+      "subscriptions": 39519,
       "favorited": 5816,
       "tags": [
         "Scripts",
@@ -7485,8 +7532,8 @@
       "creator": "76561198067242364",
       "preview_url": "https://images.steamusercontent.com/ugc/10360449112307177223/EAEE63FE09540B04FE2809F4012A8FA3B51523E3/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3349056721",
-      "subscriptions": 69766,
-      "favorited": 11225,
+      "subscriptions": 69773,
+      "favorited": 11226,
       "tags": [
         "Scripts",
         "Models",
@@ -7556,7 +7603,7 @@
       "creator": "76561199097147441",
       "preview_url": "https://images.steamusercontent.com/ugc/16691608786993865645/8B384101873E2D22F8541447B7E090F459C59AB0/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3816170496",
-      "subscriptions": 27575,
+      "subscriptions": 27587,
       "favorited": 5583,
       "tags": [
         "Scripts",
@@ -7587,7 +7634,7 @@
       "creator": "76561198043877319",
       "preview_url": "https://images.steamusercontent.com/ugc/16541194177750931747/8AA30A5DA5D033B811805BA2DA8540B368316293/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3564206121",
-      "subscriptions": 25951,
+      "subscriptions": 25956,
       "favorited": 6045,
       "tags": [
         "Items",
@@ -7619,7 +7666,7 @@
       "preview_url": "https://images.steamusercontent.com/ugc/2444982226686421155/351B1994ECD22F22AE3DDEA3A0993953719166D1/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3344458417",
       "subscriptions": 26701,
-      "favorited": 11160,
+      "favorited": 11159,
       "tags": [
         "Coach",
         "Ellis",
@@ -7653,7 +7700,7 @@
       "creator": "76561199068979543",
       "preview_url": "https://images.steamusercontent.com/ugc/12977365138900685136/959C7B30D79294512D279A15322236605CDB7F28/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3478287594",
-      "subscriptions": 11917,
+      "subscriptions": 11918,
       "favorited": 5131,
       "tags": [
         "Survivors",
@@ -7719,8 +7766,8 @@
       "creator": "76561198822851256",
       "preview_url": "https://images.steamusercontent.com/ugc/1811012432394768720/FAF527B9317C5CDA3314129F6A0B4A833910EA03/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2740392189",
-      "subscriptions": 383868,
-      "favorited": 41489,
+      "subscriptions": 383870,
+      "favorited": 41490,
       "tags": [
         "Survivors",
         "Hunter"
@@ -7750,8 +7797,8 @@
       "creator": "76561198112136037",
       "preview_url": "https://images.steamusercontent.com/ugc/13377843034185959507/44BBEBA7CAB54A989BAD26CA962647C05253007B/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3736697014",
-      "subscriptions": 89906,
-      "favorited": 9728,
+      "subscriptions": 89919,
+      "favorited": 9729,
       "tags": [
         "Tank",
         "Miscellaneous",
@@ -7783,7 +7830,7 @@
       "creator": "76561198077411422",
       "preview_url": "https://images.steamusercontent.com/ugc/16747247318573550094/F8E9BF740A22F3B2FC9F92623CAF0E3664DFDD77/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3507245080",
-      "subscriptions": 39917,
+      "subscriptions": 39916,
       "favorited": 6469,
       "tags": [
         "Miscellaneous",
@@ -7845,7 +7892,7 @@
       "creator": "76561199220394529",
       "preview_url": "https://images.steamusercontent.com/ugc/9339612251179198336/4A43D551627CA8D7598675977B9E5D46E542737A/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3741291127",
-      "subscriptions": 14957,
+      "subscriptions": 14953,
       "favorited": 6131,
       "tags": [
         "Models",
@@ -7885,7 +7932,7 @@
       "creator": "76561198305695766",
       "preview_url": "https://images.steamusercontent.com/ugc/10310418232221086093/4FF14519E00DBCD2D015E9513B19792D661EE148/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3488696470",
-      "subscriptions": 58858,
+      "subscriptions": 58861,
       "favorited": 8838,
       "tags": [
         "Textures",
@@ -7918,8 +7965,8 @@
       "creator": "76561198400067271",
       "preview_url": "https://images.steamusercontent.com/ugc/14388476970487556113/89221DB70EEE0E7342F2BB0889ED1A80AF13828C/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3655528047",
-      "subscriptions": 79442,
-      "favorited": 5983,
+      "subscriptions": 79466,
+      "favorited": 5984,
       "tags": [
         "Scripts",
         "Common Infected"
@@ -7949,8 +7996,8 @@
       "creator": "76561198015804349",
       "preview_url": "https://images.steamusercontent.com/ugc/2036243145001980711/8AB0A73FC70ECE01A2FA9B9DF0F5924499530820/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3022416274",
-      "subscriptions": 278558,
-      "favorited": 33765,
+      "subscriptions": 278575,
+      "favorited": 33766,
       "tags": [
         "Miscellaneous",
         "Scripts",
@@ -7982,7 +8029,7 @@
       "creator": "76561198109567033",
       "preview_url": "https://images.steamusercontent.com/ugc/15483037813584261674/BE5A500C58E8C437336FFE958FDEE748969ECB07/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3612263750",
-      "subscriptions": 65580,
+      "subscriptions": 65605,
       "favorited": 4649,
       "tags": [
         "Scripts",
@@ -8013,7 +8060,7 @@
       "creator": "76561198089411925",
       "preview_url": "https://images.steamusercontent.com/ugc/10649554805135816825/557E1431E21BE8059EC284D9705329BCC146CBFA/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2291140471",
-      "subscriptions": 234866,
+      "subscriptions": 234871,
       "favorited": 31358,
       "tags": [
         "Miscellaneous",
@@ -8046,7 +8093,7 @@
       "creator": "76561198995528280",
       "preview_url": "https://images.steamusercontent.com/ugc/14272286343479553797/E7F91F84B50984F033397B41A24C6ED8FF0C7D78/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3561812348",
-      "subscriptions": 107274,
+      "subscriptions": 107283,
       "favorited": 9486,
       "tags": [
         "Smoker"
@@ -8076,7 +8123,7 @@
       "creator": "76561197972594302",
       "preview_url": "https://images.steamusercontent.com/ugc/8541347766149937/C55E984CDFD30A970A2CA43E8E00104A44142995/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3386016169",
-      "subscriptions": 17745,
+      "subscriptions": 17743,
       "favorited": 6072,
       "tags": [
         "Common Infected",
@@ -8108,7 +8155,7 @@
       "creator": "76561198050843921",
       "preview_url": "https://images.steamusercontent.com/ugc/2485516526280770083/F172CB218A95F87D15CD7F33032913750AB496D7/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3354527640",
-      "subscriptions": 102571,
+      "subscriptions": 102591,
       "favorited": 5987,
       "tags": [
         "Scripts"
@@ -8138,7 +8185,7 @@
       "creator": "76561199133570984",
       "preview_url": "https://images.steamusercontent.com/ugc/17177955182041405301/8D1D54E27B87C81758003D42EA5D27D9353D4349/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3716833958",
-      "subscriptions": 12812,
+      "subscriptions": 12811,
       "favorited": 6182,
       "tags": [
         "Miscellaneous",
@@ -8173,7 +8220,7 @@
       "creator": "76561199115235473",
       "preview_url": "https://images.steamusercontent.com/ugc/2430348066777287020/D9FAC4B4E5ACFD1290EC61E844F7FA4CCC2FC5D8/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3359833558",
-      "subscriptions": 25168,
+      "subscriptions": 25175,
       "favorited": 7221,
       "tags": [
         "Witch",
@@ -8207,7 +8254,7 @@
       "creator": "76561198288726901",
       "preview_url": "https://images.steamusercontent.com/ugc/7412825360191606/2646533CA6E823B7101196E62EE4B2B93C9119D3/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3368655362",
-      "subscriptions": 172754,
+      "subscriptions": 172779,
       "favorited": 11100,
       "tags": [
         "Scripts",
@@ -8239,7 +8286,7 @@
       "preview_url": "https://images.steamusercontent.com/ugc/612755607767378423/F4588E53080AD6A5DDA59BF19653AC750BC50C96/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=121339498",
       "subscriptions": 1923248,
-      "favorited": 122414,
+      "favorited": 122415,
       "tags": [
         "Textures"
       ],
@@ -8268,7 +8315,7 @@
       "creator": "76561198050843921",
       "preview_url": "https://images.steamusercontent.com/ugc/2430348066780106513/6B818C87471DDAABA6B554BF3A79EBF2E6250956/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3360730963",
-      "subscriptions": 153539,
+      "subscriptions": 153550,
       "favorited": 10830,
       "tags": [
         "Scripts"
@@ -8298,7 +8345,7 @@
       "creator": "76561198075588730",
       "preview_url": "https://images.steamusercontent.com/ugc/22058314678212517/E1AFCDC7211D036DCFD72233DBA0221B6C6652C2/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3431145142",
-      "subscriptions": 116843,
+      "subscriptions": 116852,
       "favorited": 12162,
       "tags": [
         "Scripts",
@@ -8330,7 +8377,7 @@
       "creator": "76561198067242364",
       "preview_url": "https://images.steamusercontent.com/ugc/15438553448334731704/D21D7BAB4E6514A76644FE87D831606B0F8A9C24/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3212592872",
-      "subscriptions": 132003,
+      "subscriptions": 131995,
       "favorited": 19326,
       "tags": [
         "Scripts",
@@ -8369,7 +8416,7 @@
       "creator": "76561199115235473",
       "preview_url": "https://images.steamusercontent.com/ugc/47959082067270611/44F944B91B99DB7DCF74C26CEC3D6CDDB4C08100/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3465734946",
-      "subscriptions": 13777,
+      "subscriptions": 13773,
       "favorited": 3388,
       "tags": [
         "Items",
@@ -8402,7 +8449,7 @@
       "creator": "76561198039760038",
       "preview_url": "https://images.steamusercontent.com/ugc/199680985351313750/44868F83B8A82CBC978405063FF1B2B038F884D2/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=827842553",
-      "subscriptions": 631019,
+      "subscriptions": 631032,
       "favorited": 56133,
       "tags": [
         "武器",
@@ -8433,8 +8480,8 @@
       "creator": "76561198052420500",
       "preview_url": "https://images.steamusercontent.com/ugc/17641256063791973463/E9A99827474F7FC114A76C17BF140B6F3BC2A87D/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3566800973",
-      "subscriptions": 146725,
-      "favorited": 27869,
+      "subscriptions": 146730,
+      "favorited": 27871,
       "tags": [
         "Items",
         "Weapons",
@@ -8465,7 +8512,7 @@
       "creator": "76561198050843921",
       "preview_url": "https://images.steamusercontent.com/ugc/47944499558699518/8B19085958B252921BECD415C21A9A0048168E2B/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3364220504",
-      "subscriptions": 45188,
+      "subscriptions": 45195,
       "favorited": 6365,
       "tags": [
         "Scripts"
@@ -8495,7 +8542,7 @@
       "creator": "76561198126258450",
       "preview_url": "https://images.steamusercontent.com/ugc/5821539808821708087/39A8F146A3D87250B1756D11195D31D7EEA1CFAE/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3213636169",
-      "subscriptions": 56436,
+      "subscriptions": 56443,
       "favorited": 10579,
       "tags": [
         "Versus",
@@ -8534,7 +8581,7 @@
       "preview_url": "https://images.steamusercontent.com/ugc/10407507907519157834/AE295E3197B5BE442B0BAA16894C25F10B43437E/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3765206108",
       "subscriptions": 22061,
-      "favorited": 6852,
+      "favorited": 6853,
       "tags": [
         "Campaigns",
         "Miscellaneous",
@@ -8570,7 +8617,7 @@
       "creator": "76561198288726901",
       "preview_url": "https://images.steamusercontent.com/ugc/11929831091234604250/DD5618E7F7659B056330F414529ACB3B3013A274/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3681432804",
-      "subscriptions": 23371,
+      "subscriptions": 23375,
       "favorited": 6179,
       "tags": [
         "Tank",
@@ -8602,8 +8649,8 @@
       "creator": "76561199202624788",
       "preview_url": "https://images.steamusercontent.com/ugc/15299834953808694/2F6F1B77BA37E190BB7B72BF0D74E89C3132B092/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3408424861",
-      "subscriptions": 103802,
-      "favorited": 12036,
+      "subscriptions": 103808,
+      "favorited": 12038,
       "tags": [
         "UI",
         "Textures",
@@ -8635,8 +8682,8 @@
       "creator": "76561198288726901",
       "preview_url": "https://images.steamusercontent.com/ugc/13427447109099442659/8642FD67E36193858CE002D2921FF1249405A22D/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3499947565",
-      "subscriptions": 92107,
-      "favorited": 8776,
+      "subscriptions": 92120,
+      "favorited": 8778,
       "tags": [
         "Scripts"
       ],
@@ -8695,7 +8742,7 @@
       "creator": "76561198095971510",
       "preview_url": "https://images.steamusercontent.com/ugc/781870201526293517/20DB143ECE7CF06B6F62DA9B24658B1505D405AE/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1932686022",
-      "subscriptions": 162004,
+      "subscriptions": 162005,
       "favorited": 23733,
       "tags": [
         "Scripts",
@@ -8726,8 +8773,8 @@
       "creator": "76561198057747156",
       "preview_url": "https://images.steamusercontent.com/ugc/1999070060784348576/57CD16D76FE5C11AE4E5FE748C72BCDC20AE479A/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2926277287",
-      "subscriptions": 833398,
-      "favorited": 166561,
+      "subscriptions": 833412,
+      "favorited": 166563,
       "tags": [
         "Tank",
         "Special Infected",
@@ -8760,7 +8807,7 @@
       "creator": "76561198305695766",
       "preview_url": "https://images.steamusercontent.com/ugc/2501271514809976723/44536BC0FF59FD8085379A7D733D76D7514B578F/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3301662235",
-      "subscriptions": 34934,
+      "subscriptions": 34937,
       "favorited": 8189,
       "tags": [
         "Survivors",
@@ -8794,7 +8841,7 @@
       "creator": "76561198151958784",
       "preview_url": "https://images.steamusercontent.com/ugc/2047504140416003882/82E3656CCC098ECC51B474D6F5826962CB6F68B9/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2586758926",
-      "subscriptions": 209577,
+      "subscriptions": 209571,
       "favorited": 24877,
       "tags": [
         "Scripts"
@@ -8855,8 +8902,8 @@
       "creator": "76561198015804349",
       "preview_url": "https://images.steamusercontent.com/ugc/1754708013681843335/008BD86FC1C60B2BDF1EF9F3B32D5E86847194E6/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2634208272",
-      "subscriptions": 582787,
-      "favorited": 49759,
+      "subscriptions": 582793,
+      "favorited": 49760,
       "tags": [
         "Miscellaneous",
         "Scripts"
@@ -8886,8 +8933,8 @@
       "creator": "76561198094225372",
       "preview_url": "https://images.steamusercontent.com/ugc/33321834195357688/73FB3FF74517BEAA09E8058CEE36F08C1549D12E/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3459466840",
-      "subscriptions": 47276,
-      "favorited": 5111,
+      "subscriptions": 47277,
+      "favorited": 5112,
       "tags": [
         "Miscellaneous",
         "Survivors",
@@ -8925,7 +8972,7 @@
       "creator": "76561198288726901",
       "preview_url": "https://images.steamusercontent.com/ugc/7412102907028084/523866962ADA10FD1090C727D8BDA621B033F150/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3362814416",
-      "subscriptions": 140636,
+      "subscriptions": 140653,
       "favorited": 7700,
       "tags": [
         "Scripts",
@@ -8956,8 +9003,8 @@
       "creator": "76561198028537713",
       "preview_url": "https://images.steamusercontent.com/ugc/487813219493110823/D463ED6C5D61E2FA60E836AC43A529908D0E1C14/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=214630948",
-      "subscriptions": 709038,
-      "favorited": 110212,
+      "subscriptions": 709047,
+      "favorited": 110213,
       "tags": [
         "Miscellaneous",
         "Scripts"
@@ -9018,7 +9065,7 @@
       "creator": "76561198294420736",
       "preview_url": "https://images.steamusercontent.com/ugc/18428513387226586590/91E660B8D4A50076D6300F29548D36697CD2D837/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3809650828",
-      "subscriptions": 23935,
+      "subscriptions": 23938,
       "favorited": 3961,
       "tags": [
         "Tank",
@@ -9050,7 +9097,7 @@
       "creator": "76561198010803006",
       "preview_url": "https://images.steamusercontent.com/ugc/13494811219924722103/4B1CCFB0842C7A0A10BB2B5D73E21BDF3D49DB67/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3576137634",
-      "subscriptions": 14487,
+      "subscriptions": 14486,
       "favorited": 3566,
       "tags": [],
       "time_updated": 1759025852,
@@ -9078,7 +9125,7 @@
       "creator": "76561198015804349",
       "preview_url": "https://images.steamusercontent.com/ugc/2521528200604373990/96B13392CF5A574A4B8C9247F6DD67290398A25F/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3226661388",
-      "subscriptions": 269315,
+      "subscriptions": 269326,
       "favorited": 18761,
       "tags": [
         "Versus",
@@ -9117,8 +9164,8 @@
       "creator": "76561199473232017",
       "preview_url": "https://images.steamusercontent.com/ugc/11916427616928632/725C771AC6D4557B1D9D32DBE809D9550AB22421/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3366558804",
-      "subscriptions": 218414,
-      "favorited": 46542,
+      "subscriptions": 218429,
+      "favorited": 46545,
       "tags": [
         "Survivors",
         "Sounds",
@@ -9156,8 +9203,8 @@
       "creator": "76561198032510500",
       "preview_url": "https://images.steamusercontent.com/ugc/14736855818928089913/49F90EC6832853D193E7B4D566358BB5CA7E9E00/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2748125283",
-      "subscriptions": 110342,
-      "favorited": 23897,
+      "subscriptions": 110333,
+      "favorited": 23898,
       "tags": [
         "Survival",
         "Campaigns",
@@ -9188,7 +9235,7 @@
       "creator": "76561198262726257",
       "preview_url": "https://images.steamusercontent.com/ugc/56958131472991169/252F0916A8336BCA61D44C3BB024AFFB95B95790/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3410942939",
-      "subscriptions": 48027,
+      "subscriptions": 48032,
       "favorited": 10423,
       "tags": [
         "Survivors",
@@ -9226,7 +9273,7 @@
       "creator": "76561198100387245",
       "preview_url": "https://images.steamusercontent.com/ugc/18294259260244928934/99958EAAF6A35129ACD8721933A9D59E0C971BF2/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2396847377",
-      "subscriptions": 1585789,
+      "subscriptions": 1585782,
       "favorited": 179567,
       "tags": [
         "Campaigns",
@@ -9295,7 +9342,7 @@
       "creator": "76561198009320497",
       "preview_url": "https://images.steamusercontent.com/ugc/531756315257309640/E828E9553E762FC503F0868FF4D68DCC9FB02911/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=373048945",
-      "subscriptions": 1389476,
+      "subscriptions": 1389468,
       "favorited": 118794,
       "tags": [
         "武器",
@@ -9326,7 +9373,7 @@
       "creator": "76561198834548384",
       "preview_url": "https://images.steamusercontent.com/ugc/910168938709063650/829EAE0A67EB0119245E19B8C30244A29D4A2E97/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1380516683",
-      "subscriptions": 1270816,
+      "subscriptions": 1270823,
       "favorited": 117346,
       "tags": [
         "Miscellaneous",
@@ -9357,7 +9404,7 @@
       "creator": "76561197988519241",
       "preview_url": "https://images.steamusercontent.com/ugc/902112610309845074/8B79A8CD34D87EF30D45FBFB71FE80A76E98AB37/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=122444796",
-      "subscriptions": 962305,
+      "subscriptions": 962299,
       "favorited": 48200,
       "tags": [
         "合作",
@@ -9389,8 +9436,8 @@
       "creator": "76561198048248045",
       "preview_url": "https://images.steamusercontent.com/ugc/1921367296614718216/90F79C99C2B60331F73A6A1BB3A3E04E339C8C45/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2778742681",
-      "subscriptions": 1249476,
-      "favorited": 108184,
+      "subscriptions": 1249520,
+      "favorited": 108185,
       "tags": [
         "Miscellaneous",
         "Textures",
@@ -9421,8 +9468,8 @@
       "creator": "76561198000669532",
       "preview_url": "https://images.steamusercontent.com/ugc/1700661350154647769/5E1FA7227C7F8172455189B3D63DFFBD85933B88/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=180925247",
-      "subscriptions": 859956,
-      "favorited": 71237,
+      "subscriptions": 859962,
+      "favorited": 71238,
       "tags": [
         "合作",
         "Versus",
@@ -9458,7 +9505,7 @@
       "creator": "76561197988519241",
       "preview_url": "https://images.steamusercontent.com/ugc/902112610309858892/09A04C38BF5F51D6EE3D1D68594FDE9BC57DAD5E/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=122447941",
-      "subscriptions": 743997,
+      "subscriptions": 743995,
       "favorited": 28100,
       "tags": [
         "合作",
@@ -9490,8 +9537,8 @@
       "creator": "76561197991068829",
       "preview_url": "https://images.steamusercontent.com/ugc/486686236668248727/6A36863228623CE389D99E69220C07F519BB32EF/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=210368756",
-      "subscriptions": 1066797,
-      "favorited": 56676,
+      "subscriptions": 1066802,
+      "favorited": 56677,
       "tags": [
         "Tank",
         "Special Infected"
@@ -9521,7 +9568,7 @@
       "creator": "76561197988519241",
       "preview_url": "https://images.steamusercontent.com/ugc/902112610309868493/264CD963D59719C76E94A6FC3929C00A20D31AF1/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=122449170",
-      "subscriptions": 705913,
+      "subscriptions": 705910,
       "favorited": 25568,
       "tags": [
         "合作",
@@ -9553,7 +9600,7 @@
       "creator": "76561198097181139",
       "preview_url": "https://images.steamusercontent.com/ugc/455245034322973845/15C8965E4C6E5878D42643F4125D2B6CFDDB0F38/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=724359195",
-      "subscriptions": 859047,
+      "subscriptions": 859053,
       "favorited": 98586,
       "tags": [
         "武器",
@@ -9585,7 +9632,7 @@
       "creator": "76561197988519241",
       "preview_url": "https://images.steamusercontent.com/ugc/902112610309876820/7FEA7FD8E075A73227E8273FF81B87BD7C5F1375/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=122450201",
-      "subscriptions": 691111,
+      "subscriptions": 691108,
       "favorited": 24877,
       "tags": [
         "合作",
@@ -9649,7 +9696,7 @@
       "creator": "76561197988519241",
       "preview_url": "https://images.steamusercontent.com/ugc/902112610309882670/4702D1598257456A488CDE744113614DD0541BF5/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=122451125",
-      "subscriptions": 687901,
+      "subscriptions": 687900,
       "favorited": 24870,
       "tags": [
         "合作",
@@ -9743,8 +9790,8 @@
       "creator": "76561198048248045",
       "preview_url": "https://images.steamusercontent.com/ugc/2261431917216747981/EF26B88EBDAFD93628F9D2504745016F318DB314/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3035669635",
-      "subscriptions": 955611,
-      "favorited": 86043,
+      "subscriptions": 955647,
+      "favorited": 86044,
       "tags": [
         "Miscellaneous",
         "Melee"
@@ -9774,7 +9821,7 @@
       "creator": "76561197994725637",
       "preview_url": "https://images.steamusercontent.com/ugc/1118284665918710310/F49EAAEF23CA423056E87CF90CD662413AB04C8C/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=121125253",
-      "subscriptions": 560671,
+      "subscriptions": 560670,
       "favorited": 24019,
       "tags": [
         "合作",
@@ -9805,7 +9852,7 @@
       "creator": "76561197994725637",
       "preview_url": "https://images.steamusercontent.com/ugc/1118284665997776580/F49EAAEF23CA423056E87CF90CD662413AB04C8C/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=122123666",
-      "subscriptions": 550674,
+      "subscriptions": 550672,
       "favorited": 23985,
       "tags": [
         "合作",
@@ -9836,7 +9883,7 @@
       "creator": "76561197994725637",
       "preview_url": "https://images.steamusercontent.com/ugc/1118284666003453138/F49EAAEF23CA423056E87CF90CD662413AB04C8C/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=122179839",
-      "subscriptions": 549820,
+      "subscriptions": 549818,
       "favorited": 24047,
       "tags": [
         "合作",
@@ -9867,7 +9914,7 @@
       "creator": "76561197994725637",
       "preview_url": "https://images.steamusercontent.com/ugc/1118284665918779550/F49EAAEF23CA423056E87CF90CD662413AB04C8C/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=121125848",
-      "subscriptions": 548034,
+      "subscriptions": 548032,
       "favorited": 22930,
       "tags": [
         "合作",
@@ -9898,7 +9945,7 @@
       "creator": "76561197994725637",
       "preview_url": "https://images.steamusercontent.com/ugc/1118284665950349241/F49EAAEF23CA423056E87CF90CD662413AB04C8C/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=121529630",
-      "subscriptions": 544893,
+      "subscriptions": 544891,
       "favorited": 22908,
       "tags": [
         "合作",
@@ -9929,7 +9976,7 @@
       "creator": "76561197994725637",
       "preview_url": "https://images.steamusercontent.com/ugc/1118284665997701825/F49EAAEF23CA423056E87CF90CD662413AB04C8C/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=122123085",
-      "subscriptions": 543725,
+      "subscriptions": 543723,
       "favorited": 22943,
       "tags": [
         "合作",
@@ -9960,8 +10007,8 @@
       "creator": "76561198038135216",
       "preview_url": "https://images.steamusercontent.com/ugc/884128903502112123/56299B036FE15E6656118514A9F94326A4A00A95/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=210014615",
-      "subscriptions": 760320,
-      "favorited": 38447,
+      "subscriptions": 760333,
+      "favorited": 38448,
       "tags": [
         "合作",
         "Campaigns",
@@ -9992,8 +10039,8 @@
       "creator": "76561198004574975",
       "preview_url": "https://images.steamusercontent.com/ugc/558716403838527046/6938128D340F8AC7C2DFA661FAD160BBB6F27ABD/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=121108123",
-      "subscriptions": 824123,
-      "favorited": 36992,
+      "subscriptions": 824126,
+      "favorited": 36993,
       "tags": [
         "合作",
         "Versus",
@@ -10025,7 +10072,7 @@
       "creator": "76561197983269056",
       "preview_url": "https://images.steamusercontent.com/ugc/387671891521525290/12035FE7FECC518F76BAAF241231EC46161EC0A7/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=575658578",
-      "subscriptions": 572162,
+      "subscriptions": 572160,
       "favorited": 44519,
       "tags": [
         "合作",
@@ -10058,7 +10105,7 @@
       "creator": "76561197963759732",
       "preview_url": "https://images.steamusercontent.com/ugc/597012133417356504/79A631663634BE497C6C1661E88652A0E998C9EC/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=170360252",
-      "subscriptions": 511673,
+      "subscriptions": 511668,
       "favorited": 33742,
       "tags": [
         "Versus",
@@ -10093,8 +10140,8 @@
       "creator": "76561198028896673",
       "preview_url": "https://images.steamusercontent.com/ugc/578980607078804574/83CFC91798A7D31F52E1919884B436F6F26499A7/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=121090376",
-      "subscriptions": 639654,
-      "favorited": 69177,
+      "subscriptions": 639648,
+      "favorited": 69179,
       "tags": [
         "Miscellaneous"
       ],
@@ -10123,7 +10170,7 @@
       "creator": "76561197963759732",
       "preview_url": "https://images.steamusercontent.com/ugc/597012133417334564/79A631663634BE497C6C1661E88652A0E998C9EC/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=169801737",
-      "subscriptions": 494895,
+      "subscriptions": 494890,
       "favorited": 30905,
       "tags": [
         "Versus",
@@ -10158,8 +10205,8 @@
       "creator": "76561198004574975",
       "preview_url": "https://images.steamusercontent.com/ugc/576739673056969303/0C150975D1FAB004A24FD834FDFD9F65D1500F3D/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=151833267",
-      "subscriptions": 807327,
-      "favorited": 34993,
+      "subscriptions": 807331,
+      "favorited": 34994,
       "tags": [
         "合作",
         "Campaigns"
@@ -10189,8 +10236,8 @@
       "creator": "76561198002317768",
       "preview_url": "https://images.steamusercontent.com/ugc/846951118426162723/91B5BD93EC675D72CDF1A633D7BECC39231CE47E/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=139883646",
-      "subscriptions": 666225,
-      "favorited": 58750,
+      "subscriptions": 666228,
+      "favorited": 58751,
       "tags": [
         "Miscellaneous"
       ],
@@ -10219,7 +10266,7 @@
       "creator": "76561197963759732",
       "preview_url": "https://images.steamusercontent.com/ugc/263848390351797009/79A631663634BE497C6C1661E88652A0E998C9EC/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=767999000",
-      "subscriptions": 487415,
+      "subscriptions": 487410,
       "favorited": 44379,
       "tags": [
         "Versus",
@@ -10254,7 +10301,7 @@
       "creator": "76561198001724534",
       "preview_url": "https://images.steamusercontent.com/ugc/884106516265654961/1F465785251D22E21B3F98E38EBC66478D0D8D24/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=141632373",
-      "subscriptions": 538722,
+      "subscriptions": 538723,
       "favorited": 45393,
       "tags": [
         "合作",
@@ -10325,7 +10372,7 @@
       "creator": "76561197983269056",
       "preview_url": "https://images.steamusercontent.com/ugc/387671891521561046/6E3FD6C2A766E15002599FE78DEDF6CD12F36381/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=575665201",
-      "subscriptions": 526092,
+      "subscriptions": 526091,
       "favorited": 26747,
       "tags": [
         "合作",
@@ -10358,7 +10405,7 @@
       "creator": "76561197961263283",
       "preview_url": "https://images.steamusercontent.com/ugc/1118296799433157655/C4BC1ABFC4757DFBB99682A753B5DA97981BE883/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=121116980",
-      "subscriptions": 575420,
+      "subscriptions": 575427,
       "favorited": 46656,
       "tags": [
         "合作",
@@ -10393,7 +10440,7 @@
       "creator": "76561197983269056",
       "preview_url": "https://images.steamusercontent.com/ugc/387671891521589986/71BA0D44833595BE2C648D2AA1F97B735FC1B9D7/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=575670582",
-      "subscriptions": 523722,
+      "subscriptions": 523721,
       "favorited": 26215,
       "tags": [
         "合作",
@@ -10426,7 +10473,7 @@
       "creator": "76561197983269056",
       "preview_url": "https://images.steamusercontent.com/ugc/387671891521618751/73A065C6596A7347F3264C4530B8720176CD2D83/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=575676711",
-      "subscriptions": 523251,
+      "subscriptions": 523250,
       "favorited": 26550,
       "tags": [
         "合作",
@@ -10459,8 +10506,8 @@
       "creator": "76561197994725637",
       "preview_url": "https://images.steamusercontent.com/ugc/1118284665979697518/E3325612409B95D19C35B3B0BAB1673EFFE024D0/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=121906527",
-      "subscriptions": 547495,
-      "favorited": 50080,
+      "subscriptions": 547504,
+      "favorited": 50081,
       "tags": [
         "武器"
       ],
@@ -10489,7 +10536,7 @@
       "creator": "76561197978381753",
       "preview_url": "https://images.steamusercontent.com/ugc/947337578597687487/AD0E37098EEA0E0F6C88ACA4577C826A0DC9CA62/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1540128972",
-      "subscriptions": 487641,
+      "subscriptions": 487652,
       "favorited": 37694,
       "tags": [
         "合作",
@@ -10522,7 +10569,7 @@
       "creator": "76561197983269056",
       "preview_url": "https://images.steamusercontent.com/ugc/842585136115687740/95CE2C4AB5B943991D362FFF04EBF5B3531FD1D9/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=947357881",
-      "subscriptions": 488404,
+      "subscriptions": 488402,
       "favorited": 28531,
       "tags": [
         "合作",
@@ -10555,7 +10602,7 @@
       "creator": "76561198112724795",
       "preview_url": "https://images.steamusercontent.com/ugc/989008471216976327/229EB06866F65A7AC36DFEEFDE39625D09E3B2B5/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=533677587",
-      "subscriptions": 567604,
+      "subscriptions": 567617,
       "favorited": 44737,
       "tags": [
         "合作",
@@ -10630,7 +10677,7 @@
       "creator": "76561198039186809",
       "preview_url": "https://images.steamusercontent.com/ugc/852725391218870342/F1AE2F1C5F60E535A23214EC32FD6DDB4E9C226A/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1127584577",
-      "subscriptions": 433056,
+      "subscriptions": 433053,
       "favorited": 29783,
       "tags": [
         "Versus",
@@ -10664,7 +10711,7 @@
       "creator": "76561197978381753",
       "preview_url": "https://images.steamusercontent.com/ugc/950720600041205167/AD0E37098EEA0E0F6C88ACA4577C826A0DC9CA62/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1586868911",
-      "subscriptions": 442154,
+      "subscriptions": 442163,
       "favorited": 23575,
       "tags": [
         "合作",
@@ -10700,7 +10747,7 @@
       "creator": "76561197978381753",
       "preview_url": "https://images.steamusercontent.com/ugc/950720600041386317/AD0E37098EEA0E0F6C88ACA4577C826A0DC9CA62/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1586923137",
-      "subscriptions": 436917,
+      "subscriptions": 436925,
       "favorited": 18234,
       "tags": [
         "合作",
@@ -10733,7 +10780,7 @@
       "creator": "76561197978381753",
       "preview_url": "https://images.steamusercontent.com/ugc/950720600041594447/AD0E37098EEA0E0F6C88ACA4577C826A0DC9CA62/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1586987961",
-      "subscriptions": 434976,
+      "subscriptions": 434986,
       "favorited": 17952,
       "tags": [
         "合作",
@@ -10767,7 +10814,7 @@
       "creator": "76561197978381753",
       "preview_url": "https://images.steamusercontent.com/ugc/948471427345451112/3ECDAB4C00AE23E99A5B4FFAA12BA80510DB5F66/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1619051776",
-      "subscriptions": 433970,
+      "subscriptions": 433980,
       "favorited": 19611,
       "tags": [
         "合作",
@@ -10800,7 +10847,7 @@
       "creator": "76561199060601224",
       "preview_url": "https://images.steamusercontent.com/ugc/2296337442860448074/EE26FEF102A2296D91C41AF8A0D78CDC775E3198/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2680156276",
-      "subscriptions": 577636,
+      "subscriptions": 577651,
       "favorited": 68767,
       "tags": [
         "Sounds",
@@ -10832,7 +10879,7 @@
       "creator": "76561197978381753",
       "preview_url": "https://images.steamusercontent.com/ugc/950720600041798534/AD0E37098EEA0E0F6C88ACA4577C826A0DC9CA62/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1587047030",
-      "subscriptions": 433870,
+      "subscriptions": 433880,
       "favorited": 17927,
       "tags": [
         "合作",
@@ -10866,7 +10913,7 @@
       "creator": "76561197978381753",
       "preview_url": "https://images.steamusercontent.com/ugc/950720600042253066/AD0E37098EEA0E0F6C88ACA4577C826A0DC9CA62/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1587166349",
-      "subscriptions": 433446,
+      "subscriptions": 433456,
       "favorited": 18035,
       "tags": [
         "合作",
@@ -10900,7 +10947,7 @@
       "creator": "76561197978381753",
       "preview_url": "https://images.steamusercontent.com/ugc/950720600041045749/AD0E37098EEA0E0F6C88ACA4577C826A0DC9CA62/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1586823798",
-      "subscriptions": 433897,
+      "subscriptions": 433907,
       "favorited": 18120,
       "tags": [
         "合作",
@@ -10935,7 +10982,7 @@
       "creator": "76561197967167630",
       "preview_url": "https://images.steamusercontent.com/ugc/358401156906078217/415F6A623F18987CC2485306BF561DE5A9E7B426/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=316053033",
-      "subscriptions": 484645,
+      "subscriptions": 484647,
       "favorited": 46957,
       "tags": [
         "合作",
@@ -10968,7 +11015,7 @@
       "creator": "76561198010459857",
       "preview_url": "https://images.steamusercontent.com/ugc/615010909631245173/B6F7963F6FFD0FF8B6718A05677171C376EC5175/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=129408218",
-      "subscriptions": 381328,
+      "subscriptions": 381336,
       "favorited": 48667,
       "tags": [
         "Special Infected"
@@ -10998,7 +11045,7 @@
       "creator": "76561198112724795",
       "preview_url": "https://images.steamusercontent.com/ugc/940581914084788780/B82D91B424166FB3422F0C3FAC54D1EAC52FE60A/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=762591677",
-      "subscriptions": 490210,
+      "subscriptions": 490207,
       "favorited": 40617,
       "tags": [
         "武器",
@@ -11031,7 +11078,7 @@
       "creator": "76561198010459857",
       "preview_url": "https://images.steamusercontent.com/ugc/612756873267816072/9900386DAD63275BC9F0765438353EE94085C3C4/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=124749805",
-      "subscriptions": 486762,
+      "subscriptions": 486773,
       "favorited": 44740,
       "tags": [
         "Survivors"
@@ -11061,8 +11108,8 @@
       "creator": "76561198120565279",
       "preview_url": "https://images.steamusercontent.com/ugc/964232669469576817/879E178342A2F6166BB5D1706649FA5B8B79F7BB/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=361216976",
-      "subscriptions": 488951,
-      "favorited": 33185,
+      "subscriptions": 488952,
+      "favorited": 33187,
       "tags": [
         "合作",
         "Survival",
@@ -11095,7 +11142,7 @@
       "creator": "76561198007856034",
       "preview_url": "https://images.steamusercontent.com/ugc/919000382433936649/862D1CEDFE631B8B06E064D812CCA7416B6679A2/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=121443028",
-      "subscriptions": 452114,
+      "subscriptions": 452108,
       "favorited": 31263,
       "tags": [
         "Versus",
@@ -11130,7 +11177,7 @@
       "creator": "76561198112724795",
       "preview_url": "https://images.steamusercontent.com/ugc/945082621716974480/95389D7E83628B8A2DFB5990A973FE427C9B77D8/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=624772819",
-      "subscriptions": 478103,
+      "subscriptions": 478107,
       "favorited": 39474,
       "tags": [
         "Survival",
@@ -11162,7 +11209,7 @@
       "creator": "76561198071732989",
       "preview_url": "https://images.steamusercontent.com/ugc/943966739341735977/7D3086B03F9C2396E09A75E8DD3167262B7FEB3E/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1603974683",
-      "subscriptions": 548820,
+      "subscriptions": 548833,
       "favorited": 65664,
       "tags": [
         "Boomer",
@@ -11193,7 +11240,7 @@
       "creator": "76561198212071259",
       "preview_url": "https://images.steamusercontent.com/ugc/2144335876842660330/23887230B017C83CF033DDF2A2A70B3EAB0CAB46/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3062523298",
-      "subscriptions": 594320,
+      "subscriptions": 594372,
       "favorited": 67518,
       "tags": [
         "Miscellaneous",
@@ -11234,7 +11281,7 @@
       "preview_url": "https://images.steamusercontent.com/ugc/45363475732687509/0EDCD39A64882BE91143D422D59C0F4F9AE7B10D/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=232980585",
       "subscriptions": 398827,
-      "favorited": 52232,
+      "favorited": 52233,
       "tags": [
         "Survivors",
         "Zoey"
@@ -11264,7 +11311,7 @@
       "creator": "76561198013377702",
       "preview_url": "https://images.steamusercontent.com/ugc/525002725031677488/F6027D4CF912F4AC889F2DB29703A0A2028E5940/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=384921079",
-      "subscriptions": 333198,
+      "subscriptions": 333196,
       "favorited": 30322,
       "tags": [
         "Survival",
@@ -11296,7 +11343,7 @@
       "creator": "76561198005382763",
       "preview_url": "https://images.steamusercontent.com/ugc/578978610627756611/AFF46A33717898C4DFC2D1D4DE15914402982426/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=122127418",
-      "subscriptions": 329974,
+      "subscriptions": 329973,
       "favorited": 34197,
       "tags": [
         "合作",
@@ -11327,7 +11374,7 @@
       "creator": "76561197961736456",
       "preview_url": "https://images.steamusercontent.com/ugc/903240950667283634/133266AAC692238FA41514849B30FC0852DEA49B/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=128424524",
-      "subscriptions": 357794,
+      "subscriptions": 357788,
       "favorited": 27864,
       "tags": [
         "合作",
@@ -11361,7 +11408,7 @@
       "creator": "76561198973812143",
       "preview_url": "https://images.steamusercontent.com/ugc/1761450961880027319/7EDAC3F389F214354BD8D5AAD156A3AAA73BF1F8/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2509094103",
-      "subscriptions": 388424,
+      "subscriptions": 388426,
       "favorited": 66572,
       "tags": [
         "Weapons",
@@ -11393,8 +11440,8 @@
       "creator": "76561198292813534",
       "preview_url": "https://images.steamusercontent.com/ugc/96106427700905367/1CE939470FE3A7E83D9CD9F57C97FCF1CE8ED978/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=894506345",
-      "subscriptions": 405293,
-      "favorited": 68725,
+      "subscriptions": 405294,
+      "favorited": 68726,
       "tags": [
         "Hunter",
         "UI",
@@ -11456,7 +11503,7 @@
       "creator": "76561198058386896",
       "preview_url": "https://images.steamusercontent.com/ugc/598165829815025681/8167ECD8A4A2BB601AF1F9F8F00954EEED8D9587/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=279645233",
-      "subscriptions": 397023,
+      "subscriptions": 397027,
       "favorited": 49983,
       "tags": [
         "武器",
@@ -11487,7 +11534,7 @@
       "creator": "76561198013377702",
       "preview_url": "https://images.steamusercontent.com/ugc/525002725031857949/D23779F2DA2A05E43DAB5FE1515A0FFC0EFF9FF2/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=384949406",
-      "subscriptions": 307984,
+      "subscriptions": 307982,
       "favorited": 16151,
       "tags": [
         "合作",
@@ -11519,7 +11566,7 @@
       "creator": "76561198013377702",
       "preview_url": "https://images.steamusercontent.com/ugc/525002725036076003/D23779F2DA2A05E43DAB5FE1515A0FFC0EFF9FF2/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=385702511",
-      "subscriptions": 306486,
+      "subscriptions": 306484,
       "favorited": 17074,
       "tags": [
         "合作",
@@ -11552,7 +11599,7 @@
       "creator": "76561198013377702",
       "preview_url": "https://images.steamusercontent.com/ugc/525002725031945194/D23779F2DA2A05E43DAB5FE1515A0FFC0EFF9FF2/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=384961568",
-      "subscriptions": 306372,
+      "subscriptions": 306370,
       "favorited": 15678,
       "tags": [
         "合作",
@@ -11585,7 +11632,7 @@
       "creator": "76561198013377702",
       "preview_url": "https://images.steamusercontent.com/ugc/525002725035685891/D23779F2DA2A05E43DAB5FE1515A0FFC0EFF9FF2/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=385661325",
-      "subscriptions": 305672,
+      "subscriptions": 305670,
       "favorited": 15596,
       "tags": [
         "合作",
@@ -11618,7 +11665,7 @@
       "creator": "76561198013377702",
       "preview_url": "https://images.steamusercontent.com/ugc/525002725035983881/D23779F2DA2A05E43DAB5FE1515A0FFC0EFF9FF2/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=385693606",
-      "subscriptions": 305058,
+      "subscriptions": 305056,
       "favorited": 15839,
       "tags": [
         "合作",
@@ -11651,7 +11698,7 @@
       "creator": "76561198182847561",
       "preview_url": "https://images.steamusercontent.com/ugc/306614201826369727/B8D2CC01ABC4AA7F9A0E28A9533ACF55BD807CC3/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=638169501",
-      "subscriptions": 373447,
+      "subscriptions": 373453,
       "favorited": 63600,
       "tags": [
         "Miscellaneous"
@@ -11681,7 +11728,7 @@
       "creator": "76561198966619883",
       "preview_url": "https://images.steamusercontent.com/ugc/1808751753750301490/1B8D2B17431751715FCA390E673CF4B4529717C1/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2636137232",
-      "subscriptions": 339301,
+      "subscriptions": 339306,
       "favorited": 40645,
       "tags": [],
       "time_updated": 1669336164,
@@ -11709,7 +11756,7 @@
       "creator": "76561197961736456",
       "preview_url": "https://images.steamusercontent.com/ugc/903240950661422044/133266AAC692238FA41514849B30FC0852DEA49B/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=128425775",
-      "subscriptions": 323139,
+      "subscriptions": 323133,
       "favorited": 18316,
       "tags": [
         "合作",
@@ -11743,7 +11790,7 @@
       "creator": "76561197961736456",
       "preview_url": "https://images.steamusercontent.com/ugc/903240950661522716/133266AAC692238FA41514849B30FC0852DEA49B/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=128426961",
-      "subscriptions": 322397,
+      "subscriptions": 322392,
       "favorited": 18808,
       "tags": [
         "合作",
@@ -11777,8 +11824,8 @@
       "creator": "76561198080007329",
       "preview_url": "https://images.steamusercontent.com/ugc/532895345470029918/FC7D3C6AD5F31ADF34CB6E16A938FD0AB1A2BA2C/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=455514215",
-      "subscriptions": 338267,
-      "favorited": 33811,
+      "subscriptions": 338263,
+      "favorited": 33812,
       "tags": [
         "Sounds",
         "Models",
@@ -11811,7 +11858,7 @@
       "creator": "76561197975550008",
       "preview_url": "https://images.steamusercontent.com/ugc/1081141639086202005/2CF772F4B992CCDA3E41599432DDDE456CFC889E/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=148459698",
-      "subscriptions": 451319,
+      "subscriptions": 451325,
       "favorited": 30319,
       "tags": [
         "Jockey",
@@ -11842,7 +11889,7 @@
       "creator": "76561198825640445",
       "preview_url": "https://images.steamusercontent.com/ugc/1700660168742234985/B2805AB454A66F0D89F288D73EF37B62A0172144/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2554983806",
-      "subscriptions": 366636,
+      "subscriptions": 366637,
       "favorited": 48144,
       "tags": [
         "Models",
@@ -11874,7 +11921,7 @@
       "creator": "76561198112724795",
       "preview_url": "https://images.steamusercontent.com/ugc/941716422500575457/E919CD0D0DD784E824E36149DF861992C36F67D7/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=762715214",
-      "subscriptions": 358520,
+      "subscriptions": 358518,
       "favorited": 32096,
       "tags": [
         "武器",
@@ -11939,7 +11986,7 @@
       "creator": "76561198010459857",
       "preview_url": "https://images.steamusercontent.com/ugc/548640257739336691/53034BFB19388E013D836E07268D367BFDE1CBFF/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=129144615",
-      "subscriptions": 425014,
+      "subscriptions": 425008,
       "favorited": 21651,
       "tags": [
         "Survivors",
@@ -11970,7 +12017,7 @@
       "creator": "76561198055987681",
       "preview_url": "https://images.steamusercontent.com/ugc/451790873078927611/9E3F03F38D11CAAD7803A225E6F1C8A2F96D4EAA/",
       "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=241090600",
-      "subscriptions": 334214,
+      "subscriptions": 334213,
       "favorited": 50869,
       "tags": [
         "Charger",
@@ -11993,38 +12040,98 @@
       "description_zh": "充电器彩虹轨迹效果闪闪发光！\n[url=http://steamcommunity.com/sharedfiles/filedetails/?id=241406979]对于猎人"
     },
     {
-      "id": "3858021245",
-      "title": "【蓝色星原：旅谣/Azur Promilia】源 千代 替换 比尔/Minamoto Chiyo replaces Bill",
-      "name": "【蓝色星原：旅谣/Azur Promilia】源 千代 替换 比尔/Minamoto Chiyo replaces Bill",
+      "id": "3855926304",
+      "title": "COMM: Adrian Shephard (RTR/EP4 Style)",
+      "name": "COMM: Adrian Shephard (RTR/EP4 Style)",
       "version": "",
-      "author": "月光橘0v0",
-      "creator": "76561198834030162",
-      "preview_url": "https://images.steamusercontent.com/ugc/13407188423553568506/0958BD6C25B8C3F5E55B021B996FD5DE22CD70B7/",
-      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858021245",
-      "subscriptions": 775,
-      "favorited": 118,
+      "author": "EnergyFlamer",
+      "creator": "76561198041100592",
+      "preview_url": "https://images.steamusercontent.com/ugc/11705277432760584421/629E32FFCC6FF9DD527E9CCCFDA5BE8142BAB35C/",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855926304",
+      "subscriptions": 461,
+      "favorited": 256,
       "tags": [
-        "UI",
         "Survivors",
-        "Bill",
-        "Models",
-        "Textures"
+        "Ellis",
+        "Models"
       ],
-      "time_updated": 1797563126,
-      "updated_at": "2026-12-18T03:05:26+00:00",
-      "description": "“这场相遇虽不在计划之中，但也是必然的…你我目标一致的前提下，此身此刃，会与你相伴同行。”\n\n在订阅角色时，根据你的电脑配置在两种贴图中选择一份下载。\nWhen subscribing to the character, choose one of the two texture versions based on your PC's hardware specifications\n\n在画质选项中将 Shader 调整为高，以正确显示金属反射效果。\nSet the Shader to High in game to properly display metallic reflection effects.\n\n夜光版本/Glow\nhttps://steamcommunity.com/sharedfiles/filedetails/?id=3858021602\n\nModels/模型出处: 蓝色星原：旅谣 / Manjuu Game\nCompile/移植: [url=https://steamcommunity.com/id/2902368687/]闲置橘\n\n包含内容/Includs\nW/V models | 第三/第一人称模型\njiggle bones | 飘动骨骼\nVRD | VRD骨骼\nHUD | HUD\nflex animation | 表情\nZoey animation | 佐伊动画\nBill deathpose | 比尔尸体\nTextureScroll | 流光效果\n\n禁止在不经过我允许的情况下擅自在其他平台发布。\nIt is prohibited to publish on other platforms without my permission.\n\n觉得不错就给我点一个赞把.\nIf you think it's good, give me a thumbs up.",
-      "file_url": "https://cdn.steamusercontent.com/ugc/16730757950452095135/D98C07177CA6744DB39B1ACFE5FEACC82D82F3FE/",
-      "url": "https://cdn.steamusercontent.com/ugc/16730757950452095135/D98C07177CA6744DB39B1ACFE5FEACC82D82F3FE/",
+      "time_updated": 1797208991,
+      "updated_at": "2026-12-14T00:43:11+00:00",
+      "description": "Commissioned by spaceman\n___________________________________________________\n\nFeatures:\n\n- Ellis Survivor Model\n- Ellis Viewmodel\n- Ellis VGUI Materials\n\n___________________________________________________\nModel and all rights belongs to: PSYCH0S0C14L and Valve\nRigging and Editing by: PSYCH0S0C14L and ErichGrooms1",
+      "file_url": "https://cdn.steamusercontent.com/ugc/10708385856432449290/B413ABC6D5FA8386983A14DFC6C620850E2B0291/",
+      "url": "https://cdn.steamusercontent.com/ugc/10708385856432449290/B413ABC6D5FA8386983A14DFC6C620850E2B0291/",
       "size": -1,
-      "size_human": "7.52 MB",
+      "size_human": "2.99 MB",
       "sha256": "",
-      "score": 0.519231,
-      "votes_up": 4,
+      "score": 0.658065,
+      "votes_up": 52,
+      "votes_down": 3,
+      "time_created": 1797208991,
+      "title_zh": "通讯：Adrian Shephard（RTR/EP4 风格）",
+      "description_zh": "受太空人委托\n___________________________________________________\n\n特点：\n\n- 埃利斯幸存者模型\n- 埃利斯视图模型\n- 埃利斯 VGUI 材料\n\n___________________________________________________\n型号及版权归属：PSYCH0S0C14L及阀门\n装配和编辑：PSYCH0S0C14L 和 ErichGrooms1",
+      "thumb_url": "thumbs/3855926304.jpg"
+    },
+    {
+      "id": "3855682810",
+      "title": "L4D2 Chaos Mod Mk.II",
+      "name": "L4D2 Chaos Mod Mk.II",
+      "version": "",
+      "author": "ChimiChamo",
+      "creator": "76561198288726901",
+      "preview_url": "https://images.steamusercontent.com/ugc/10453567584495294454/7D4B1B903694A95F51AF8973E131836BB462D30A/",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855682810",
+      "subscriptions": 6915,
+      "favorited": 1872,
+      "tags": [
+        "Mutations"
+      ],
+      "time_updated": 1797793659,
+      "updated_at": "2026-12-20T19:07:39+00:00",
+      "description": "A mutation that makes one of 120+ random effects happen every 20 seconds. Sometimes they're good, sometimes they're bad.\n\nThe improvements over the original include it generally being less buggy, and more game-changing effects.\n\nConsole names are \"chaosmod2\" and \"chaosmod2survival\"\n\nNotes:\n-Custom common infected models with new gore can cause crashes with one of the effects",
+      "file_url": "https://cdn.steamusercontent.com/ugc/11491081153740693664/DF9BDAC51875D317FB1306D2510B0B22E2D7C7EA/",
+      "url": "https://cdn.steamusercontent.com/ugc/11491081153740693664/DF9BDAC51875D317FB1306D2510B0B22E2D7C7EA/",
+      "size": -1,
+      "size_human": "6.18 MB",
+      "sha256": "",
+      "score": 0.876126,
+      "votes_up": 339,
+      "votes_down": 5,
+      "time_created": 1797179935,
+      "title_zh": "L4D2 混沌模组 Mk.II",
+      "description_zh": "一种突变，每 20 秒就会产生 120 多种随机效应之一。有时他们很好，有时他们很坏。\n\n相对于原版的改进包括它通常更少的错误，以及更多改变游戏规则的效果。\n\n控制台名称为“chaosmod2”和“chaosmod2survival”\n\n注意事项：\n- 带有新血腥内容的自定义常见受感染模型可能会导致崩溃并产生其中一种效果",
+      "thumb_url": "thumbs/3855682810.jpg"
+    },
+    {
+      "id": "3859642357",
+      "title": "Justice - VCIA Takedown as Tank Music",
+      "name": "Justice - VCIA Takedown as Tank Music",
+      "version": "",
+      "author": "Miguel De Santa",
+      "creator": "76561198211129499",
+      "preview_url": "https://images.steamusercontent.com/ugc/17369258252874174977/32551779235077B4C1964B777FBD02EF5D0E5615/",
+      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859642357",
+      "subscriptions": 4,
+      "favorited": 3,
+      "tags": [
+        "Tank",
+        "UI",
+        "Sounds"
+      ],
+      "time_updated": 1797769179,
+      "updated_at": "2026-12-20T12:19:39+00:00",
+      "description": "Replaces the regular tank music into VCIA Takedown by Justice from GTA VI",
+      "file_url": "https://cdn.steamusercontent.com/ugc/9371960315631261221/8D741C93410CA436CFAE7A0FB4D76A4EE5C7C0F5/",
+      "url": "https://cdn.steamusercontent.com/ugc/9371960315631261221/8D741C93410CA436CFAE7A0FB4D76A4EE5C7C0F5/",
+      "size": -1,
+      "size_human": "17.73 MB",
+      "sha256": "",
+      "score": 0,
+      "votes_up": 0,
       "votes_down": 0,
-      "time_created": 1797562360,
-      "thumb_url": "thumbs/3858021245.jpg",
-      "title_zh": "【蓝色星原：旅谣/Azur Promilia】源 千代 替换 比尔/Minamoto Chiyo replaces Bill",
-      "description_zh": "“这场相遇虽不在计划之中，但也是必然的…你我目标一致的前提下，此身此刃，会与你相伴同行。”\n\n在订阅角色时，根据你的电脑配置在两种贴图中选择一份下载。\nWhen subscribing to the character, choose one of the two texture versions based on your PC's hardware specifications\n\n在画质选项中将 Shader 调整为高，以正确显示金属反射效果。\nSet the Shader to High in game to properly display metallic reflection effects.\n\n夜光版本/Glow\nhttps://steamcommunity.com/sharedfiles/filedetails/?id=3858021602\n\nModels/模型出处: 蓝色星原：旅谣 / Manjuu Game\nCompile/移植: [url=https://steamcommunity.com/id/2902368687/]闲置橘\n\n包含内容/Includs\nW/V models | 第三/第一人称模型\njiggle bones | 飘动骨骼\nVRD | VRD骨骼\nHUD | HUD\nflex animation | 表情\nZoey animation | 佐伊动画\nBill deathpose | 比尔尸体\nTextureScroll | 流光效果\n\n禁止在不经过我允许的情况下擅自在其他平台发布。\nIt is prohibited to publish on other platforms without my permission.\n\n觉得不错就给我点一个赞把.\nIf you think it's good, give me a thumbs up."
+      "time_created": 1797769179,
+      "thumb_url": "thumbs/3859642357.jpg",
+      "title_zh": "正义 - VCIA 击倒 饰演 Tank Music",
+      "description_zh": "将常规坦克音乐替换为 GTA VI 中的 VCIA Takedown by Justice"
     },
     {
       "id": "3856349945",
@@ -12056,40 +12163,6 @@
       "thumb_url": "thumbs/3856349945.jpg",
       "title_zh": "重力转移 — 第 1/2 部分",
       "description_zh": "https://images.steamusercontent.com/ugc/11405255232291245096/126D881E9C198024A50AEEBBA5AF1F311BEE5AB0/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false\n 重力转移 \n\n重力不再设定限制。\n\n探索极光下的未来城市，穿越大型水上乐园，并冒险进入悬浮在太空中的轨道站。\n\n选择你的悬浮滑板，掌握它的能力，并发现在每个环境中导航的新方法，同时在感染者中生存。\n\nGravity Shift 是一个由 PlayStation 2 游戏的美学启发的三章战役，结合了未来环境、速度、探索和新的游戏机制，在 Left 4 Dead 2 中提供独特的体验。\n\n可用目的地\n\n01 — 极光运输\n02 — 水上公园\n03 — 轨道交通\n\n每个目的地都有自己的视觉识别、路线、障碍和挑战。"
-    },
-    {
-      "id": "3859070129",
-      "title": "Insurgency SKS SD On MzK Animation",
-      "name": "Insurgency SKS SD On MzK Animation",
-      "version": "",
-      "author": "Darkel",
-      "creator": "76561198969801890",
-      "preview_url": "https://images.steamusercontent.com/ugc/12903545251325769100/DAAB1BF32AD20319158009AD3C889458D8FA5D36/",
-      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859070129",
-      "subscriptions": 72,
-      "favorited": 45,
-      "tags": [
-        "Sounds",
-        "Models",
-        "Weapons",
-        "Textures",
-        "Sniper"
-      ],
-      "time_updated": 1797708209,
-      "updated_at": "2026-12-19T19:23:29+00:00",
-      "description": "SKS SD with MzK animation from Insurgency and replaces Hunting Rifle.\n\nFOR MODDERS\nYou can use animation without my permission, but please credit me and MzK\n\nFeatures:\n\nWorld model.\nHas Flashlight.\nHas Suppressor.\nHas Optic.\nOriginal sounds.\nMzK Animation.\n\nCredit;\n\n[url=https://store.steampowered.com/app/222880/Insurgency/] Insurgency:  Model, Textures and Sounds\n\n[url=https://steamcommunity.com/sharedfiles/filedetails/?id=597263891] MzK:  Animation\n\n[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3506411044] Tomaz:  Melee animation\n\n[url=https://store.steampowered.com/app/218620/PAYDAY_2/] PAYDAY 2:  Suppressor\n\nMe: Re-target, Animation edit and compile for L4D2",
-      "file_url": "https://cdn.steamusercontent.com/ugc/12463468902626126257/D97800A5E9704D377BB75D9E51009C0097AD0601/",
-      "url": "https://cdn.steamusercontent.com/ugc/12463468902626126257/D97800A5E9704D377BB75D9E51009C0097AD0601/",
-      "size": -1,
-      "size_human": "28.84 MB",
-      "sha256": "",
-      "score": 0.509804,
-      "votes_up": 2,
-      "votes_down": 0,
-      "time_created": 1797702219,
-      "thumb_url": "thumbs/3859070129.jpg",
-      "title_zh": "叛乱 SKS SD On MzK 动画",
-      "description_zh": "SKS SD 带有 Insurgency 的 MzK 动画并取代了狩猎步枪。\n\n对于改装者\n您可以在未经我许可的情况下使用动画，但请相信我和 MzK\n\n特点：\n\n世界模型。\n有手电筒。\n有抑制器。\n有光学。\n原始声音。\nMzK 动画。\n\n信用;\n\n[url=https://store.steampowered.com/app/222880/Insurgency/] Insurgency：模型、纹理和声音\n\n[url=https://steamcommunity.com/sharedfiles/filedetails/?id=597263891] MzK：动画\n\n[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3506411044] Tomaz：近战动画\n\n[url=https://store.steampowered.com/app/218620/PAYDAY_2/] PAYDAY 2：抑制器\n\n我：L4D2 的重新定位、动画编辑和编译"
     },
     {
       "id": "3859616914",
@@ -12192,43 +12265,6 @@
       "thumb_url": "thumbs/3859610406.jpg",
       "title_zh": "约翰·康斯坦丁 - 康斯坦丁 (2005)",
       "description_zh": "用约翰·康斯坦丁 (John Constantine) 取代康斯坦丁 (2005) 电影游戏（Bits Studios、SCi Games、Square Enix Europe、THQ、华纳兄弟游戏、1C Company、Marvelous Entertainment）的 Ellis。\n\n[url=https://steamcommunity.com/workshop/filedetails/?id=3859309972]https://i.ibb.co/WNPXLFtR/Constantine.png"
-    },
-    {
-      "id": "3859337110",
-      "title": "Simple HUD - White and Vertical",
-      "name": "Simple HUD - White and Vertical",
-      "version": "",
-      "author": "R.A",
-      "creator": "76561198054520830",
-      "preview_url": "https://images.steamusercontent.com/ugc/13565313681157765998/38268E43A6B5E3DFFC68C4CDB2059857D15E46CF/",
-      "source_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859337110",
-      "subscriptions": 41,
-      "favorited": 14,
-      "tags": [
-        "Versus",
-        "Campaigns",
-        "UI",
-        "Scripts",
-        "Items",
-        "Single Player",
-        "Co-op",
-        "Medkit"
-      ],
-      "time_updated": 1797791017,
-      "updated_at": "2026-12-20T18:23:37+00:00",
-      "description": "Have been using it for myself, now it's on workshop\n\nWorks best on fullscreen mode",
-      "file_url": "https://cdn.steamusercontent.com/ugc/17542514944182617192/94476DB1AC5CC580F1807E86391BE3D0AC10784B/",
-      "url": "https://cdn.steamusercontent.com/ugc/17542514944182617192/94476DB1AC5CC580F1807E86391BE3D0AC10784B/",
-      "size": -1,
-      "size_human": "3.92 MB",
-      "sha256": "",
-      "score": 0.504951,
-      "votes_up": 1,
-      "votes_down": 0,
-      "time_created": 1797727787,
-      "thumb_url": "thumbs/3859337110.jpg",
-      "title_zh": "简单的 HUD - 白色和垂直",
-      "description_zh": "自己用过，现在在workshop上\n\n在全屏模式下效果最佳"
     },
     {
       "id": "3858286776",
